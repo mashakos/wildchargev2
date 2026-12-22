@@ -9,7 +9,7 @@ dateLabel: 19 MAR, 2026
 seo:
   title: GOOD ENERGY FOR HOKA HACKNEY HALF – SAPGOODENERGY
   description: There are races and then there are moments. The HOKA Hackney Half
-    is one of those moments. SAP GOOD ENERGY is proud to be the official fuel
+    is one of those moments. Wildcharge is proud to be the official fuel
     partner for the HOKA Hackney Half 2026.
 showHeroTitle: false
 hiddenHeading: GOOD ENERGY FOR HOKA HACKNEY HALF
@@ -70,4 +70,4 @@ cta:
   label: All Blog Posts
   href: /blogs/blog
 ---
-There are races and then there are moments. The HOKA Hackney Half is one of those moments. **SAP GOOD ENERGY is proud to be the official fuel partner for the HOKA Hackney Half 2026.**
+There are races and then there are moments. The HOKA Hackney Half is one of those moments. **Wildcharge is proud to be the official fuel partner for the HOKA Hackney Half 2026.**

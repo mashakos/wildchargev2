@@ -1,4 +1,4 @@
-# wildchargev2: SAP Good Energy storefront prototype
+# wildchargev2: Wildcharge storefront prototype
 
 Offline **Astro 7** prototype of the sapgoodenergy.com storefront: **product browsing + cart**,
 static-first with **Preact** islands and **nanostores**, deployed to **Cloudflare Workers**.

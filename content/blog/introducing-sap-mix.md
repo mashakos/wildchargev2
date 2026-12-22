@@ -9,7 +9,7 @@ dateLabel: 15 SEP, 2026
 seo:
   title: Introducing SAP MIX – SAPGOODENERGY
   description: "Our 3 ingredient high-performance drink mix. A first of its kind
-    here in the UK and Europe. We built SAP Good Energy around a simple idea:
+    here in the UK and Europe. We built Wildcharge around a simple idea:
     endurance athletes should have real food fuelling options that don't just
     feel good, but work as well (or better) than the lab-made stuff. For the
     past year, that meant giving you a"
@@ -157,4 +157,4 @@ cta:
   label: All Blog Posts
   href: /blogs/blog
 ---
-**Our 3 ingredient high-performance drink mix. A first of its kind here in the UK and Europe.** We built SAP Good Energy around a simple idea: endurance athletes should have real food fuelling options that don't just feel good, but work as well (or better) than the lab-made stuff. For the past year, that meant giving you a natural alternative to gels. But liquid carbs? That was a problem we couldn't ignore.
+**Our 3 ingredient high-performance drink mix. A first of its kind here in the UK and Europe.** We built Wildcharge around a simple idea: endurance athletes should have real food fuelling options that don't just feel good, but work as well (or better) than the lab-made stuff. For the past year, that meant giving you a natural alternative to gels. But liquid carbs? That was a problem we couldn't ignore.

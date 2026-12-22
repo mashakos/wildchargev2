@@ -1,6 +1,6 @@
 # Architecture & refined technical analysis
 
-Offline Astro prototype of the SAP Good Energy storefront, focused on **product browsing and
+Offline Astro prototype of the Wildcharge storefront, focused on **product browsing and
 the cart**. It targets **Cloudflare Workers**, makes **no live API calls**, and is shaped for
 **TinaCMS** later.
 

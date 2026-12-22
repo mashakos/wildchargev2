@@ -112,7 +112,7 @@ items:
     alt: Where SAP fits
     label: Where SAP fits
     body: >-
-      SAP GOOD ENERGY gels have two ingredients: pure class A maple syrup and
+      Wildcharge gels have two ingredients: pure class A maple syrup and
       Himalayan salt. No thickeners, no preservatives, no sweeteners.
       [SAP25](/products/case-with-10-sap) gives you 25 g of carbs and 152 mg of
       sodium; [SAP40](/products/sap40-case-of-10) gives you 40 g and 200 mg.

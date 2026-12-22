@@ -127,7 +127,7 @@ items:
     body: "Maple syrup supplies the carbohydrate for energy, and sodium supports
       hydration. Together they cover the two halves of endurance fuelling: fuel
       and hydration. That pairing, a whole-food carbohydrate plus a natural
-      sodium source, is the core of SAP Good Energy."
+      sodium source, is the core of Wildcharge."
   - image: /src/assets/images/blog/himalayan-salt-energy-gels/0g7a5729.webp
     alt: The takeaway
     label: The takeaway
