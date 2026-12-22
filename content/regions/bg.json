@@ -1,0 +1,11 @@
+{
+  "code": "BG",
+  "name": "Bulgaria",
+  "currency": "EUR",
+  "symbol": "€",
+  "locale": "en-BG",
+  "fxFromGBP": 1.17,
+  "fxSource": "dummy",
+  "isDefault": false,
+  "enabled": true
+}

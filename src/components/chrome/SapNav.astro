@@ -1,0 +1,47 @@
+---
+// Mirror: sections/sap_nav. Active state is resolved at build time ("( SAP )" bracket style);
+// the scroll-follow offset is a tiny `motion` scroll script; the cart count is a Preact island.
+import { getEntry } from 'astro:content';
+import NavCartButton from '../islands/NavCartButton';
+const chrome = (await getEntry('chrome', 'chrome'))!.data;
+const path = Astro.url.pathname.replace(/\/$/, '') || '/';
+const activeId = path.startsWith('/collections')
+  ? 'shop'
+  : (chrome.nav.find((n) => (n.href.replace(/\/$/, '') || '/') === path)?.id ?? null);
+---
+<div id="shopify-section-sap_nav" class="shopify-section shopify-section-group-sap-nav-group">
+  <nav class="sap-nav" id="sap-nav">
+    <ul class="sap-nav__list">
+      {
+        chrome.nav.map((n) => (
+          <li class="sap-nav__item">
+            <a href={n.href} class:list={['sap-nav__link', { 'sap-nav__link--active': activeId === n.id }]} data-nav-link={n.id}>
+              <span class="sap-nav__text">{activeId === n.id ? `( ${n.label} )` : n.label}</span>
+            </a>
+          </li>
+        ))
+      }
+      <li class="sap-nav__item">
+        <div class="sap-nav__end"><NavCartButton client:load /></div>
+      </li>
+    </ul>
+  </nav>
+</div>
+<script>
+  // Mirror behaviour: the nav sits below the wordmark / restock bar and slides up as the page scrolls.
+  import { scroll } from 'motion';
+  const nav = document.getElementById('sap-nav');
+  const hasWordmark = !!document.querySelector('.sap-wordmark');
+  const topBar = document.querySelector<HTMLElement>('[data-sap-top-bar]');
+  if (nav && (hasWordmark || topBar)) {
+    const update = (y: number) => {
+      const mobile = window.innerWidth < 640;
+      const wordmark = hasWordmark ? window.innerWidth * 0.083 + (mobile ? 13 : 24) : 0;
+      const max = wordmark + (topBar ? topBar.offsetHeight : 0);
+      nav.style.transform = `translateY(${Math.max(0, max - y)}px)`;
+    };
+    scroll((_progress, info) => update(info.y.current));
+    window.addEventListener('resize', () => update(window.scrollY), { passive: true });
+    update(window.scrollY);
+  }
+</script>

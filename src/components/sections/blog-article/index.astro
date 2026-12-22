@@ -1,0 +1,79 @@
+---
+// Mirror: sections/main-article (`.sap-article`). One article = one content/blog/<handle>.md entry
+// (frontmatter: hero, items, restock, cta; markdown body: the intro paragraphs).
+import type { CollectionEntry } from 'astro:content';
+import PImg from '../../port/PImg.astro';
+import PVideo from '../../port/PVideo.astro';
+import HeroCarousel from '../../islands/HeroCarousel';
+import { resolveAssetsDeep } from '../../../lib/port/assets';
+import { resolveImage } from '../../../lib/media/images';
+import { paragraphs, inlineHtml } from './inline';
+
+interface Props {
+  entry: CollectionEntry<'blog'>;
+}
+const { entry } = Astro.props;
+const a = entry.data;
+const hero = a.hero;
+// The mirror's article hero is a one-slide `hero` island (85vh). Vimeo embeds (`type: embed`) become a `vimeo` slide
+// (TODO(vimeo): third-party player kept on request). A poster that has no local file yet falls back to the Vimeo thumbnail.
+const slide = await resolveAssetsDeep(
+  {
+    id: 'article-hero',
+    mediaType: hero.type === 'image' ? 'image' : hero.type === 'embed' ? 'vimeo' : 'video',
+    mediaUrl: hero.type === 'image' ? hero.image : hero.type === 'video' ? (hero.video ?? '') : hero.source,
+    mediaPoster: hero.type === 'image' ? hero.image : hero.type === 'embed' && resolveImage(hero.poster).missing ? '' : (hero.poster ?? ''),
+    buttonText: '',
+    buttonLink: '',
+  },
+  1920,
+);
+const intro = paragraphs(entry.body ?? '');
+---
+<article class="sap-article">
+  {!a.showHeroTitle && a.hiddenHeading && <h1 class="visually-hidden">{a.hiddenHeading}</h1>}
+  <div class="sap-article__hero">
+    <div data-island="hero">
+      <HeroCarousel client:visible slides={[slide as never]} autoplay={0} autoplayImage={0} heightStyle="height: 85vh;" />
+    </div>
+    {a.showHeroTitle && <h1 class="sap-article__hero-title">{a.title}</h1>}
+  </div>
+  <div class="sap-article__content">
+    <div class="sap-article__text-date">
+      <div class="sap-article__text">
+        {intro.map((html) => <p set:html={html} />)}
+      </div>
+      <div class="sap-article__date">
+        <time datetime={a.date.toISOString().slice(0, 10)}>{a.dateLabel}</time>
+      </div>
+    </div>
+    {
+      a.items.length > 0 && (
+        <div class="sap-article__image-list">
+          {a.items.map((it) => (
+            <div class="sap-article__image-item ">
+              <div class="sap-article__image-item-media">
+                {it.video ? (
+                  <PVideo src={it.video} poster={it.poster} preload="metadata" posterWidth={900} />
+                ) : (
+                  <PImg src={it.image} alt={it.alt} width={371} height={495} widths={[600, 900, 1200]} sizes="(min-width: 768px) 371px, 100vw" />
+                )}
+              </div>
+              <div class="sap-article__image-item-text">
+                {it.label && <p class="sap-article__label">{it.label}</p>}
+                {it.body && <p class="sap-article__body" set:html={inlineHtml(it.body)} />}
+              </div>
+            </div>
+          ))}
+        </div>
+      )
+    }
+    <div class="sap-article__restock">
+      <p class="sap-article__restock-text">{a.restock.text}</p>
+      <a href={a.restock.href} class="sap-article__btn">{a.restock.label}</a>
+    </div>
+    <div class="sap-article__cta">
+      <a href={a.cta.href} class="sap-article__btn">{a.cta.label}</a>
+    </div>
+  </div>
+</article>

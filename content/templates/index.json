@@ -1,0 +1,415 @@
+{
+  "page": "index",
+  "route": "/",
+  "source": "index.html",
+  "sections": [
+    {
+      "_template": "hero",
+      "id": "hero",
+      "_wrapper": {
+        "tag": "section",
+        "id": "shopify-section-template--26995643679107__hero",
+        "class": "shopify-section"
+      },
+      "autoplay": "12",
+      "autoplayImage": "3",
+      "slides": [
+        {
+          "id": "slide_cTwQ3n",
+          "mediaType": "image",
+          "mediaUrl": "/src/assets/images/home/wide-one.webp",
+          "mediaPoster": "/src/assets/images/home/wide-one.webp",
+          "mobileMediaType": "image",
+          "mobileMediaUrl": "/src/assets/images/home/wide-one.webp",
+          "mobilePoster": "/src/assets/images/home/wide-one.webp",
+          "buttonText": "SHOP SAP MIX",
+          "buttonLink": "/products/sap-drink-mix",
+          "sideText": "",
+          "largeText": "",
+          "advanceOnVideoEnd": false
+        },
+        {
+          "id": "slide_ktKmxN",
+          "mediaType": "video",
+          "mediaUrl": "/src/assets/videos/shared/hero-loop.webm",
+          "mediaPoster": "/src/assets/images/posters/shared/hero-loop.webp",
+          "mobileMediaType": "video",
+          "mobileMediaUrl": "/src/assets/videos/shared/hero-loop.webm",
+          "mobilePoster": "/src/assets/images/posters/shared/hero-loop.webp",
+          "buttonText": "JOIN THE RESTOCK LIST",
+          "buttonLink": "/pages/restock",
+          "sideText": "",
+          "largeText": "SAP: \nFOR EVERY SESSION.",
+          "advanceOnVideoEnd": false
+        },
+        {
+          "id": "slide_jaLheT",
+          "mediaType": "video",
+          "mediaUrl": "/src/assets/videos/home/hero.webm",
+          "mediaPoster": "/src/assets/images/posters/home/hero.webp",
+          "mobileMediaType": "video",
+          "mobileMediaUrl": "/src/assets/videos/home/hero.webm",
+          "mobilePoster": "/src/assets/images/posters/home/hero.webp",
+          "buttonText": "JOIN THE RESTOCK LIST",
+          "buttonLink": "/pages/restock",
+          "sideText": "",
+          "largeText": "",
+          "advanceOnVideoEnd": true
+        }
+      ],
+      "wordmarkLink": false
+    },
+    {
+      "_template": "shop-simple",
+      "id": "shop_simple_A97p9t",
+      "_wrapper": {
+        "tag": "section",
+        "id": "shopify-section-template--26995643679107__shop_simple_A97p9t",
+        "class": "shopify-section section"
+      },
+      "titleLine1": "All - day energy.",
+      "titleLine2": "100% natural.",
+      "titleLine3": "One a day.",
+      "buttonText": "BUY FUEL",
+      "buttonLink": "/collections/fuel",
+      "poster": "/src/assets/images/home/sap-tqykef-d.webp",
+      "mobileVideo": "/src/assets/videos/home/shop-simple.webm",
+      "video": "/src/assets/videos/shared/case-product-video.webm"
+    },
+    {
+      "_template": "product-cards",
+      "id": "product_cards",
+      "_wrapper": {
+        "tag": "section",
+        "id": "shopify-section-template--26995643679107__product_cards",
+        "class": "shopify-section"
+      },
+      "heading": "",
+      "cards": [
+        {
+          "title": "SAP 25",
+          "image": "/src/assets/images/shared/product-card-sap25.webp",
+          "alt": "SAP 25",
+          "description": "The workhorse fuel you look forward to everytime",
+          "facts": "25G Carb \n152MG Sodium \n2 Ingredients",
+          "buttonLabel": "SHOP SAP 25",
+          "buttonLabelShort": "Shop",
+          "url": "/products/case-with-10-sap"
+        },
+        {
+          "title": "SAP 40",
+          "image": "/src/assets/images/shared/product-card-sap40.webp",
+          "alt": "SAP 40",
+          "description": "Same SAP just with more carbs for longer sessions",
+          "facts": "40G Carb \n200MG Sodium \n2 Ingredients",
+          "buttonLabel": "SHOP SAP 40",
+          "buttonLabelShort": "Shop",
+          "url": "/products/sap40-case-of-10"
+        },
+        {
+          "title": "SAP MIX",
+          "image": "/src/assets/images/shared/product-card-sap-mix.webp",
+          "alt": "SAP MIX",
+          "description": "SAP in POWDER FORM for liquid CARBS and EXTRA Electrolytes",
+          "facts": "40G Carb \n500MG Sodium \n3 Ingredients",
+          "buttonLabel": "SHOP SAP MIX",
+          "buttonLabelShort": "Shop",
+          "url": "/products/sap-drink-mix"
+        }
+      ],
+      "showButtons": "true"
+    },
+    {
+      "_template": "scroll-highlights",
+      "id": "why_sap",
+      "_wrapper": {
+        "tag": "section",
+        "id": "shopify-section-template--26995643679107__why_sap",
+        "class": "shopify-section"
+      },
+      "displayHeading": "WHY WILDCHARGE",
+      "items": [
+        {
+          "heading": "Easy to digest",
+          "body": "SAP is fuel your body actually recognizes. 2 ingredients vs. the 6-15+ in gels. No maltodextrin, fructose powder, or gelling agents. SAP is real food with a natural sugar profile your gut knows how to handle, even when everything else is working hard.",
+          "image": "/src/assets/images/shared/why-sap-image.webp",
+          "alt": ""
+        },
+        {
+          "heading": "1:1 carb ratio",
+          "body": "SAP is naturally a near 1:1 glucose to fructose ratio. This matters because your body has two separate carb absorption pathways, one for each. A 1:1 ratio means both pathways run at capacity, you're not overloading the fructose side, and you avoid the GI distress that comes with too much free fructose.",
+          "image": "/src/assets/images/shared/review-slide-3.webp",
+          "alt": ""
+        },
+        {
+          "heading": "100% natural",
+          "body": "SAP is real food. No additives, preservatives, thickeners, artificial sweeteners or colours that can individually irritate the gut or leave you feeling gross.",
+          "image": "/src/assets/images/shared/why-we-built-sap-03.webp",
+          "alt": ""
+        },
+        {
+          "heading": "Low glycemic",
+          "body": "SAP has a glycemic index of ~54. That's well below gels (90-100) and lower than honey (around 61). A lower GI means a more controlled glucose release, less of a blood sugar spike, and less crash. It also means SAP empties from the stomach efficiently without the GI distress that comes with high-sugar, high-GI fuel.",
+          "image": "/src/assets/images/shared/r0006076.webp",
+          "alt": ""
+        },
+        {
+          "heading": "Sodium",
+          "body": "Natural sodium from Himalayan salt. Sodium is essential for fluid retention, maintaining electrolyte balance, and supporting performance across long efforts. It keeps your cells hydrated and helps you hold onto the water you're drinking.",
+          "image": "/src/assets/images/shared/himalayan.webp",
+          "alt": ""
+        },
+        {
+          "heading": "Minerals & antioxidants",
+          "body": "You might not have guessed it, but SAP naturally contains magnesium, potassium, calcium, and dozens of other minerals and antioxidants. In fact, SAP offers more minerals than some branded 'electrolyte' gels. One SAP25 alone provides 40% of your daily manganese, a mineral your body needs to convert carbohydrates into usable energy at the cellular level.",
+          "image": "/src/assets/images/shared/sap-summer-bundle-6.webp",
+          "alt": ""
+        }
+      ]
+    },
+    {
+      "_template": "particle-cloud",
+      "id": "magic_of_maple_teaser",
+      "_wrapper": {
+        "tag": "section",
+        "id": "shopify-section-template--26995643679107__magic_of_maple_teaser",
+        "class": "shopify-section"
+      },
+      "height": "90vh",
+      "bgColor": "#2a0a0a",
+      "dotColor": "#ffffff",
+      "ambientColor": "#a99a9a",
+      "gap": "3",
+      "scale": "0.83",
+      "dotSizeMin": "0.2",
+      "dotSizeMax": "1.5",
+      "jitter": "7.5",
+      "speed": "1.8",
+      "cohesion": "0.03",
+      "damping": "0.86",
+      "brightnessVar": "0.52",
+      "ambientCount": "220",
+      "ambientJitter": "72",
+      "twinkleSpeed": "4.6",
+      "assemble": "1.0",
+      "formationSpeed": "0.3",
+      "mouseStrength": "3",
+      "mouseRadius": "365",
+      "heading": "",
+      "body": "",
+      "buttonText": "EXPLORE THE Strength of Shilajit",
+      "buttonLink": "/pages/magic-of-maple",
+      "textColor": "#ffffff",
+      "buttonBgColor": "#ffffff",
+      "buttonTextColor": "#1c0606",
+      "showControls": "false"
+    },
+    {
+      "_template": "image-text",
+      "id": "video_text",
+      "_wrapper": {
+        "tag": "section",
+        "id": "shopify-section-template--26995643679107__video_text",
+        "class": "shopify-section"
+      },
+      "mediaType": "video",
+      "imageUrl": "/src/assets/images/home/6a46d5d7ea3a98b52e6cef3fff2f037de239c9ba.webp",
+      "imageSrcset": null,
+      "videoUrl": "/src/assets/videos/pages/why-wildcharge/hero.webm",
+      "text": "WE STARTED SAP BECAUSE\nWE WERE TIRED OF FORCING\nDOWN GELS",
+      "textColor": "white",
+      "buttonText": "OUR STORY",
+      "buttonLink": "/pages/why-wildcharge",
+      "videoPoster": "/src/assets/images/home/6a46d5d7ea3a98b52e6cef3fff2f037de239c9ba.webp"
+    },
+    {
+      "_template": "field-tested",
+      "id": "review_section",
+      "_wrapper": {
+        "tag": "section",
+        "id": "shopify-section-template--26995643679107__review_section",
+        "class": "shopify-section"
+      },
+      "sectionId": "template--26995643679107__review_section",
+      "eyebrow": "",
+      "heading": "From runners.\nFor everyone.",
+      "source": "ON JUNIP",
+      "readAllLabel": "READ ALL REVIEWS",
+      "useJunip": "true",
+      "reviewFilter": "five_star",
+      "onlyVerified": "true",
+      "shopifyProductId": "15349050868099",
+      "reviews": [],
+      "slides": [
+        {
+          "type": "image",
+          "image": "/src/assets/images/shared/cherelle-clarke.webp",
+          "quote": "\"every mile starts with SAP\"",
+          "attribution": "Cherelle Clarke\n@cherelle_clarke\nRunner",
+          "alt": ""
+        },
+        {
+          "type": "image",
+          "image": "/src/assets/images/shared/george-grassly.webp",
+          "quote": "”SAP helps me fuel on the days I don’t want to fuel”",
+          "attribution": "George Grassly \n@george.grassly\nRunner, 2:12 Marathon",
+          "alt": ""
+        },
+        {
+          "type": "image",
+          "image": "/src/assets/images/shared/martha.webp",
+          "quote": "”SAP is the only fuel I’ll ever use!!”",
+          "attribution": "Martha Walsh \n@marthaawalsh",
+          "alt": ""
+        },
+        {
+          "type": "image",
+          "image": "/src/assets/images/shared/henry-goodfellow.webp",
+          "quote": "“SAP over anything”",
+          "attribution": "Henry Goodfellow\n@henrygdfllw\nCyclist & Triathlon",
+          "alt": ""
+        },
+        {
+          "type": "image",
+          "image": "/src/assets/images/shared/inca-p.webp",
+          "quote": "\"the only fuel that actually works for me throughout my training”",
+          "attribution": "Inca Padfield\n@incapadfield\nRunner, 2:42 debut marathon",
+          "alt": ""
+        },
+        {
+          "type": "image",
+          "image": "/src/assets/images/shared/jay-blu-option-1.webp",
+          "quote": "\"SAP isn’t just nutrition it’s a lifestyle\"",
+          "attribution": "Jay Blu \n@jayblutri_\nRunner, Sub 3",
+          "alt": ""
+        },
+        {
+          "type": "image",
+          "image": "/src/assets/images/shared/ben-rouse.webp",
+          "quote": "\"Fuel I actually crave\"",
+          "attribution": "Ben Rouse\n@benrousee\nRunner, 1:11 half",
+          "alt": ""
+        },
+        {
+          "type": "image",
+          "image": "/src/assets/images/shared/freeman.webp",
+          "quote": "“SAP is my go to. Gels should be easy to consume and give you the energy you need. SAP does that and some”",
+          "attribution": "Freeman Williams \n@freemedou_\nRunner, 15:56 5k",
+          "alt": ""
+        },
+        {
+          "type": "image",
+          "image": "/src/assets/images/shared/georgia-burdock.webp",
+          "quote": "\"Sap because good fuel doesn’t need a long ingredient list\"",
+          "attribution": "Georgia Burdock \n@georgiaburdock\nRunner",
+          "alt": ""
+        },
+        {
+          "type": "image",
+          "image": "/src/assets/images/shared/sean-willimas.webp",
+          "quote": "\"I love how versatile SAP is - whether it’s a crit, tri, or 4 hour gravel race\"",
+          "attribution": "Sean Williams\n@seanwilliams_____\nCyclist & Triathlete",
+          "alt": ""
+        },
+        {
+          "type": "image",
+          "image": "/src/assets/images/shared/majken-2.webp",
+          "quote": "\"I thought feeling good during a marathon wasn’t an option, until i tried SAP\"",
+          "attribution": "Majken Skärvad\n@majkenskarvad\nRunner",
+          "alt": ""
+        },
+        {
+          "type": "image",
+          "image": "/src/assets/images/shared/caleb.webp",
+          "quote": "“SAP comes in. You can’t TAP out”",
+          "attribution": "Caleb Mpoy \n@caleb.mpoyy\nRunner",
+          "alt": ""
+        },
+        {
+          "type": "image",
+          "image": "/src/assets/images/shared/saschas.webp",
+          "quote": "“Big miles demand good fuel, and sap kept me feeling strong & my gut steady across my last two six hour marathons”",
+          "attribution": "Sasha Dior \n@tigersash\nrunner",
+          "alt": ""
+        },
+        {
+          "type": "image",
+          "image": "/src/assets/images/shared/william.webp",
+          "quote": "“Only used SAP and it was the first ultra race where I never cramped”",
+          "attribution": "William Hagalid\n@william.hagalid\nUltra Runner, 2nd Place UltraX wales",
+          "alt": ""
+        }
+      ],
+      "review": "case-with-10-sap"
+    },
+    {
+      "_template": "bundle-promo",
+      "id": "bundle_promo",
+      "_wrapper": {
+        "tag": "section",
+        "id": "shopify-section-template--26995643679107__bundle_promo",
+        "class": "shopify-section"
+      },
+      "headingLines": [
+        "A GOOD WAY",
+        "TO EXPLORE SAP",
+        "AND SAVE"
+      ],
+      "cardHeading": "BUY 3 GET 1 FREE",
+      "cardLink": "/products/b3g1-bundle",
+      "image": "/src/assets/images/shared/product-b3g1-bundle-card.webp",
+      "imageAlt": "B3G1 Bundle",
+      "captionLines": [
+        "CREATE YOUR OWN",
+        "SAP BUNDLE"
+      ],
+      "buttonText": "SHOP BUNDLE"
+    },
+    {
+      "_template": "fuel-guides",
+      "id": "fuel_guides",
+      "_wrapper": {
+        "tag": "section",
+        "id": "shopify-section-template--26995643679107__fuel_guides",
+        "class": "shopify-section"
+      },
+      "eyebrow": "FUEL GUIDES",
+      "eyebrowHidden": "true",
+      "heading": "SAP GUIDES TO GOOD\nFUELLING AND\nBLOG POSTS",
+      "cards": [
+        {
+          "image": "/src/assets/images/shared/sap-summer-bundle-7.webp",
+          "buttonText": "MOST RECENT BLOG POST",
+          "buttonLink": "/blogs/blog/long-ride-fuelling",
+          "alt": "How do you fuel a long bike ride or race?"
+        },
+        {
+          "image": "/src/assets/images/home/fuel-guides-half-marathon.webp",
+          "buttonText": "HALF MARATHON FUEL GUIDE →",
+          "buttonLink": "/blogs/blog/half-marathon-fuel-guide",
+          "alt": ""
+        },
+        {
+          "image": "/src/assets/images/home/fuel-guides-marathon.webp",
+          "buttonText": "MARATHON FUEL GUIDE →",
+          "buttonLink": "/blogs/blog/marathon-fuel-guide",
+          "alt": ""
+        }
+      ]
+    },
+    {
+      "_template": "run-with-sap",
+      "id": "run_with_sap",
+      "_wrapper": {
+        "tag": "section",
+        "id": "shopify-section-template--26995643679107__run_with_sap",
+        "class": "shopify-section"
+      },
+      "eyebrow": "9 — RUN WITH SAP",
+      "eyebrowHidden": "true",
+      "heading": "JOIN THE\nGOOD ENERGY\nCLUB",
+      "ctaHeading": "FUEL TIPS, EVENT DROPS,\nEARLY ACCESS.",
+      "disclaimer": "One email a fortnight. Race nutrition tips, pop-up events, new product drops. No spam, ever."
+    }
+  ]
+}

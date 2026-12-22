@@ -1,0 +1,11 @@
+{
+  "code": "JE",
+  "name": "Jersey",
+  "currency": "GBP",
+  "symbol": "£",
+  "locale": "en-JE",
+  "fxFromGBP": 1,
+  "fxSource": "dummy",
+  "isDefault": false,
+  "enabled": true
+}

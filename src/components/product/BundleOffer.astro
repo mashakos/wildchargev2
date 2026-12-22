@@ -1,0 +1,71 @@
+---
+// Static "bundle & save" panel (dummy FastBundle rule). The discount itself is applied by the
+// cart engine when every item of the bundle is in the cart. Adding the set uses a tiny
+// vanilla script (event delegation) instead of an island.
+import { getEntry } from 'astro:content';
+import Price from './Price.astro';
+import { priceFor } from '../../lib/pricing';
+
+interface Props {
+  bundleId: string;
+}
+const bundle = await getEntry('bundles', Astro.props.bundleId);
+const items = bundle
+  ? await Promise.all(
+      bundle.data.items.map(async (i) => {
+        const product = await getEntry('products', i.product);
+        const variant = product?.data.variants.find((v) => v.id === i.variantId);
+        return { ...i, title: product?.data.title ?? i.product, price: priceFor(i.variantId)?.price ?? variant?.price ?? 0, available: priceFor(i.variantId)?.available ?? false };
+      }),
+    )
+  : [];
+const total = items.reduce((s, i) => s + i.price * i.quantity, 0);
+const discounted = bundle
+  ? bundle.data.discount.type === 'percentage'
+    ? Math.round(total * (1 - bundle.data.discount.value / 100))
+    : total - bundle.data.discount.value
+  : total;
+const allAvailable = items.every((i) => i.available);
+---
+
+{
+  bundle && bundle.data.active && (
+    <section class="rounded-2xl bg-cloud p-6" aria-labelledby={`bundle-${bundle.id}`}>
+      <h2 id={`bundle-${bundle.id}`} class="text-2xl">{bundle.data.title}</h2>
+      <p class="mt-2 text-sm text-graphite">{bundle.data.description}</p>
+      <ul class="mt-4 space-y-1 text-sm">
+        {items.map((i) => (
+          <li>
+            {i.quantity} × {i.title}
+          </li>
+        ))}
+      </ul>
+      <div class="mt-4 flex flex-wrap items-center justify-between gap-3">
+        <span class="flex items-baseline gap-2">
+          <Price price={discounted} compareAtPrice={total} />
+        </span>
+        <button
+          type="button"
+          class="btn-accent"
+          data-add-bundle={JSON.stringify(items.map((i) => ({ variantId: i.variantId, quantity: i.quantity })))}
+          disabled={!allAvailable}
+        >
+          {allAvailable ? 'Add bundle' : 'Bundle unavailable'}
+        </button>
+      </div>
+    </section>
+  )
+}
+
+<script>
+  import { commerce } from '../../lib/commerce';
+  import { openCart } from '../../stores/cart';
+
+  document.addEventListener('click', async (event) => {
+    const button = (event.target as HTMLElement).closest<HTMLButtonElement>('[data-add-bundle]');
+    if (!button || button.disabled) return;
+    const lines = JSON.parse(button.dataset.addBundle ?? '[]') as { variantId: string; quantity: number }[];
+    await commerce.addLines(lines);
+    openCart();
+  });
+</script>

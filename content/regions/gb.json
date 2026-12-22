@@ -1,0 +1,11 @@
+{
+  "code": "GB",
+  "name": "United Kingdom",
+  "currency": "GBP",
+  "symbol": "£",
+  "locale": "en-GB",
+  "fxFromGBP": 1,
+  "fxSource": "dummy",
+  "isDefault": true,
+  "enabled": true
+}

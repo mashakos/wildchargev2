@@ -1,0 +1,96 @@
+---
+// Mirror: React island `image-slider` — a looping, drag-to-scroll strip of 446:595 cards (slides rendered three times,
+// scrolled to the middle copy). Same DOM/classes; the loop + drag is a small vanilla script (no animation library needed).
+import PImg from '../../port/PImg.astro';
+import type { SectionProps } from '../../../lib/port/types';
+
+interface Slide { image: string; quote?: string; attribution?: string }
+const { section } = Astro.props as SectionProps<{ name: string; slides: Slide[] }>;
+const copies = [0, 1, 2];
+const slides = section.slides;
+---
+<section id={`image-slider-${section.id}`} class="image-slider">
+  <div data-island="image-slider">
+    <section class="overflow-hidden py-16 md:py-24">
+      <div class="mx-auto">
+        <div
+          class="-mx-4 px-[42px] md:mx-0 md:px-0 flex gap-4 md:gap-[24px] overflow-x-auto no-scrollbar snap-x snap-mandatory md:snap-none pb-2 select-none cursor-grab"
+          data-drag-loop
+          data-count={slides.length}
+        >
+          {
+            copies.flatMap((c) =>
+              slides.map((s, i) => (
+                <div class="relative snap-center min-w-[90%] md:min-w-0 md:w-[370px] lg:max-w-[370px] lg:basis-[calc((100%-48px)/3)] shrink-0" aria-hidden={c !== 1 ? 'true' : undefined}>
+                  <div class="relative aspect-446/595 w-full rounded-[18px] overflow-hidden">
+                    <PImg src={s.image} alt={`${section.name} ${i + 1}`} class="absolute inset-0 w-full h-full object-cover select-none" draggable="false" widths={[340, 468, 740]} sizes="(min-width: 768px) 370px, 90vw" />
+                    {s.quote && (
+                      <div class="pointer-events-none absolute inset-0 flex items-center justify-center px-6 md:px-8">
+                        <p class="max-w-[220px] sm:max-w-[250px] md:max-w-[279px] text-center font-sans text-[22px] leading-[22px] md:text-[28px] md:leading-[27px] tracking-[-1.1px] md:tracking-[-1.4px] uppercase text-sap-white whitespace-pre-line">{s.quote}</p>
+                      </div>
+                    )}
+                    {s.attribution && (
+                      <div class="pointer-events-none absolute bottom-5 left-5 md:bottom-6 md:left-[29px] max-w-[171px]">
+                        <p class="font-brand text-[12px] leading-[14px] md:text-[14px] md:leading-[16px] uppercase text-sap-white whitespace-pre-line">{s.attribution}</p>
+                      </div>
+                    )}
+                  </div>
+                </div>
+              )),
+            )
+          }
+        </div>
+      </div>
+    </section>
+  </div>
+</section>
+<script>
+  // Infinite drag-scroll: start on the middle copy, wrap seamlessly at either edge, mouse-drag to scroll.
+  document.querySelectorAll<HTMLElement>('[data-drag-loop]').forEach((el) => {
+    const n = Number(el.dataset.count);
+    const kids = Array.from(el.children) as HTMLElement[];
+    if (!n || kids.length < n * 3) return;
+    const centre = (i: number) => Math.max(0, kids[i].offsetLeft - (el.clientWidth - kids[i].offsetWidth) / 2);
+    const period = () => centre(n * 2) - centre(n);
+    const home = () => el.scrollTo({ left: centre(n), behavior: 'auto' });
+    home();
+    window.addEventListener('resize', home, { passive: true });
+    let wrapping = false;
+    el.addEventListener(
+      'scroll',
+      () => {
+        if (wrapping) return;
+        const p = period();
+        if (!p) return;
+        const low = centre(n) - p * 0.5;
+        const high = centre(n) + p * 0.5;
+        if (el.scrollLeft < low || el.scrollLeft > high) {
+          wrapping = true;
+          el.scrollLeft += el.scrollLeft < low ? p : -p;
+          requestAnimationFrame(() => (wrapping = false));
+        }
+      },
+      { passive: true },
+    );
+    let down = false;
+    let startX = 0;
+    let startLeft = 0;
+    el.addEventListener('pointerdown', (e) => {
+      if (e.pointerType !== 'mouse') return;
+      down = true;
+      startX = e.clientX;
+      startLeft = el.scrollLeft;
+      el.classList.replace('cursor-grab', 'cursor-grabbing');
+      el.style.scrollSnapType = 'none';
+    });
+    window.addEventListener('pointermove', (e) => {
+      if (down) el.scrollLeft = startLeft - (e.clientX - startX);
+    });
+    window.addEventListener('pointerup', () => {
+      if (!down) return;
+      down = false;
+      el.classList.replace('cursor-grabbing', 'cursor-grab');
+      el.style.scrollSnapType = '';
+    });
+  });
+</script>

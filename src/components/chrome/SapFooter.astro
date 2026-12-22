@@ -1,0 +1,43 @@
+---
+// Mirror: sections/sap_footer (+ the region dropdown as a Preact island). No form here submits anywhere.
+import { getEntry } from 'astro:content';
+import RegionSelector from '../islands/RegionSelector';
+import { getRegions } from '../../lib/catalog';
+const chrome = (await getEntry('chrome', 'chrome'))!.data;
+const f = chrome.footer;
+const regions = await getRegions();
+const ext = (l: { external: boolean }) => (l.external ? { target: '_blank', rel: 'noopener' } : {});
+---
+<div id="shopify-section-sap_footer" class="shopify-section shopify-section-group-footer-group sap-footer-wrapper">
+  <footer class="sap-footer" id="footer">
+    <div class="sap-footer__container">
+      <div class="sap-footer__columns">
+        {
+          f.columns.map((col) => (
+            <div class="sap-footer__column">
+              {col.links.map((l) => (
+                <a class="sap-footer__link" href={l.href} {...ext(l)}>{l.label}</a>
+              ))}
+            </div>
+          ))
+        }
+        <div class="sap-footer__column">
+          <a class="sap-footer__link" href={f.account.href}>{f.account.label}</a>
+          {f.regionSelector && <RegionSelector client:idle regions={regions} />}
+          <span class="sap-footer__combined-link">
+            <a class="sap-footer__link" href={f.credits[0].href} {...ext(f.credits[0])}>{f.credits[0].label}</a>
+            <span class="sap-footer__text">AND</span>
+            <a class="sap-footer__link" href={f.credits[1].href} {...ext(f.credits[1])}>{f.credits[1].label}</a>
+          </span>
+          <span class="sap-footer__privacy-wrapper">
+            <a class="sap-footer__link" href={f.privacy.href}>{f.privacy.label}</a>
+            <span class="sap-footer__text">AND</span>
+            {/* TODO(consent): the original opens Shopify's privacy banner; no consent app is loaded in the prototype. */}
+            <a class="sap-footer__link sap-footer__cookies-btn" href="/policies/privacy-policy">{f.cookiesLabel}</a>
+          </span>
+        </div>
+      </div>
+      <div class="sap-footer__copyright">{f.copyright}</div>
+    </div>
+  </footer>
+</div>

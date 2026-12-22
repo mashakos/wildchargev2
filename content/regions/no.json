@@ -1,0 +1,11 @@
+{
+  "code": "NO",
+  "name": "Norway",
+  "currency": "GBP",
+  "symbol": "£",
+  "locale": "en-NO",
+  "fxFromGBP": 1,
+  "fxSource": "dummy",
+  "isDefault": false,
+  "enabled": true
+}

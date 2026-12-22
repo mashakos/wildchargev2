@@ -1,0 +1,11 @@
+{
+  "code": "GI",
+  "name": "Gibraltar",
+  "currency": "GBP",
+  "symbol": "£",
+  "locale": "en-GI",
+  "fxFromGBP": 1,
+  "fxSource": "dummy",
+  "isDefault": false,
+  "enabled": true
+}

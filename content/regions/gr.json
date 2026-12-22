@@ -1,0 +1,11 @@
+{
+  "code": "GR",
+  "name": "Greece",
+  "currency": "EUR",
+  "symbol": "€",
+  "locale": "en-GR",
+  "fxFromGBP": 1.17,
+  "fxSource": "dummy",
+  "isDefault": false,
+  "enabled": true
+}

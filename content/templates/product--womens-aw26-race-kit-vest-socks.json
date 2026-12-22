@@ -1,0 +1,331 @@
+{
+  "page": "product--womens-aw26-race-kit-vest-socks",
+  "route": "/products/womens-aw26-race-kit-vest-socks",
+  "source": "products/womens-aw26-race-kit-vest-socks.html",
+  "sections": [
+    {
+      "_template": "wordmark-hero",
+      "id": "hero_react_bundle",
+      "_wrapper": {
+        "tag": "section",
+        "id": "shopify-section-template--30105130402179__hero_react_bundle",
+        "class": "shopify-section"
+      },
+      "wordmarkLink": true
+    },
+    {
+      "_template": "shop-product",
+      "id": "shop_product_merch",
+      "_wrapper": {
+        "tag": "div",
+        "id": "shopify-section-template--30105130402179__shop_product_merch",
+        "class": "shopify-section"
+      },
+      "sectionClass": "",
+      "heading": "WOMENS AW26 RACE KIT - VEST & SOCKS",
+      "mobileTitle": [
+        "WOMENS AW26 RACE KIT - VEST & SOCKS"
+      ],
+      "leftTitle": [
+        "WOMENS AW26 RACE KIT - VEST & SOCKS"
+      ],
+      "visual": {
+        "kind": "image",
+        "src": "/src/assets/images/shared/0g7a55251.webp",
+        "alt": "WOMENS AW26 RACE KIT - VEST & SOCKS"
+      },
+      "mobileVisual": {
+        "kind": "image",
+        "src": "/src/assets/images/shared/0g7a55251.webp",
+        "alt": "WOMENS AW26 RACE KIT - VEST & SOCKS"
+      },
+      "main": [
+        {
+          "t": "spacer"
+        },
+        {
+          "t": "header",
+          "items": [
+            {
+              "t": "switcher",
+              "className": "shop-product__title-switcher shop-product__title-switcher--stacked",
+              "pills": [
+                {
+                  "label": "MENS AW26 RACE KIT - VEST & SOCKS",
+                  "href": "/products/mens-aw26-race-kit-vest-socks",
+                  "current": false,
+                  "className": "shop-product__title-pill shop-product__title-pill--alt"
+                },
+                {
+                  "label": "WOMENS AW26 RACE KIT - VEST & SOCKS",
+                  "href": null,
+                  "current": true,
+                  "className": "shop-product__title-pill shop-product__title-pill--current"
+                }
+              ]
+            },
+            {
+              "t": "titleRow",
+              "title": "WOMENS AW26 RACE KIT - VEST & SOCKS"
+            },
+            {
+              "t": "divider"
+            },
+            {
+              "t": "description",
+              "richtext": true,
+              "text": "Rep GOOD ENERGY on the streets this AW26 Race season. Vest fits true to size.",
+              "infoRows": [
+                "Pick your bottle - use the following codes at checkout to add the bottle:",
+                "- Code BER: Berlin race bottle",
+                "- Code AMS: Amsterdam race bottle",
+                "- Code VLC: Valencia race bottle",
+                "- Code SAPBIDEON: SAP race bottle"
+              ]
+            },
+            {
+              "t": "divider"
+            }
+          ]
+        },
+        {
+          "t": "form",
+          "mode": "variants",
+          "caseButtons": [],
+          "optionLabels": [],
+          "benefits": [],
+          "intervals": [],
+          "addText": "Add to cart",
+          "restock": false,
+          "restockText": null,
+          "footerHighlight": null,
+          "footerText": "Duties and taxes included",
+          "qtyRowSingle": false
+        }
+      ],
+      "accordion": [
+        {
+          "title": "SHIPPING",
+          "className": "shop-product__details",
+          "contentClass": "details-content",
+          "open": false,
+          "blocks": [
+            {
+              "type": "p",
+              "lines": [
+                "UK",
+                "- FREE SHIPPING ON ORDERS OVER 40.00",
+                "- 48H AND 24H TRACKED",
+                "INTERNATIONAL",
+                "- PRICE INCLUDES TAXES AND CUSTOMS",
+                "- SHIPPING VARIES BY COUNTRY",
+                "- 3–7 DAYS TRACKED"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "FAQ",
+          "className": "shop-product__details",
+          "contentClass": "details-content",
+          "open": false,
+          "blocks": [
+            {
+              "type": "link",
+              "href": "/pages/faq",
+              "label": "FAQ PAGE"
+            }
+          ]
+        }
+      ],
+      "stickyMode": "always",
+      "hasReviewsModal": false
+    },
+    {
+      "_template": "field-tested",
+      "id": "field_tested_YYkjmV",
+      "_wrapper": {
+        "tag": "section",
+        "id": "shopify-section-template--30105130402179__field_tested_YYkjmV",
+        "class": "shopify-section"
+      },
+      "sectionId": "template--30105130402179__field_tested_YYkjmV",
+      "eyebrow": "",
+      "heading": "Trusted by runners.\nENJOYED BY RUNNERS.",
+      "source": "ON JUNIP",
+      "readAllLabel": "READ ALL REVIEWS",
+      "useJunip": "true",
+      "reviewFilter": "five_star",
+      "onlyVerified": "true",
+      "shopifyProductId": "",
+      "reviews": [
+        {
+          "title": "Best on the market!!!",
+          "text": "\"I've never got on with standard gels — hard to take and full of things I'd rather avoid. SAP was a game changer on marathon day. Natural, easy to use, sustained energy to the finish. Didn't hit the wall once. 10/10.\"",
+          "author": "Rosie P",
+          "verifiedLabel": "VERIFIED"
+        },
+        {
+          "title": "GAME CHANGER",
+          "text": "\"I've never got on with standard gels — hard to take and full of things I'd rather avoid. SAP was a game changer on marathon day. Natural, easy to use, sustained energy to the finish. Didn't hit the wall once. 10/10.\"",
+          "author": "Rosie P",
+          "verifiedLabel": "VERIFIED"
+        },
+        {
+          "title": "Honestly the best",
+          "text": "\"I've never got on with standard gels — hard to take and full of things I'd rather avoid. SAP was a game changer on marathon day. Natural, easy to use, sustained energy to the finish. Didn't hit the wall once. 10/10.\"",
+          "author": "Rosie P",
+          "verifiedLabel": "VERIFIED"
+        },
+        {
+          "title": "Crème de la crème",
+          "text": "\"I've never got on with standard gels — hard to take and full of things I'd rather avoid. SAP was a game changer on marathon day. Natural, easy to use, sustained energy to the finish. Didn't hit the wall once. 10/10.\"",
+          "author": "Rosie P",
+          "verifiedLabel": "VERIFIED"
+        },
+        {
+          "title": "Finally a gel that doesn't make me feel sick",
+          "text": "\"Used it for my marathon and felt great the whole way. No stomach issues, no crash — just smooth energy from start to finish.\"",
+          "author": "Rosie P",
+          "verifiedLabel": "VERIFIED"
+        },
+        {
+          "title": "Best on the market!!!",
+          "text": "\"I've never got on with standard gels — hard to take and full of things I'd rather avoid. SAP was a game changer on marathon day. Natural, easy to use, sustained energy to the finish. Didn't hit the wall once. 10/10.\"",
+          "author": "Rosie P",
+          "verifiedLabel": "VERIFIED"
+        }
+      ],
+      "slides": [
+        {
+          "image": "/src/assets/images/products/_shared/0g7a5706.webp",
+          "quote": "",
+          "attribution": ""
+        },
+        {
+          "image": "/src/assets/images/products/_shared/0g7a5077.webp",
+          "quote": "",
+          "attribution": ""
+        },
+        {
+          "image": "/src/assets/images/products/_shared/0g7a5662.webp",
+          "quote": "",
+          "attribution": ""
+        },
+        {
+          "image": "/src/assets/images/products/_shared/0g7a5162.webp",
+          "quote": "",
+          "attribution": ""
+        },
+        {
+          "image": "/src/assets/images/shared/0g7a5695.webp",
+          "quote": "",
+          "attribution": ""
+        },
+        {
+          "image": "/src/assets/images/products/womens-aw26-race-kit-vest-socks/0g7a5416.webp",
+          "quote": "",
+          "attribution": ""
+        },
+        {
+          "image": "/src/assets/images/products/womens-aw26-race-kit-vest-socks/0g7a5525.webp",
+          "quote": "",
+          "attribution": ""
+        },
+        {
+          "image": "/src/assets/images/products/womens-aw26-race-kit-vest-socks/0g7a5758.webp",
+          "quote": "",
+          "attribution": ""
+        },
+        {
+          "image": "/src/assets/images/products/womens-aw26-race-kit-vest-socks/0g7a5723.webp",
+          "quote": "",
+          "attribution": ""
+        },
+        {
+          "image": "/src/assets/images/products/womens-aw26-race-kit-vest-socks/0g7a5740-1.webp",
+          "quote": "",
+          "attribution": ""
+        },
+        {
+          "image": "/src/assets/images/products/womens-aw26-race-kit-vest-socks/0g7a5729.webp",
+          "quote": "",
+          "attribution": ""
+        },
+        {
+          "image": "/src/assets/images/products/womens-aw26-race-kit-vest-socks/0g7a5479.webp",
+          "quote": "",
+          "attribution": ""
+        },
+        {
+          "image": "/src/assets/images/products/womens-aw26-race-kit-vest-socks/0g7a5851.webp",
+          "quote": "",
+          "attribution": ""
+        },
+        {
+          "image": "/src/assets/images/products/womens-aw26-race-kit-vest-socks/0g7a5758-1.webp",
+          "quote": "",
+          "attribution": ""
+        },
+        {
+          "image": "/src/assets/images/products/womens-aw26-race-kit-vest-socks/0g7a58511.webp",
+          "quote": "",
+          "attribution": ""
+        },
+        {
+          "image": "/src/assets/images/products/womens-aw26-race-kit-vest-socks/0g7a5775.webp",
+          "quote": "",
+          "attribution": ""
+        },
+        {
+          "image": "/src/assets/images/products/womens-aw26-race-kit-vest-socks/0g7a57951.webp",
+          "quote": "",
+          "attribution": ""
+        },
+        {
+          "image": "/src/assets/images/products/womens-aw26-race-kit-vest-socks/0g7a57401.webp",
+          "quote": "",
+          "attribution": ""
+        },
+        {
+          "image": "/src/assets/images/products/womens-aw26-race-kit-vest-socks/0g7a57291.webp",
+          "quote": "",
+          "attribution": ""
+        },
+        {
+          "image": "/src/assets/images/shared/0g7a57231.webp",
+          "quote": "",
+          "attribution": ""
+        },
+        {
+          "image": "/src/assets/images/products/_shared/0g7a56951.webp",
+          "quote": "",
+          "attribution": ""
+        },
+        {
+          "image": "/src/assets/images/products/_shared/0g7a48861.webp",
+          "quote": "",
+          "attribution": ""
+        }
+      ]
+    },
+    {
+      "_template": "why-accordion",
+      "id": "why_accordion_djUXYp",
+      "_wrapper": {
+        "tag": "section",
+        "id": "shopify-section-template--30105130402179__why_accordion_djUXYp",
+        "class": "shopify-section"
+      }
+    },
+    {
+      "_template": "compare-table",
+      "id": "compare_table_8dcpex",
+      "_wrapper": {
+        "tag": "section",
+        "id": "shopify-section-template--30105130402179__compare_table_8dcpex",
+        "class": "shopify-section"
+      }
+    }
+  ]
+}

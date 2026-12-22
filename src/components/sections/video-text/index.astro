@@ -1,0 +1,32 @@
+---
+// Ported 1:1 from the mirror (b3g1-bundle.html [id="shopify-section-video_text_b3g1"]). Markup/classes are the mirror's; text and media come from the section props.
+import PVideo from '../../port/PVideo.astro';
+import type { SectionProps } from '../../../lib/port/types';
+type Props = SectionProps<any>;
+const { section } = Astro.props as Props;
+---
+<section id={`video-text-${section.id}`} class="video-text">
+    <div data-island="video-text">
+        <section class="bg-white font-sans">
+            <div class="relative mx-auto max-w-[1440px] overflow-hidden rounded-[18px] bg-black h-[520px] md:h-auto md:aspect-[1440/746]">
+                <PVideo src={section.video} poster={section.poster} autoplay={false} loop muted={false} playsinline
+                        controls={false}
+                        class="pointer-events-none absolute inset-0 h-full w-full select-none object-cover"
+                        aria-label={section.heading}/>
+                <div class="absolute inset-0 flex items-center justify-center px-6"><p
+                        class="max-w-[628px] whitespace-pre-line text-center text-[30px] leading-[30px] tracking-[-1.5px] md:text-[50px] md:leading-[48px] md:tracking-[-2.5px] uppercase">
+                    <span class="block text-[#C0C0C0]">{section.label}</span><span
+                        class="block text-white">{section.heading}</span></p></div>
+            </div>
+        </section>
+    </div>
+</section>
+<script>
+  // Mirror behaviour: play when >=35% visible, pause otherwise.
+  document.querySelectorAll<HTMLVideoElement>('.video-text video').forEach((v) => {
+    new IntersectionObserver(([e]) => {
+      if (e.intersectionRatio >= 0.35) v.play().catch(() => {});
+      else v.pause();
+    }, { threshold: [0, 0.35, 1] }).observe(v);
+  });
+</script>

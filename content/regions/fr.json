@@ -1,0 +1,11 @@
+{
+  "code": "FR",
+  "name": "France",
+  "currency": "EUR",
+  "symbol": "€",
+  "locale": "en-FR",
+  "fxFromGBP": 1.17,
+  "fxSource": "dummy",
+  "isDefault": false,
+  "enabled": true
+}

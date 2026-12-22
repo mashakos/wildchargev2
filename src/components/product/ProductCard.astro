@@ -1,0 +1,44 @@
+---
+import Img from '../media/Img.astro';
+import Price from './Price.astro';
+import RatingStars from './RatingStars.astro';
+import { firstImagePath, type ProductEntry } from '../../lib/catalog';
+import { priceFor } from '../../lib/pricing';
+import { getEntry } from 'astro:content';
+
+interface Props {
+  product: ProductEntry;
+  eager?: boolean;
+}
+const { product, eager = false } = Astro.props;
+const p = product.data;
+const prices = p.variants.map((v) => priceFor(v.id)?.price ?? v.price);
+const min = Math.min(...prices);
+const available = p.variants.some((v) => priceFor(v.id)?.available ?? v.available);
+const firstVariant = p.variants[0];
+const compareAt = p.variants.length === 1 ? (priceFor(firstVariant.id)?.compareAtPrice ?? firstVariant.compareAtPrice) : null;
+const review = p.review ? await getEntry('reviews', p.review) : undefined;
+---
+
+<article class="group relative flex flex-col">
+  <div class="relative overflow-hidden rounded-2xl bg-cloud">
+    <Img
+      src={firstImagePath(product)}
+      alt={p.title}
+      class="aspect-[4/5] w-full object-cover transition duration-500 group-hover:scale-105"
+      sizes="(min-width: 1024px) 25vw, (min-width: 640px) 50vw, 100vw"
+      widths={[320, 480, 640, 960]}
+      loading={eager ? 'eager' : 'lazy'}
+      aspect="4/5"
+    />
+    {!available && <span class="absolute left-3 top-3 rounded-full bg-white px-3 py-1 text-xs font-bold uppercase">Sold out</span>}
+    {p.subscription.enabled && available && <span class="absolute left-3 top-3 rounded-full bg-maple px-3 py-1 text-xs font-bold uppercase text-white">Subscribe &amp; save</span>}
+  </div>
+  <div class="mt-4 flex flex-1 flex-col gap-1">
+    <h3 class="text-lg leading-tight">
+      <a href={`/products/${p.handle}`} class="after:absolute after:inset-0">{p.title}</a>
+    </h3>
+    {review && <RatingStars value={review.data.ratingValue} count={review.data.ratingCount} />}
+    <Price price={min} compareAtPrice={compareAt} from={new Set(prices).size > 1} class="mt-auto pt-2" />
+  </div>
+</article>

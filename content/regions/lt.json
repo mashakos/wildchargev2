@@ -1,0 +1,11 @@
+{
+  "code": "LT",
+  "name": "Lithuania",
+  "currency": "EUR",
+  "symbol": "€",
+  "locale": "en-LT",
+  "fxFromGBP": 1.17,
+  "fxSource": "dummy",
+  "isDefault": false,
+  "enabled": true
+}

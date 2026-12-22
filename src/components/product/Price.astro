@@ -1,0 +1,26 @@
+---
+// Server-rendered GBP price. The vanilla price localiser (src/scripts/price-localizer.ts)
+// rewrites `[data-price-gbp]` nodes when the visitor picks another region — no island needed.
+import { formatMoney } from '../../lib/money';
+
+interface Props {
+  price: number;
+  compareAtPrice?: number | null;
+  from?: boolean;
+  class?: string;
+}
+const { price, compareAtPrice, from = false, class: className } = Astro.props;
+const onSale = compareAtPrice != null && compareAtPrice > price;
+---
+
+<span class:list={['inline-flex items-baseline gap-2', className]}>
+  {from && <span class="text-sm text-graphite">From</span>}
+  <span data-price-gbp={price} class="font-bold">{formatMoney(price)}</span>
+  {
+    onSale && (
+      <s data-price-gbp={compareAtPrice} class="text-sm text-mist">
+        {formatMoney(compareAtPrice)}
+      </s>
+    )
+  }
+</span>

@@ -1,0 +1,11 @@
+{
+  "code": "MC",
+  "name": "Monaco",
+  "currency": "EUR",
+  "symbol": "€",
+  "locale": "en-MC",
+  "fxFromGBP": 1.17,
+  "fxSource": "dummy",
+  "isDefault": false,
+  "enabled": true
+}

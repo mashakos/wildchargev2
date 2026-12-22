@@ -1,0 +1,58 @@
+---
+// Local-only image component. Resolves `/src/assets/images/...` content paths through
+// astro:assets (WebP output, responsive widths, intrinsic size to prevent CLS).
+// Missing (not-yet-converted) files render a placeholder and are listed by `npm run media:check`.
+import { Image } from 'astro:assets';
+import { resolveImage } from '../../lib/media/images';
+
+interface Props {
+  src: string | null | undefined;
+  alt: string;
+  widths?: number[];
+  sizes?: string;
+  class?: string;
+  loading?: 'eager' | 'lazy';
+  fetchpriority?: 'high' | 'low' | 'auto';
+  aspect?: string; // e.g. "4/5", used for placeholders
+}
+
+const {
+  src,
+  alt,
+  widths = [320, 640, 960, 1280],
+  sizes = '(min-width: 1024px) 50vw, 100vw',
+  class: className,
+  loading = 'lazy',
+  fetchpriority = 'auto',
+  aspect = '1/1',
+} = Astro.props;
+const resolved = resolveImage(src);
+---
+
+{
+  resolved.missing ? (
+    <img
+      src={resolved.src.src}
+      alt={alt}
+      class:list={[className, 'bg-cloud object-cover']}
+      style={`aspect-ratio:${aspect}`}
+      loading={loading}
+      decoding="async"
+      data-missing-asset={resolved.path ?? 'none'}
+      width="800"
+      height="800"
+    />
+  ) : (
+    <Image
+      src={resolved.src}
+      alt={alt}
+      widths={widths.filter((w) => w <= resolved.src.width)}
+      sizes={sizes}
+      format="webp"
+      class={className}
+      loading={loading}
+      fetchpriority={fetchpriority}
+      decoding="async"
+    />
+  )
+}

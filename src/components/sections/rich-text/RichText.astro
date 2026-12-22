@@ -1,0 +1,43 @@
+---
+// Renders a Tina-style rich-text AST (root / paragraph / list / list-item / link / text{bold}) with the mirror's classes.
+// Recursive (Astro.self). Used by the FAQ cards; reusable by any section whose copy is stored as rich text.
+export interface RichNode {
+  type: string;
+  children?: RichNode[];
+  value?: string;
+  bold?: boolean;
+  listType?: 'unordered' | 'ordered';
+  url?: string;
+  target?: string;
+  title?: string;
+}
+interface Props {
+  node: RichNode;
+}
+const { node } = Astro.props;
+const kids = node.children ?? [];
+const href = (u = '') => u.replace(/^\/a\/account\/login$/, '/a/account/login');
+---
+{
+  node.type === 'root' ? (
+    kids.map((c) => <Astro.self node={c} />)
+  ) : node.type === 'paragraph' ? (
+    <p class="m-0 whitespace-pre-line">
+      {kids.map((c) => <Astro.self node={c} />)}
+    </p>
+  ) : node.type === 'list' ? (
+    node.listType === 'ordered' ? (
+      <ol class="list-decimal pl-[18px] m-0">{kids.map((c) => <Astro.self node={c} />)}</ol>
+    ) : (
+      <ul class="list-disc pl-[18px] m-0">{kids.map((c) => <Astro.self node={c} />)}</ul>
+    )
+  ) : node.type === 'list-item' ? (
+    <li class="m-0 whitespace-pre-line">{kids.map((c) => <Astro.self node={c} />)}</li>
+  ) : node.type === 'link' ? (
+    <a href={href(node.url)} target={node.target} title={node.title} style="text-decoration: underline;">
+      {kids.map((c) => <Astro.self node={c} />)}
+    </a>
+  ) : node.type === 'text' ? (
+    node.bold ? <strong>{node.value}</strong> : <span>{node.value}</span>
+  ) : null
+}

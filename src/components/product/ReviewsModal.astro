@@ -1,0 +1,88 @@
+---
+// Mirror: the `.shop-product__reviews` button + `.reviews-modal` overlay (Junip). Junip is not loaded: the crawl only has
+// the aggregate rating, so the summary and the overlay render that snapshot statically (content/reviews/*.json).
+// TODO(junip): re-enable the widgets (`.junip-product-summary` / `.junip-product-review`) when a Junip store key exists.
+import { getEntry } from 'astro:content';
+
+interface Props {
+  /** reviews collection id, e.g. "sap-drink-mix" */
+  reviewId: string | null | undefined;
+  modalId: string;
+  /** render the summary button (true) or just the overlay (false) */
+  part: 'button' | 'modal';
+}
+const { reviewId, modalId, part } = Astro.props;
+const entry = reviewId ? await getEntry('reviews', reviewId.replace(/^content\/reviews\//, '').replace(/\.json$/, '')) : undefined;
+const r = entry?.data;
+const star = 'M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z';
+const filled = r ? Math.round(r.ratingValue) : 0;
+---
+{
+  r && part === 'button' && (
+    <button type="button" class="shop-product__reviews" data-reviews-open={modalId} aria-label="View reviews">
+      <span class="junip-product-summary">
+        <span class="junip-product-summary-stars">
+          {Array.from({ length: 5 }, (_, i) => (
+            <svg viewBox="0 0 24 24" aria-hidden="true" style={i < filled ? undefined : 'opacity:.25'}>
+              <path d={star} />
+            </svg>
+          ))}
+        </span>
+        <span class="junip-product-summary-review-count">{r.ratingValue.toFixed(1)} ({r.ratingCount})</span>
+      </span>
+    </button>
+  )
+}
+{
+  r && part === 'modal' && (
+    <div class="reviews-modal" id={modalId} aria-hidden="true">
+      <div class="reviews-modal__backdrop" data-reviews-close></div>
+      <div class="reviews-modal__container" role="dialog" aria-modal="true" aria-label="Customer reviews">
+        <button type="button" class="reviews-modal__close" data-reviews-close aria-label="Close reviews">
+          <svg viewBox="0 0 24 24" width="24" height="24" fill="none" aria-hidden="true">
+            <path d="M5 5l14 14M19 5L5 19" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" />
+          </svg>
+        </button>
+        <div class="reviews-modal__content">
+          <span class="junip-product-review">
+            <span class="junip-product-summary">
+              <span class="junip-product-summary-stars">
+                {Array.from({ length: 5 }, (_, i) => (
+                  <svg viewBox="0 0 24 24" aria-hidden="true" style={i < filled ? undefined : 'opacity:.25'}>
+                    <path d={star} />
+                  </svg>
+                ))}
+              </span>
+              <span class="junip-product-summary-review-count">{r.ratingValue.toFixed(2)} / 5 · {r.ratingCount} reviews</span>
+            </span>
+          </span>
+        </div>
+      </div>
+    </div>
+  )
+}
+<script>
+  // Open / close the overlay (zero dependencies; the open state is the theme's `.is-open` class).
+  const modals = () => document.querySelectorAll<HTMLElement>('.reviews-modal');
+  const close = (m: HTMLElement) => {
+    m.classList.remove('is-open');
+    m.setAttribute('aria-hidden', 'true');
+    document.documentElement.style.overflow = '';
+  };
+  document.addEventListener('click', (e) => {
+    const t = e.target as HTMLElement;
+    const opener = t.closest<HTMLElement>('[data-reviews-open]');
+    if (opener) {
+      const m = document.getElementById(opener.dataset.reviewsOpen!);
+      if (m) {
+        m.classList.add('is-open');
+        m.setAttribute('aria-hidden', 'false');
+        document.documentElement.style.overflow = 'hidden';
+      }
+      return;
+    }
+    const closer = t.closest<HTMLElement>('[data-reviews-close]');
+    if (closer) close(closer.closest<HTMLElement>('.reviews-modal')!);
+  });
+  document.addEventListener('keydown', (e) => e.key === 'Escape' && modals().forEach(close));
+</script>

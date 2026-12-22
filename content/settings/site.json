@@ -1,0 +1,26 @@
+{
+  "name": "WILDCHARGE",
+  "tagline": "Cold-extracted Shilajit in a single-serve stick",
+  "description": "Clean, caffeine-free energy made from raw Shilajit resin - no extracts, no fluff, just nature.",
+  "defaultRegion": "content/regions/gb.json",
+  "defaultOgImage": "/src/assets/images/shared/why-sap-image.webp",
+  "twitterHandle": null,
+  "social": {
+    "instagram": "https://www.instagram.com/wildcharge/"
+  },
+  "navigation": [
+    {
+      "label": "Shop fuel",
+      "href": "/collections/fuel"
+    },
+    {
+      "label": "Merch",
+      "href": "/collections/merch"
+    },
+    {
+      "label": "All products",
+      "href": "/collections/all"
+    }
+  ],
+  "announcement": "Free UK shipping on subscriptions"
+}

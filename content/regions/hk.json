@@ -1,0 +1,11 @@
+{
+  "code": "HK",
+  "name": "Hong Kong SAR",
+  "currency": "HKD",
+  "symbol": "$",
+  "locale": "en-HK",
+  "fxFromGBP": 9.9,
+  "fxSource": "dummy",
+  "isDefault": false,
+  "enabled": true
+}

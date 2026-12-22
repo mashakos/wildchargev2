@@ -1,0 +1,43 @@
+---
+// Mirror: homepage `video_text` (island `image-text`). `mediaType: "vimeo"` renders the original muted, looping Vimeo
+// background iframe (kept on request; TODO(vimeo): swap for a local .webm via `mediaType: "video"` to go fully offline).
+// The local still sits underneath as the load-time fallback. Zero JS.
+import PImg from '../../port/PImg.astro';
+import PVideo from '../../port/PVideo.astro';
+import type { SectionProps } from '../../../lib/port/types';
+const { section: s } = Astro.props as SectionProps<{
+  mediaType: string; imageUrl?: string; videoUrl?: string; videoPoster?: string; text?: string; textColor?: string; buttonText?: string; buttonLink?: string;
+}>;
+const vimeoId = s.mediaType === 'vimeo' ? (s.videoUrl ?? '').match(/vimeo\.com\/(?:video\/)?(\d+)/)?.[1] : undefined;
+const textColor = s.textColor === 'white' ? 'text-white' : 'text-[#C0C0C0]';
+---
+<section id="image-text" class="image-text">
+  <div data-island="image-text">
+    <section class="bg-white px-4 py-[100px]">
+      <div class="relative w-full max-w-[1156px] mx-auto aspect-108/135 md:aspect-34/21 rounded-[8px] md:rounded-[18px] overflow-hidden bg-[#E7E7E7]">
+        {vimeoId
+          ? (
+            <>
+              {s.imageUrl && <PImg src={s.imageUrl} alt="" class="absolute inset-0 w-full h-full object-cover" />}
+              <div class="absolute inset-0 flex items-center justify-center overflow-hidden pointer-events-none [container-type:size]">
+                <iframe class="w-[max(100cqw,calc(100cqh*16/9))] h-[max(100cqh,calc(100cqw*9/16))] min-w-full min-h-full shrink-0 pointer-events-none" src={`https://player.vimeo.com/video/${vimeoId}?autoplay=1&muted=1&loop=1&background=1&playsinline=1&autopause=0&preload=auto`} allow="autoplay; fullscreen; picture-in-picture" allowfullscreen style="border:0" title="Our story" loading="lazy"></iframe>
+              </div>
+            </>
+          )
+          : s.mediaType === 'video'
+          ? <PVideo src={s.videoUrl} poster={s.videoPoster} class="absolute inset-0 w-full h-full object-cover pointer-events-none" preload="auto" />
+          : s.imageUrl && <PImg src={s.imageUrl} alt="" class="absolute inset-0 w-full h-full object-cover" />}
+        {s.text && (
+          <div class="absolute inset-0 flex items-center justify-center px-4">
+            <p class:list={['text-center font-sans text-[22px] leading-[22px] md:text-[30px] md:leading-[31px] tracking-[-1.5px] uppercase whitespace-pre-line', textColor]}>{s.text}</p>
+          </div>
+        )}
+        {s.buttonText && s.buttonLink && (
+          <div class="absolute bottom-4 right-4 md:bottom-6 md:right-6">
+            <a href={s.buttonLink} class="font-brand h-[40px] min-w-[100px] px-[20px] rounded-[7px] bg-white text-black hover:bg-white/90 uppercase inline-flex items-center justify-center cursor-pointer text-[14px]">{s.buttonText}</a>
+          </div>
+        )}
+      </div>
+    </section>
+  </div>
+</section>

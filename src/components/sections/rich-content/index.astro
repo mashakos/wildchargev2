@@ -1,0 +1,38 @@
+---
+// Static UI only (TODO(consent): the original posts to Shopify's privacy-banner API; nothing is submitted here).
+// Ported 1:1 from the mirror (data-sharing-opt-out.html [id="shopify-section-template--26995643744643__main"]). Markup/classes are the mirror's; text and media come from the section props.
+
+import type { SectionProps } from '../../../lib/port/types';
+type Props = SectionProps;
+const { section } = Astro.props as Props;
+---
+ <div class="section-background color-scheme-1"></div> <div class="section page-width-content color-scheme-1"> <div class="
+      spacing-style
+      layout-panel-flex
+      layout-panel-flex--column
+      section-content-wrapper
+      mobile-column
+    " style="
+      --flex-direction: column; --flex-wrap: nowrap; --flex-wrap-mobile: wrap;
+
+--gap: max(24px, calc(var(--gap-scale, 1.0) * 32px));
+
+--horizontal-alignment: ; --vertical-alignment: ;
+--vertical-alignment-mobile: ;
+
+      --padding-block-start: max(20px, calc(var(--spacing-scale) * 80px));--padding-block-end: max(20px, calc(var(--spacing-scale) * 80px));
+    "> <div class=" spacing-style text-block text-block--AcHk4K3pwVXpYTHk5a__heading h2
+    text-block--align-left
+  " style="
+    --padding-block-start: 0px; --padding-block-end:0px; 
+--padding-inline-start:0px; --padding-inline-end:0px; 
+
+    
+
+    --width: 100%;
+    --max-width: var(--max-width--body-normal);
+    
+      --text-align: left;
+    
+    
+  "> <h1>Your Privacy Choices</h1> </div> <div id="shopify-block-AR3Uyd2dIL1FtTWpjb__page-content" class="shopify-block rte"> <rte-formatter>  <meta charset="utf-8" /> <p>As described in our Privacy Policy, we collect personal information from your interactions with us and our website, including through cookies and similar technologies. We may also share this personal information with third parties, including advertising partners. We do this in order to show you ads on other websites that are more relevant to your interests and for other reasons outlined in our privacy policy.</p> <p>Sharing of personal information for targeted advertising based on your interaction on different websites may be considered "sales", "sharing", or "targeted advertising" under certain U.S. state privacy laws. Depending on where you live, you may have the right to opt out of these activities. If you would like to exercise this opt-out right, please follow the instructions below.</p> <p>If you visit our website with the Global Privacy Control opt-out preference signal enabled, depending on where you are, we will treat this as a request to opt-out of activity that may be considered a “sale” or “sharing” of personal information or other uses that may be considered targeted advertising for the device and browser you used to visit our website.</p> <div id="pc--optOutFormContainer" data-description={"If you would like to opt out of activity that may be considered a \"sale\" or \"share,\" or \"targeted advertising\", please submit your email."} data-email-label="Email" data-success="Opted-out successfully" data-error="A problem occurred, try submitting your email again" data-form-email-label="Email" data-form-opt-out-account-label="Don't share data from my account (optional)" data-form-button-text="Opt out" data-form-opted-out="The browser on this device is opted out" data-form-success="You have successfully opted out" data-form-error="A problem occurred, please try again"> <div id="pc--opt-out-form-container" style="display: none;"> <p id="optout" class="pc--opt-out-initial">By clicking “opt out“, the browser on this device will be opted out of sharing personal data. If you select the checkbox and enter an email, the related customer account will also be opted out.</p> <div role="group" class="pc--opt-out-form" id="pc--opt-out-form"> <input type="hidden" id="pc_return_to" name="return_to" value="" /> <div class="pc--opt-out-form-container"> <input type="checkbox" name="opt_out_browser" id="pc--browser-opt-out-checkbox" style="visibility: hidden; position: absolute; left: -9999px;" checked="checked" disabled="true" /> <div class="pc--show-email-field"> <label for="pc--show-email-field"> <input type="checkbox" id="pc--show-email-field" /> Don't share data from my account (optional) </label> </div> <div class="pc--opt-out-form-wrapper" id="pc--opt-out-form-field-email" style="display: none;"> <div class="pc--opt-out-form-field"> <label for="pc--opt-out-email_input"> Email </label> <input id="pc--opt-out-email_input" class="pc--border-color" type="email" name="opt_out_email" value="" autocorrect="off" autocapitalize="off" autocomplete="email" /> </div> </div> <button type="button" class="pc--opt-out-form-button pc--border-color" name="pc--commit" id="pc--opt-out-button"> Opt out </button>  </div> <p class="pc--opt-out-form-message pc--opt-out-form-message--success" style="display: none;" id="pc--opt-out-success" tabindex="-1" autofocus> <svg aria-hidden="true" focusable="false" class="icon icon-success" viewBox="0 0 13 13"> <path d="M6.5 12.35C9.73087 12.35 12.35 9.73086 12.35 6.5C12.35 3.26913 9.73087 0.65 6.5 0.65C3.26913 0.65 0.65 3.26913 0.65 6.5C0.65 9.73086 3.26913 12.35 6.5 12.35Z" fill="#428445" stroke="white" stroke-width="0.7"></path> <path d="M5.53271 8.66357L9.25213 4.68197" stroke="white"></path> <path d="M4.10645 6.7688L6.13766 8.62553" stroke="white"> </path> </svg> <span>You have successfully opted out</span> </p> <p class="pc--opt-out-form-message pc--opt-out-form-message--success" style="display: none;" id="pc--opt-out-message" tabindex="-1"> <svg aria-hidden="true" focusable="false" class="icon icon-success" viewBox="0 0 13 13"> <path d="M6.5 12.35C9.73087 12.35 12.35 9.73086 12.35 6.5C12.35 3.26913 9.73087 0.65 6.5 0.65C3.26913 0.65 0.65 3.26913 0.65 6.5C0.65 9.73086 3.26913 12.35 6.5 12.35Z" fill="#428445" stroke="white" stroke-width="0.7"></path> <path d="M5.53271 8.66357L9.25213 4.68197" stroke="white"></path> <path d="M4.10645 6.7688L6.13766 8.62553" stroke="white"> </path> </svg> <span>The browser on this device is opted out</span> </p> <small class="pc--opt-out-form-message form__message" style="display: none;" id="pc--opt-out-error" autofocus> <svg aria-hidden="true" focusable="false" class="icon icon-error" viewBox="0 0 13 13"> <circle cx="6.5" cy="6.50049" r="5.5" stroke="white" stroke-width="2"></circle> <circle cx="6.5" cy="6.5" r="5.5" fill="#EB001B" stroke="#EB001B" stroke-width="0.7"></circle> <path d="M5.87413 3.52832L5.97439 7.57216H7.02713L7.12739 3.52832H5.87413ZM6.50076 9.66091C6.88091 9.66091 7.18169 9.37267 7.18169 9.00504C7.18169 8.63742 6.88091 8.34917 6.50076 8.34917C6.12061 8.34917 5.81982 8.63742 5.81982 9.00504C5.81982 9.37267 6.12061 9.66091 6.50076 9.66091Z" fill="white"></path> <path d="M5.87413 3.17832H5.51535L5.52424 3.537L5.6245 7.58083L5.63296 7.92216H5.97439H7.02713H7.36856L7.37702 7.58083L7.47728 3.537L7.48617 3.17832H7.12739H5.87413ZM6.50076 10.0109C7.06121 10.0109 7.5317 9.57872 7.5317 9.00504C7.5317 8.43137 7.06121 7.99918 6.50076 7.99918C5.94031 7.99918 5.46982 8.43137 5.46982 9.00504C5.46982 9.57872 5.94031 10.0109 6.50076 10.0109Z" fill="white" stroke="#EB001B" stroke-width="0.7"></path> </svg> A problem occurred, please try again </small> </div> </div> <p id="pc--opt-out-not-applicable" style="display: block;"> <strong>To opt out of the "sale" or "sharing" of your personal information collected using cookies and other device-based identifiers as described above, you must be browsing from one of the applicable US states referred to above.</strong> </p> </div>   </rte-formatter> </div> </div> </div> 

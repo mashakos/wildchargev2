@@ -1,0 +1,26 @@
+---
+// Home template: the mirror's 12-section homepage. Chrome (restock bar, sap_nav, cart drawer, sap_footer) lives in BaseLayout;
+// the page sections come from content/templates/index.json (hero → shop_simple → product_cards → why_sap → magic_of_maple_teaser →
+// video_text → review_section → bundle_promo → fuel_guides → run_with_sap).
+import BaseLayout from '../layouts/BaseLayout.astro';
+import SectionRenderer from '../components/sections/SectionRenderer.astro';
+import JsonLd from '../components/seo/JsonLd.astro';
+import { getSiteSettings } from '../lib/catalog';
+import { getTemplate } from '../lib/port/templates';
+import { organizationJsonLd, websiteJsonLd } from '../lib/seo/jsonld';
+
+const settings = await getSiteSettings();
+const sections = await getTemplate('index');
+const site = Astro.site ?? new URL(Astro.url.origin);
+---
+
+<BaseLayout title={`${settings.name} – ${settings.tagline}`} description={settings.description} template="index">
+  <JsonLd
+    slot="head"
+    data={[
+      organizationJsonLd({ name: settings.name, url: site, sameAs: Object.values(settings.social) }),
+      websiteJsonLd({ name: settings.name, url: site }),
+    ]}
+  />
+  <SectionRenderer sections={sections} page={{ key: 'index', route: '/', kind: 'home' }} />
+</BaseLayout>

@@ -1,0 +1,11 @@
+{
+  "code": "NZ",
+  "name": "New Zealand",
+  "currency": "NZD",
+  "symbol": "$",
+  "locale": "en-NZ",
+  "fxFromGBP": 2.15,
+  "fxSource": "dummy",
+  "isDefault": false,
+  "enabled": true
+}

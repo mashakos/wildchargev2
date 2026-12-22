@@ -1,0 +1,5 @@
+/* Local additions only (nothing here should change the mirror's look). */
+img[data-missing-asset] {
+  object-fit: contain;
+  background: #f4f4f4;
+}

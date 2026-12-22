@@ -1,0 +1,11 @@
+{
+  "code": "PL",
+  "name": "Poland",
+  "currency": "PLN",
+  "symbol": "zł",
+  "locale": "en-PL",
+  "fxFromGBP": 5,
+  "fxSource": "dummy",
+  "isDefault": false,
+  "enabled": true
+}

@@ -1,0 +1,11 @@
+{
+  "code": "CH",
+  "name": "Switzerland",
+  "currency": "CHF",
+  "symbol": "CHF",
+  "locale": "en-CH",
+  "fxFromGBP": 1.12,
+  "fxSource": "dummy",
+  "isDefault": false,
+  "enabled": true
+}

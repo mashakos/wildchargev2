@@ -1,0 +1,72 @@
+---
+// Mirror: React accordion island. First question open by default; plus/minus icon swap; grid-rows transition.
+import type { SectionProps } from '../../../lib/port/types';
+import Inline from './Inline.astro';
+const { section } = Astro.props as SectionProps<any>;
+const qs: any[] = section.questions ?? [];
+---
+<section id={`faq-section-${section.id}`} class="faq-section">
+  <div data-island="faq-section">
+    <section class="w-full bg-white font-sans">
+      <div class="mx-auto w-full max-w-[1440px] px-4 py-16 sm:px-[42px] md:px-[38px] md:py-24">
+        <h2 class="mb-0 font-sans text-[44px] leading-[40px] tracking-[-2.2px] text-[#9C9C9C] uppercase md:text-[70px] md:leading-[64px] md:tracking-[-3.5px]">{section.heading}</h2>
+        <div class="mt-[27px] border-t border-[#9C9C9C]">
+          <ul data-faq>
+            {qs.map((q, i) => (
+              <li class="border-b border-[#9C9C9C]">
+                <button type="button" class="flex w-full cursor-pointer items-start justify-between gap-6 px-0 pt-[9px] pb-[6px] text-left md:gap-10 md:pt-[16px] md:pb-[10px]" aria-expanded={i === 0 ? 'true' : 'false'}>
+                  <span class="max-w-[80%] font-sans text-[28px] leading-[0.9] tracking-[-1.4px] text-[#9C9C9C] md:text-[38px] md:tracking-[-1.9px]">{q.question}</span>
+                  <span class="flex h-[23px] w-[23px] shrink-0 items-center justify-center text-[#9C9C9C]" aria-hidden="true">
+                    <svg data-minus width="25" height="1" viewBox="0 0 25 1" fill="none" xmlns="http://www.w3.org/2000/svg" class={i !== 0 ? 'hidden' : undefined}><line y1="0.5" x2="25" y2="0.5" stroke="#9A9A9A"></line></svg>
+                    <svg data-plus width="23" height="23" viewBox="0 0 23 23" fill="none" xmlns="http://www.w3.org/2000/svg" class={i === 0 ? 'hidden' : undefined}><line x1="11.5" y1="-0.000976541" x2="11.5" y2="22.999" stroke="#9A9A9A"></line><line x1="23" y1="11.499" x2="-4.37114e-08" y2="11.499" stroke="#9A9A9A"></line></svg>
+                  </span>
+                </button>
+                <div class={`grid transition-[grid-template-rows,opacity] duration-300 ease-out ${i === 0 ? 'grid-rows-[1fr] opacity-100' : 'grid-rows-[0fr] opacity-0'}`}>
+                  <div class="min-h-0 overflow-hidden">
+                    <div class={`max-w-[90%] pb-[14px] pt-[7px] font-brand text-[14px] leading-[18px] uppercase text-[#9C9C9C] md:pb-[20px] md:pt-[10px] md:text-[18px] md:leading-[24px]${q.center ? ' text-center mx-auto' : ''}`}>
+                      {(q.answer?.children ?? []).map((b: any) =>
+                        b.type === 'list' ? (
+                          <ul class="m-0 list-disc pl-[18px]">
+                            {b.children.map((li: any) => (
+                              <li class="m-0 whitespace-pre-line"><Inline nodes={li.children} /></li>
+                            ))}
+                          </ul>
+                        ) : (
+                          <p class="m-0 whitespace-pre-line"><Inline nodes={b.children} /></p>
+                        ),
+                      )}
+                    </div>
+                  </div>
+                </div>
+              </li>
+            ))}
+          </ul>
+        </div>
+        <a href={section.linkUrl} class="mt-[24px] inline-block font-brand text-[14px] leading-[18px] uppercase text-[#9C9C9C] transition-opacity hover:opacity-70 md:mt-[32px] md:text-[18px] md:leading-[24px]">{section.linkText}</a>
+      </div>
+    </section>
+  </div>
+</section>
+<script>
+  // Single-open accordion (mirror behaviour): toggles aria-expanded, icon and grid-rows/opacity classes.
+  document.querySelectorAll<HTMLElement>('[data-faq]').forEach((ul) => {
+    const set = (li: Element, open: boolean) => {
+      li.querySelector('button')?.setAttribute('aria-expanded', String(open));
+      const panel = li.querySelector('button + div');
+      panel?.classList.toggle('grid-rows-[1fr]', open);
+      panel?.classList.toggle('opacity-100', open);
+      panel?.classList.toggle('grid-rows-[0fr]', !open);
+      panel?.classList.toggle('opacity-0', !open);
+      li.querySelector('[data-minus]')?.classList.toggle('hidden', !open);
+      li.querySelector('[data-plus]')?.classList.toggle('hidden', open);
+    };
+    ul.addEventListener('click', (e) => {
+      const btn = (e.target as HTMLElement).closest('button');
+      const li = btn?.closest('li');
+      if (!btn || !li) return;
+      const open = btn.getAttribute('aria-expanded') !== 'true';
+      ul.querySelectorAll(':scope > li').forEach((o) => set(o, false));
+      set(li, open);
+    });
+  });
+</script>

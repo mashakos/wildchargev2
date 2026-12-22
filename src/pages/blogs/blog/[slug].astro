@@ -1,0 +1,40 @@
+---
+// Blog article (/blogs/blog/<handle>): the mirror's `.sap-article` template, one content/blog/<handle>.md per post.
+import type { GetStaticPaths } from 'astro';
+import { getCollection } from 'astro:content';
+import BaseLayout from '../../../layouts/BaseLayout.astro';
+import JsonLd from '../../../components/seo/JsonLd.astro';
+import BlogArticle from '../../../components/sections/blog-article/index.astro';
+import { resolveImage } from '../../../lib/media/images';
+import { getImage } from 'astro:assets';
+
+export const getStaticPaths = (async () => {
+  const posts = await getCollection('blog');
+  return posts.map((entry) => ({ params: { slug: entry.data.handle }, props: { entry } }));
+}) satisfies GetStaticPaths;
+
+const { entry } = Astro.props;
+const a = entry.data;
+const site = Astro.site ?? new URL(Astro.url.origin);
+const hero = a.hero;
+const heroPath = hero.type === 'image' ? hero.image : hero.poster;
+const resolved = heroPath ? resolveImage(heroPath) : null;
+const ogImage = resolved && !resolved.missing ? new URL((await getImage({ src: resolved.src, width: 1200, format: 'webp' })).src, site) : null;
+const ld = {
+  '@context': 'https://schema.org',
+  '@type': 'Article',
+  headline: a.title,
+  description: a.seo.description,
+  datePublished: a.date.toISOString().slice(0, 10),
+  mainEntityOfPage: new URL(`/blogs/blog/${a.handle}`, site).toString(),
+  ...(ogImage ? { image: ogImage.toString() } : {}),
+  publisher: { '@type': 'Organization', name: 'SAPGOODENERGY' },
+};
+---
+
+<BaseLayout title={a.seo.title} description={a.seo.description} ogImage={heroPath} ogImageAlt={a.title} ogType="article" template="article">
+  <JsonLd slot="head" data={ld} />
+  <section class="shopify-section sap-article-section" id="shopify-section-main">
+    <BlogArticle entry={entry} />
+  </section>
+</BaseLayout>

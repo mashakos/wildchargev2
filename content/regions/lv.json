@@ -1,0 +1,11 @@
+{
+  "code": "LV",
+  "name": "Latvia",
+  "currency": "EUR",
+  "symbol": "€",
+  "locale": "en-LV",
+  "fxFromGBP": 1.17,
+  "fxSource": "dummy",
+  "isDefault": false,
+  "enabled": true
+}

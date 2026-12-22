@@ -1,0 +1,33 @@
+---
+// Mirror: sections/shop_simple — pure CSS section (.shop-simple__*), zero JS. Videos are the mirror's two loops (local .webm).
+import PVideo from '../../port/PVideo.astro';
+import type { SectionProps } from '../../../lib/port/types';
+const { section: s } = Astro.props as SectionProps<{
+  titleLine1: string; titleLine2: string; titleLine3: string; buttonText: string; buttonLink: string; poster: string; mobileVideo: string; video: string;
+}>;
+---
+<div id="shop" class="nav-anchor"></div>
+<div class="shop-simple-section section-spacing" id="shop-simple-shop_simple">
+  <div class="shop-simple-container">
+    <div class="shop-simple__mobile-visuals">
+      <div class="shop-simple__mobile-title">{s.titleLine1}<br />{s.titleLine2}<br />{s.titleLine3}</div>
+      <div class="shop-simple__mobile-video">
+        <PVideo src={s.mobileVideo} poster={s.poster} class="shop-simple__video" preload="metadata" />
+      </div>
+      <a href={s.buttonLink} class="shop-simple__button">{s.buttonText}</a>
+    </div>
+    <div class="shop-simple__left">
+      <div class="shop-simple__left-text-wrapper">
+        <div class="shop-simple__left-title">{s.titleLine1}<br />{s.titleLine2}<br />{s.titleLine3}</div>
+      </div>
+    </div>
+    <div class="shop-simple__center">
+      <div class="shop-simple__video-container">
+        <PVideo src={s.video} poster={s.poster} class="shop-simple__video" preload="metadata" />
+      </div>
+    </div>
+    <div class="shop-simple__right">
+      <a href={s.buttonLink} class="shop-simple__button">{s.buttonText}</a>
+    </div>
+  </div>
+</div>

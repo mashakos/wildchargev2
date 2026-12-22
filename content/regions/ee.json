@@ -1,0 +1,11 @@
+{
+  "code": "EE",
+  "name": "Estonia",
+  "currency": "EUR",
+  "symbol": "€",
+  "locale": "en-EE",
+  "fxFromGBP": 1.17,
+  "fxSource": "dummy",
+  "isDefault": false,
+  "enabled": true
+}

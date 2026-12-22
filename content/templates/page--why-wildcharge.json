@@ -1,0 +1,127 @@
+{
+  "page": "page--why-wildcharge",
+  "route": "/pages/why-wildcharge",
+  "source": "pages/why-wildcharge.html",
+  "sections": [
+    {
+      "_template": "hero",
+      "id": "hero",
+      "_wrapper": {
+        "tag": "section",
+        "id": "shopify-section-template--27582424678787__hero",
+        "class": "shopify-section"
+      },
+      "autoplay": "6",
+      "autoplayImage": "3",
+      "slides": [
+        {
+          "id": "slide_LgF6Cb",
+          "mediaType": "video",
+          "mediaUrl": "/src/assets/videos/pages/why-wildcharge/hero.webm",
+          "mediaPoster": "",
+          "mobileMediaType": "video",
+          "mobileMediaUrl": "/src/assets/videos/pages/why-wildcharge/hero.webm",
+          "mobilePoster": "",
+          "buttonText": "",
+          "buttonLink": "",
+          "sideText": "",
+          "largeText": "",
+          "advanceOnVideoEnd": false
+        }
+      ],
+      "wordmarkLink": true,
+      "heading": "WHY WILDCHARGE"
+    },
+    {
+      "_template": "story",
+      "id": "story_WNM7GN",
+      "_wrapper": {
+        "tag": "section",
+        "id": "shopify-section-template--27582424678787__story_WNM7GN",
+        "class": "shopify-section"
+      },
+      "defaultExpanded": "true",
+      "buyLink": "/products/case-with-10-sap"
+    },
+    {
+      "_template": "good-energy",
+      "id": "good_energy_wRBYgG",
+      "_wrapper": {
+        "tag": "section",
+        "id": "shopify-section-template--27582424678787__good_energy_wRBYgG",
+        "class": "shopify-section"
+      }
+    },
+    {
+      "_template": "image-slider",
+      "id": "image_slider_VNWPip",
+      "_wrapper": {
+        "tag": "section",
+        "id": "shopify-section-template--27582424678787__image_slider_VNWPip",
+        "class": "shopify-section"
+      },
+      "name": "Image Slider",
+      "slides": [
+        {
+          "image": "/src/assets/images/pages/why-wildcharge/1.webp",
+          "quote": "",
+          "attribution": ""
+        },
+        {
+          "image": "/src/assets/images/pages/why-wildcharge/add-this.webp",
+          "quote": "",
+          "attribution": ""
+        },
+        {
+          "image": "/src/assets/images/pages/why-wildcharge/53.webp",
+          "quote": "",
+          "attribution": ""
+        },
+        {
+          "image": "/src/assets/images/pages/why-wildcharge/52.webp",
+          "quote": "",
+          "attribution": ""
+        },
+        {
+          "image": "/src/assets/images/pages/why-wildcharge/51.webp",
+          "quote": "",
+          "attribution": ""
+        },
+        {
+          "image": "/src/assets/images/pages/why-wildcharge/54.webp",
+          "quote": "",
+          "attribution": ""
+        },
+        {
+          "image": "/src/assets/images/pages/why-wildcharge/980-1.webp",
+          "quote": "",
+          "attribution": ""
+        },
+        {
+          "image": "/src/assets/images/pages/why-wildcharge/55.webp",
+          "quote": "",
+          "attribution": ""
+        },
+        {
+          "image": "/src/assets/images/pages/why-wildcharge/56.webp",
+          "quote": "",
+          "attribution": ""
+        },
+        {
+          "image": "/src/assets/images/pages/why-wildcharge/57.webp",
+          "quote": "",
+          "attribution": ""
+        }
+      ]
+    },
+    {
+      "_template": "call-to-action",
+      "id": "call_to_action_r7MciF",
+      "_wrapper": {
+        "tag": "section",
+        "id": "shopify-section-template--27582424678787__call_to_action_r7MciF",
+        "class": "shopify-section"
+      }
+    }
+  ]
+}

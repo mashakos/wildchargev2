@@ -1,0 +1,8 @@
+---
+// Ported 1:1 from the mirror (case-with-10-sap.html [id="shopify-section-basic_text"]). Markup/classes are the mirror's; text and media come from the section props.
+
+import type { SectionProps } from '../../../lib/port/types';
+type Props = SectionProps<any>;
+const { section } = Astro.props as Props;
+---
+<section id="display-text-basic_text" class="display-text"> <div data-island="display-text"><section class="bg-white py-20 font-sans md:py-[120px]"><div class="mx-auto max-w-[1440px] px-6 md:px-[35px]"><p class="mx-auto max-w-[739px] whitespace-pre-line text-center text-[32px] leading-[31px] tracking-[-1.6px] md:text-[50px] md:leading-[48px] md:tracking-[-2.5px] uppercase text-[#C0C0C0]">The best gel is the one you can actually take <span class="text-[#F5F5F5]">{section.fadedText}</span> every time. every session.</p></div></section></div> </section>  

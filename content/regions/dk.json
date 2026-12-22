@@ -1,0 +1,11 @@
+{
+  "code": "DK",
+  "name": "Denmark",
+  "currency": "DKK",
+  "symbol": "kr.",
+  "locale": "en-DK",
+  "fxFromGBP": 8.72,
+  "fxSource": "dummy",
+  "isDefault": false,
+  "enabled": true
+}

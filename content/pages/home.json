@@ -1,0 +1,20 @@
+{
+  "hero": {
+    "eyebrow": "All natural endurance fuel",
+    "headline": "Not a gel – It's SAP.",
+    "subheadline": "Organic maple + Himalayan salt. Nothing artificial. Built by runners who hated gels.",
+    "cta": {
+      "label": "Shop fuel",
+      "href": "/collections/fuel"
+    },
+    "video": "/src/assets/videos/home/hero.webm",
+    "poster": "/src/assets/images/posters/home/hero.webp",
+    "showParticles": true
+  },
+  "featuredCollection": "content/collections/fuel.json",
+  "testimonials": {
+    "heading": "From runners. For everyone.",
+    "subheading": "\"every mile starts with SAP\""
+  },
+  "bundlePromo": "content/bundles/fuel-starter-trio.json"
+}

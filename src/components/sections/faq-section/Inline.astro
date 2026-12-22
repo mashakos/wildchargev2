@@ -1,0 +1,14 @@
+---
+const { nodes = [] } = Astro.props as { nodes?: any[] };
+---
+{nodes.map((n) =>
+  n.type === 'link' ? (
+    <a href={n.url} target={n.target} rel={n.target === '_blank' ? 'noopener' : undefined} class="underline transition-opacity hover:opacity-75"><Astro.self nodes={n.children} /></a>
+  ) : n.bold ? (
+    <strong>{n.value}</strong>
+  ) : n.italic ? (
+    <em>{n.value}</em>
+  ) : (
+    <span>{n.value}</span>
+  ),
+)}

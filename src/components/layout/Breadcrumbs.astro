@@ -1,0 +1,30 @@
+---
+// Static breadcrumbs (derived at build time from the route; no JS) + BreadcrumbList JSON-LD.
+import JsonLd from '../seo/JsonLd.astro';
+import { breadcrumbJsonLd } from '../../lib/seo/jsonld';
+
+interface Props {
+  items: { name: string; href: string }[];
+}
+const { items } = Astro.props;
+const site = Astro.site ?? new URL(Astro.url.origin);
+const ld = breadcrumbJsonLd(items.map((i) => ({ name: i.name, url: new URL(i.href, site) })));
+---
+
+<nav aria-label="Breadcrumb" class="container-page py-4 text-sm text-graphite">
+  <ol class="flex flex-wrap items-center gap-2">
+    {
+      items.map((item, i) => (
+        <li class="flex items-center gap-2">
+          {i > 0 && <span aria-hidden="true">/</span>}
+          {i === items.length - 1 ? (
+            <span aria-current="page" class="text-ink">{item.name}</span>
+          ) : (
+            <a href={item.href} class="hover:text-ink hover:underline">{item.name}</a>
+          )}
+        </li>
+      ))
+    }
+  </ol>
+</nav>
+<JsonLd data={ld} />

@@ -1,0 +1,11 @@
+{
+  "code": "FI",
+  "name": "Finland",
+  "currency": "EUR",
+  "symbol": "€",
+  "locale": "en-FI",
+  "fxFromGBP": 1.17,
+  "fxSource": "dummy",
+  "isDefault": false,
+  "enabled": true
+}

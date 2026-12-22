@@ -1,0 +1,11 @@
+{
+  "code": "SE",
+  "name": "Sweden",
+  "currency": "SEK",
+  "symbol": "kr",
+  "locale": "en-SE",
+  "fxFromGBP": 13.4,
+  "fxSource": "dummy",
+  "isDefault": false,
+  "enabled": true
+}

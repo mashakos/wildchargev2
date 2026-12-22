@@ -1,0 +1,11 @@
+{
+  "code": "IE",
+  "name": "Ireland",
+  "currency": "EUR",
+  "symbol": "€",
+  "locale": "en-IE",
+  "fxFromGBP": 1.17,
+  "fxSource": "dummy",
+  "isDefault": false,
+  "enabled": true
+}

@@ -1,0 +1,35 @@
+{
+  "page": "blog-index",
+  "route": "/blogs/blog",
+  "source": "blogs/blog.html",
+  "sections": [
+    {
+      "_template": "blog-index",
+      "id": "main",
+      "_wrapper": {
+        "tag": "section",
+        "id": "shopify-section-main",
+        "class": "shopify-section sap-blog-section"
+      },
+      "heading": "Blog",
+      "filters": [
+        {
+          "value": "all",
+          "label": "All"
+        },
+        {
+          "value": "story",
+          "label": "Stories"
+        },
+        {
+          "value": "interview",
+          "label": "Interviews"
+        },
+        {
+          "value": "fuel-guide",
+          "label": "Fuel Guides"
+        }
+      ]
+    }
+  ]
+}

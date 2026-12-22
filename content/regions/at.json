@@ -1,0 +1,11 @@
+{
+  "code": "AT",
+  "name": "Austria",
+  "currency": "EUR",
+  "symbol": "€",
+  "locale": "en-AT",
+  "fxFromGBP": 1.17,
+  "fxSource": "dummy",
+  "isDefault": false,
+  "enabled": true
+}

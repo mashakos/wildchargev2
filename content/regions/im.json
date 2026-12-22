@@ -1,0 +1,11 @@
+{
+  "code": "IM",
+  "name": "Isle of Man",
+  "currency": "GBP",
+  "symbol": "£",
+  "locale": "en-IM",
+  "fxFromGBP": 1,
+  "fxSource": "dummy",
+  "isDefault": false,
+  "enabled": true
+}

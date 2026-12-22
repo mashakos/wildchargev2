@@ -1,0 +1,11 @@
+{
+  "code": "SG",
+  "name": "Singapore",
+  "currency": "SGD",
+  "symbol": "$",
+  "locale": "en-SG",
+  "fxFromGBP": 1.71,
+  "fxSource": "dummy",
+  "isDefault": false,
+  "enabled": true
+}

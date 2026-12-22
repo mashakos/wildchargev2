@@ -1,0 +1,31 @@
+---
+// Renders a page's ordered section list (content/templates/<key>.json).
+// Each section is the mirror's `.shopify-section` wrapper (tag/id/class preserved) around a component found
+// by convention: src/components/sections/<_template>/index.astro, which receives the section props.
+import type { PageContext, SectionData } from '../../lib/port/types';
+
+const components = import.meta.glob<{ default: (props: Record<string, unknown>) => unknown }>('./*/index.astro', { eager: true });
+
+interface Props {
+  sections: SectionData[];
+  page: PageContext;
+}
+const { sections, page } = Astro.props;
+// Shopify section ids embed a store/theme number; the extracted CSS drops it, so the ids do too.
+const cleanId = (id: string) => id.replace(/template--\d+__|sections--\d+__/g, '');
+const resolved = sections.map((s, index) => {
+  const mod = components[`./${s._template}/index.astro`];
+  if (!mod) throw new Error(`No component for section "${s._template}" (${page.key}) — expected src/components/sections/${s._template}/index.astro`);
+  return { s, index, Component: mod.default };
+});
+---
+{
+  resolved.map(({ s, index, Component }) => {
+    const Tag = (s._wrapper?.tag ?? 'section') as 'section';
+    return (
+      <Tag id={cleanId(s._wrapper?.id ?? `shopify-section-${s.id}`)} class={s._wrapper?.class ?? 'shopify-section'}>
+        <Component section={s} page={page} index={index} />
+      </Tag>
+    );
+  })
+}

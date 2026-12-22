@@ -1,0 +1,76 @@
+---
+// Canonical + Open Graph + Twitter tags. All URLs are absolute and derived from `site`
+// (astro.config.mjs -> SITE_URL), never from a hardcoded domain.
+import { getImage } from 'astro:assets';
+import { resolveImage } from '../../lib/media/images';
+
+interface Props {
+  title: string;
+  description: string;
+  siteName: string;
+  image?: string | null; // /src/assets/... path
+  fallbackImage?: string | null; // used while `image` is still awaiting manual conversion
+  imageAlt?: string;
+  type?: 'website' | 'product' | 'article';
+  noindex?: boolean;
+  twitterHandle?: string | null;
+  product?: { price: number; currency: string; availability: 'instock' | 'oos' };
+}
+
+const { title, description, siteName, image, fallbackImage, imageAlt, type = 'website', noindex = false, twitterHandle, product } = Astro.props;
+
+const site = Astro.site ?? new URL(Astro.url.origin);
+const canonical = new URL(Astro.url.pathname.replace(/\.html$/, '').replace(/\/index$/, '/') || '/', site);
+
+let ogImage: URL | null = null;
+let ogWidth = 1200;
+let ogHeight = 630;
+let resolved = resolveImage(image);
+if (resolved.missing && fallbackImage) resolved = resolveImage(fallbackImage);
+if (!resolved.missing) {
+  const img = await getImage({ src: resolved.src, width: 1200, height: 630, fit: 'cover', format: 'jpg' });
+  ogImage = new URL(img.src, site);
+  ogWidth = Number(img.attributes.width ?? 1200);
+  ogHeight = Number(img.attributes.height ?? 630);
+}
+const fullTitle = title.includes(siteName) ? title : `${title} | ${siteName}`;
+---
+
+<title>{fullTitle}</title>
+<meta name="description" content={description} />
+<link rel="canonical" href={canonical.toString()} />
+{noindex && <meta name="robots" content="noindex,follow" />}
+
+<meta property="og:site_name" content={siteName} />
+<meta property="og:type" content={type} />
+<meta property="og:url" content={canonical.toString()} />
+<meta property="og:title" content={fullTitle} />
+<meta property="og:description" content={description} />
+<meta property="og:locale" content="en_GB" />
+{
+  ogImage && (
+    <>
+      <meta property="og:image" content={ogImage.toString()} />
+      <meta property="og:image:secure_url" content={ogImage.toString()} />
+      <meta property="og:image:width" content={String(ogWidth)} />
+      <meta property="og:image:height" content={String(ogHeight)} />
+      <meta property="og:image:alt" content={imageAlt ?? title} />
+    </>
+  )
+}
+{
+  product && (
+    <>
+      <meta property="product:price:amount" content={(product.price / 100).toFixed(2)} />
+      <meta property="product:price:currency" content={product.currency} />
+      <meta property="product:availability" content={product.availability === 'instock' ? 'in stock' : 'out of stock'} />
+    </>
+  )
+}
+
+<meta name="twitter:card" content={ogImage ? 'summary_large_image' : 'summary'} />
+<meta name="twitter:title" content={fullTitle} />
+<meta name="twitter:description" content={description} />
+{ogImage && <meta name="twitter:image" content={ogImage.toString()} />}
+{ogImage && <meta name="twitter:image:alt" content={imageAlt ?? title} />}
+{twitterHandle && <meta name="twitter:site" content={twitterHandle} />}

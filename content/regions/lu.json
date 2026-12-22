@@ -1,0 +1,11 @@
+{
+  "code": "LU",
+  "name": "Luxembourg",
+  "currency": "EUR",
+  "symbol": "€",
+  "locale": "en-LU",
+  "fxFromGBP": 1.17,
+  "fxSource": "dummy",
+  "isDefault": false,
+  "enabled": true
+}

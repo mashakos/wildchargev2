@@ -1,0 +1,11 @@
+{
+  "code": "SI",
+  "name": "Slovenia",
+  "currency": "EUR",
+  "symbol": "€",
+  "locale": "en-SI",
+  "fxFromGBP": 1.17,
+  "fxSource": "dummy",
+  "isDefault": false,
+  "enabled": true
+}

@@ -1,0 +1,11 @@
+{
+  "code": "NL",
+  "name": "Netherlands",
+  "currency": "EUR",
+  "symbol": "€",
+  "locale": "en-NL",
+  "fxFromGBP": 1.17,
+  "fxSource": "dummy",
+  "isDefault": false,
+  "enabled": true
+}

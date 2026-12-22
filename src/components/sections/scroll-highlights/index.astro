@@ -1,0 +1,152 @@
+---
+// Mirror: island `scroll-highlights` (WHY SAP). A pinned stage: as the page scrolls, the highlight list glides so the
+// active item sits beside the image, the image cross-fades and the active heading turns orange.
+// Markup/classes are the mirror's; the pinned-scroll behaviour is re-implemented with `motion` (scroll + frame).
+import PImg from '../../port/PImg.astro';
+import type { SectionProps } from '../../../lib/port/types';
+interface Item { heading: string; body?: string; image?: string; alt?: string }
+const { section: s } = Astro.props as SectionProps<{ displayHeading?: string; items: Item[] }>;
+// Items without their own image keep showing the previous one (as in the mirror).
+let last = s.items.find((i) => i.image)?.image ?? '';
+const frames = s.items.map((i) => (last = i.image || last));
+const images = [...new Set(frames.filter(Boolean))];
+const activeFrame = frames[0];
+---
+<section id="scroll-highlights" class="scroll-highlights">
+  <div data-island="scroll-highlights">
+    <section class="bg-white font-sans">
+      <div class="sh-top"><div class="mx-auto max-w-[1440px] px-6 md:px-[35px]">            {s.displayHeading && (
+          <h2 class="mb-[60px] whitespace-pre-line text-center font-sans text-[53px] leading-[1] tracking-[-2.8px] sm:text-[80px] sm:tracking-[-4px] md:mb-[90px] md:text-[110px] md:tracking-[-5.5px] lg:text-[130px] lg:tracking-[-8px] uppercase text-[#C0C0C0] hidden md:block">{s.displayHeading}</h2>
+      )}
+      </div></div>
+      <div data-sh-outer>
+        <div class="sticky top-0 h-[100svh] overflow-hidden" data-sh-stage>
+          <div class="sh-grid">
+            <div class="mx-auto max-w-[1440px] px-6 md:px-[35px]">
+              <div class="flex flex-col sm:mx-auto sm:max-w-[1168px] sm:grid sm:grid-cols-[minmax(0,570px)_minmax(0,547px)] sm:items-start sm:justify-between sm:gap-8 lg:gap-[50px]">
+                <div class="sticky top-0 z-10 -mx-6 bg-white px-6 pb-4 pt-2 sm:top-[clamp(24px,calc(50svh_-_273px),200px)] sm:z-auto sm:order-2 sm:mx-0 sm:bg-transparent sm:p-0" data-sh-image>
+                  <div class="relative aspect-square w-full overflow-hidden rounded-[18px] bg-[#E7E7E7]">
+                    {images.map((src) => (
+                        <PImg src={src} alt={src === activeFrame ? s.items[0].alt || s.items[0].heading : ''} data-frame={src} class:list={['absolute inset-0 h-full w-full object-cover transition-opacity duration-500', src === activeFrame ? 'opacity-100' : 'opacity-0']} />
+                    ))}
+                  </div>
+                </div>
+                <div class="mt-8 sm:order-1 sm:mt-0" data-sh-list style="padding-top:0;padding-bottom:151px">
+                  {s.items.map((item, i) => (
+                      <div class="border-t-2 border-dotted border-[#C5C5C5] pt-[18px] pb-[32px]" data-sh-item data-frame={frames[i]}>
+                        <h2 data-sh-h class:list={['whitespace-pre-line font-sans text-[34px] leading-[31px] tracking-[-2px] md:text-[40px] md:leading-[37px] md:tracking-[-2.4px] lg:text-[50px] lg:leading-[45px] lg:tracking-[-3px] uppercase transition-colors duration-300', i === 0 ? 'text-sap-orange' : 'text-[#C0C0C0]']}>{item.heading}</h2>
+                        {item.body && <p data-sh-p class:list={['mt-[10px] max-w-[469px] whitespace-pre-line font-brand text-[14px] leading-[17px] uppercase transition-colors duration-300', i === 0 ? 'text-sap-orange' : 'text-sap-muted-grey']}>{item.body}</p>}
+                      </div>
+                  ))}
+                  <div class="border-t-2 border-dotted border-[#C5C5C5]"></div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </div>
+</section>
+<style>
+  /* Spacing the mirror had on the whole stage (py-16 md:py-20); the title now sits above the pinned block.
+     --sh-pad = space above the grid inside the stage = what centres the pinned block vertically (set exactly from the
+     image height by the script on wide screens, like the mirror's pin hook). On wide screens the stage is pulled up by
+     the same amount, so the title -> grid gap stays the mirror's plain mb-[90px]. */
+  .scroll-highlights { --sh-pad: 0px; }
+  .sh-top { padding-top: 4rem; }
+  .sh-grid { padding-bottom: 4rem; padding-top: var(--sh-pad); }
+  @media (min-width: 640px) {
+    .scroll-highlights { --sh-pad: max(24px, calc(40svh - 273px)); }
+    [data-sh-outer] { margin-top: calc(-1 * var(--sh-pad)); }
+  }
+  @media (min-width: 768px) { .sh-top { padding-top: 5rem; } .sh-grid { padding-bottom: 5rem; } }
+</style>
+<script>
+  import { scroll, frame, cancelFrame } from 'motion';
+
+  const STEP = 0.6; // viewport heights of scrolling per highlight
+  document.querySelectorAll<HTMLElement>('[data-sh-outer]').forEach((outer) => {
+    const stage = outer.querySelector<HTMLElement>('[data-sh-stage]')!;
+    const list = outer.querySelector<HTMLElement>('[data-sh-list]')!;
+    const image = outer.querySelector<HTMLElement>('[data-sh-image]')!;
+    const items = [...outer.querySelectorAll<HTMLElement>('[data-sh-item]')];
+    const frames = [...outer.querySelectorAll<HTMLElement>('img[data-frame]')];
+    if (items.length < 2) return;
+    const wide = () => window.matchMedia('(min-width: 640px)').matches;
+    let tops: number[] = [], heights: number[] = [], anchor = 0, active = -1, lastY = NaN;
+
+    const root = outer.closest<HTMLElement>('.scroll-highlights');
+    const measure = () => {
+      // wide: centre the pinned grid in the stage exactly: (stage height - image height) / 2
+      if (root) {
+        if (wide()) root.style.setProperty('--sh-pad', `${Math.max(24, Math.round((window.innerHeight - image.offsetHeight) / 2))}px`);
+        else root.style.removeProperty('--sh-pad');
+      }
+      outer.style.height = `${window.innerHeight * (1 + (items.length - 1) * STEP)}px`;
+      cancelFrame(tick);
+      pos = vel = target = 0;
+      list.style.transform = 'none';
+      const st = stage.getBoundingClientRect().top, lt = list.getBoundingClientRect().top;
+      const ir = image.getBoundingClientRect();
+      tops = items.map((el) => el.getBoundingClientRect().top - lt);
+      heights = items.map((el) => el.offsetHeight);
+      // wide: item centre meets image centre; narrow: item top meets the bottom of the pinned image
+      anchor = wide() ? ir.top - lt : ir.bottom - st + 24 - (lt - st);
+      lastY = NaN;
+    };
+    // Spring for the list's translateY. Retargeting keeps the current velocity.
+    let pos = 0, vel = 0, target = 0;
+    const tick = ({ delta }: { delta: number }) => {
+      const steps = Math.ceil(delta / 8), dt = delta / 1000 / steps;
+      for (let n = 0; n < steps; n++) {
+        vel += (260 * (target - pos) - 34 * vel) * dt; // stiffness, damping
+        pos += vel * dt;
+      }
+      if (Math.abs(target - pos) < 0.5 && Math.abs(vel) < 10) {
+        pos = target; vel = 0;
+        cancelFrame(tick);
+      }
+      list.style.transform = `translateY(${pos}px)`;
+    };
+
+    const centre = (f: number) => {
+      const i = Math.min(items.length - 2, Math.floor(f)), t = f - i;
+      const at = (k: number) => tops[k]; // item top meets the image top, so progress 0 = untranslated list
+      // return at(i) + (at(i + 1) - at(i)) * t;
+      // no need for offset, commented out offset logic above.
+      return at(i);
+    };
+    const setActive = (i: number) => {
+      if (i === active) return;
+      active = i;
+      items.forEach((el, k) => {
+        el.querySelector('[data-sh-h]')?.classList.toggle('text-sap-orange', k === i);
+        el.querySelector('[data-sh-h]')?.classList.toggle('text-[#C0C0C0]', k !== i);
+        el.querySelector('[data-sh-p]')?.classList.toggle('text-sap-orange', k === i);
+        el.querySelector('[data-sh-p]')?.classList.toggle('text-sap-muted-grey', k !== i);
+      });
+      const src = items[i].dataset.frame;
+      frames.forEach((img) => {
+        const on = img.dataset.frame === src;
+        img.classList.toggle('opacity-100', on);
+        img.classList.toggle('opacity-0', !on);
+      });
+    };
+    measure();
+    window.addEventListener('resize', measure, { passive: true });
+    scroll(
+        (progress: number) => {
+          const f = Math.max(0, Math.min(1, progress)) * (items.length - 1);
+          setActive(Math.round(f));
+          const y = Math.round(anchor - centre(f));
+          if (y !== lastY) {
+            lastY = y;
+            target = y;
+            frame.update(tick, true);
+          }
+        },
+        { target: outer, offset: ['start start', 'end end'] },
+    );
+  });
+</script>

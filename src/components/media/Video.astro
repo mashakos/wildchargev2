@@ -1,0 +1,52 @@
+---
+// Local WebM video with poster. Player behaviour (autoplay/loop/muted/playsinline/preload) is
+// preserved from the original site via the content `player` settings.
+// If the .webm has not been converted yet, only the poster image is rendered.
+import { getImage } from 'astro:assets';
+import { resolveVideo } from '../../lib/media/videos';
+import { resolveImage } from '../../lib/media/images';
+import Img from './Img.astro';
+
+interface Props {
+  src: string | null;
+  poster?: string | null;
+  alt?: string;
+  class?: string;
+  player?: { autoplay: boolean; muted: boolean; loop: boolean; controls: boolean; preload: 'none' | 'metadata' | 'auto' };
+  posterLoading?: 'eager' | 'lazy';
+}
+
+const {
+  src,
+  poster,
+  alt = '',
+  class: className,
+  player = { autoplay: true, muted: true, loop: true, controls: false, preload: 'metadata' },
+  posterLoading = 'lazy',
+} = Astro.props;
+
+const videoUrl = resolveVideo(src);
+const posterResolved = resolveImage(poster);
+const posterUrl = posterResolved.missing
+  ? undefined
+  : (await getImage({ src: posterResolved.src, width: 1600, format: 'webp' })).src;
+---
+
+{
+  videoUrl ? (
+    <video
+      class={className}
+      src={videoUrl}
+      poster={posterUrl}
+      autoplay={player.autoplay}
+      muted={player.muted || player.autoplay}
+      loop={player.loop}
+      controls={player.controls}
+      preload={player.preload}
+      playsinline
+      aria-label={alt || undefined}
+    />
+  ) : (
+    <Img src={poster} alt={alt} class={className} loading={posterLoading} sizes="100vw" widths={[640, 1024, 1600]} aspect="16/9" />
+  )
+}

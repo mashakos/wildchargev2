@@ -1,0 +1,58 @@
+---
+// Product template: the mirror's section list (content/templates/product--<handle>.json) + SEO/JSON-LD from the product record.
+import type { GetStaticPaths } from 'astro';
+import { getCollection, getEntry } from 'astro:content';
+import { getImage } from 'astro:assets';
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import SectionRenderer from '../../components/sections/SectionRenderer.astro';
+import JsonLd from '../../components/seo/JsonLd.astro';
+import { getActiveProducts, firstImagePath } from '../../lib/catalog';
+import { productJsonLd, breadcrumbJsonLd } from '../../lib/seo/jsonld';
+import { resolveImage } from '../../lib/media/images';
+import { priceFor } from '../../lib/pricing';
+import type { SectionData } from '../../lib/port/types';
+
+export const getStaticPaths = (async () => {
+  const products = await getActiveProducts();
+  const templates = await getCollection('templates');
+  return products.map((product) => {
+    const t = templates.find((x) => x.id === `product--${product.id}`);
+    if (!t) throw new Error(`content/templates/product--${product.id}.json is missing`);
+    return { params: { handle: product.id }, props: { product, sections: t.data.sections as SectionData[] } };
+  });
+}) satisfies GetStaticPaths;
+
+const { product, sections } = Astro.props;
+const p = product.data;
+const site = Astro.site ?? new URL(Astro.url.origin);
+const url = new URL(`/products/${p.handle}`, site);
+const review = p.review ? await getEntry('reviews', p.review) : undefined;
+const collection = p.collections[0] ? await getEntry('collections', p.collections[0]) : undefined;
+
+// JSON-LD images: absolute URLs of optimised local images (skips not-yet-converted files).
+const ldImages: URL[] = [];
+for (const m of p.media.filter((m) => m._template === 'image').slice(0, 6)) {
+  const r = resolveImage(m.src);
+  if (!r.missing) ldImages.push(new URL((await getImage({ src: r.src, width: 1200, format: 'webp' })).src, site));
+}
+const ld = productJsonLd({ product: p, body: product.body ?? '', url, images: ldImages, brand: p.vendor, rating: review?.data ?? null });
+const crumbs = breadcrumbJsonLd([
+  { name: 'Home', url: new URL('/', site) },
+  ...(collection ? [{ name: collection.data.title, url: new URL(`/collections/${collection.id}`, site) }] : []),
+  { name: p.title, url },
+]);
+const first = priceFor(p.variants[0].id);
+---
+
+<BaseLayout
+  title={p.seo.title}
+  description={p.seo.description}
+  ogImage={firstImagePath(product)}
+  ogImageAlt={p.title}
+  ogType="product"
+  template="product"
+  product={{ price: first?.price ?? p.variants[0].price, currency: 'GBP', availability: (first?.available ?? p.variants[0].available) ? 'instock' : 'oos' }}
+>
+  <JsonLd slot="head" data={[ld, crumbs]} />
+  <SectionRenderer sections={sections} page={{ key: `product--${p.handle}`, route: `/products/${p.handle}`, kind: 'product', product }} />
+</BaseLayout>

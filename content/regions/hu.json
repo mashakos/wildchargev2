@@ -1,0 +1,11 @@
+{
+  "code": "HU",
+  "name": "Hungary",
+  "currency": "HUF",
+  "symbol": "Ft",
+  "locale": "en-HU",
+  "fxFromGBP": 455,
+  "fxSource": "dummy",
+  "isDefault": false,
+  "enabled": true
+}

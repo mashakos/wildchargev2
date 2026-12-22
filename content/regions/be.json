@@ -1,0 +1,11 @@
+{
+  "code": "BE",
+  "name": "Belgium",
+  "currency": "EUR",
+  "symbol": "€",
+  "locale": "en-BE",
+  "fxFromGBP": 1.17,
+  "fxSource": "dummy",
+  "isDefault": false,
+  "enabled": true
+}

@@ -1,0 +1,61 @@
+---
+// Mirror: sections/main-blog (`.sap-blog`): wordmark, tag filters, thumbnail grid. Posts come from content/blog/*.md.
+import { getCollection } from 'astro:content';
+import Wordmark from '../../port/Wordmark.astro';
+import PImg from '../../port/PImg.astro';
+import PVideo from '../../port/PVideo.astro';
+import type { SectionProps } from '../../../lib/port/types';
+
+const { section } = Astro.props as SectionProps<{ heading: string; filters: { value: string; label: string }[] }>;
+const posts = (await getCollection('blog')).sort((a, b) => a.data.order - b.data.order);
+---
+<section class="sap-blog">
+  <h1 class="visually-hidden">{section.heading}</h1>
+  <div class="sap-blog__hero"><Wordmark link="/" /></div>
+  <div class="sap-blog__filters">
+    {
+      section.filters.map((f, i) => (
+        <button type="button" class:list={['sap-blog__filter-btn', { 'sap-blog__filter-btn--active': i === 0 }]} data-filter={f.value}>
+          {f.label}
+        </button>
+      ))
+    }
+  </div>
+  <div class="sap-blog__container">
+    <div class="sap-blog__posts">
+      {
+        posts.map((p) => {
+          const t = p.data.thumbnail;
+          return (
+            <a href={`/blogs/blog/${p.data.handle}`} class="sap-blog__post" data-tag={p.data.tag} data-raw-tag={p.data.tagLabel}>
+              <div class="sap-blog__thumbnail">
+                {t.type === 'image' ? (
+                  <PImg src={t.image} alt={t.alt || p.data.title} class="sap-blog__thumbnail-media" width={300} height={400} widths={[300, 600]} sizes="300px" />
+                ) : (
+                  <PVideo src={'video' in t ? t.video : null} poster={'poster' in t ? t.poster : null} class="sap-blog__thumbnail-media" preload="metadata" posterWidth={600} />
+                )}
+              </div>
+              <h2 class="sap-blog__title">{p.data.title}</h2>
+            </a>
+          );
+        })
+      }
+    </div>
+  </div>
+</section>
+<script>
+  // Tag filter (mirror behaviour; vanilla, no framework).
+  const buttons = document.querySelectorAll<HTMLButtonElement>('.sap-blog__filter-btn');
+  const posts = document.querySelectorAll<HTMLElement>('.sap-blog__post');
+  buttons.forEach((btn) =>
+    btn.addEventListener('click', () => {
+      const filter = btn.dataset.filter;
+      buttons.forEach((b) => b.classList.toggle('sap-blog__filter-btn--active', b === btn));
+      posts.forEach((post) => {
+        const show = filter === 'all' || post.dataset.tag === filter;
+        post.setAttribute('data-hidden', String(!show));
+        post.style.display = show ? '' : 'none';
+      });
+    }),
+  );
+</script>

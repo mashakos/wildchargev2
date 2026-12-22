@@ -1,0 +1,453 @@
+{
+  "images": [
+    {
+      "target": "src/assets/images/home/6a46d5d7ea3a98b52e6cef3fff2f037de239c9ba.webp",
+      "originalUrl": "https://sapgoodenergy.com/cdn/shop/files/6a46d5d7ea3a98b52e6cef3fff2f037de239c9ba.jpg",
+      "usedOn": [
+        "index"
+      ]
+    },
+    {
+      "target": "src/assets/images/home/fuel-guides-half-marathon.webp",
+      "originalUrl": "https://sapgoodenergy.com/cdn/shop/files/fuel-guides-half-marathon.png",
+      "usedOn": [
+        "index"
+      ]
+    },
+    {
+      "target": "src/assets/images/home/fuel-guides-marathon.webp",
+      "originalUrl": "https://sapgoodenergy.com/cdn/shop/files/fuel-guides-marathon.png",
+      "usedOn": [
+        "index"
+      ]
+    },
+    {
+      "target": "src/assets/images/products/b3g1-bundle/howto-1.webp",
+      "originalUrl": "https://cdn.shopify.com/s/files/1/0928/2043/9427/files/howto-1.jpg",
+      "usedOn": [
+        "product--b3g1-bundle"
+      ]
+    },
+    {
+      "target": "src/assets/images/products/b3g1-bundle/dsc09666.webp",
+      "originalUrl": "https://sapgoodenergy.com/cdn/shop/files/DSC09666.jpg",
+      "usedOn": [
+        "product--b3g1-bundle"
+      ]
+    },
+    {
+      "target": "src/assets/images/products/b3g1-bundle/r0006420.webp",
+      "originalUrl": "https://sapgoodenergy.com/cdn/shop/files/R0006420.jpg",
+      "usedOn": [
+        "product--b3g1-bundle"
+      ]
+    },
+    {
+      "target": "src/assets/images/products/block-bundle-2x-sap25-bottle/why-we-built-sap-04.webp",
+      "originalUrl": "https://sapgoodenergy.com/cdn/shop/files/why-we-built-sap-04.png",
+      "usedOn": [
+        "product--block-bundle-2x-sap25-bottle"
+      ]
+    },
+    {
+      "target": "src/assets/images/products/block-bundle-2x-sap25-bottle/why-we-built-sap-05.webp",
+      "originalUrl": "https://sapgoodenergy.com/cdn/shop/files/why-we-built-sap-05.png",
+      "usedOn": [
+        "product--block-bundle-2x-sap25-bottle"
+      ]
+    },
+    {
+      "target": "src/assets/images/products/case-with-10-sap/howto-1.webp",
+      "originalUrl": "https://cdn.shopify.com/s/files/1/0928/2043/9427/files/howto-1.jpg",
+      "usedOn": [
+        "product--case-with-10-sap"
+      ]
+    },
+    {
+      "target": "src/assets/images/products/case-with-10-sap/dsc09666.webp",
+      "originalUrl": "https://sapgoodenergy.com/cdn/shop/files/DSC09666.jpg",
+      "usedOn": [
+        "product--case-with-10-sap"
+      ]
+    },
+    {
+      "target": "src/assets/images/products/case-with-10-sap/r0006420.webp",
+      "originalUrl": "https://sapgoodenergy.com/cdn/shop/files/R0006420.jpg",
+      "usedOn": [
+        "product--case-with-10-sap"
+      ]
+    },
+    {
+      "target": "src/assets/images/products/mens-aw26-race-kit-vest-socks/0g7a5416.webp",
+      "originalUrl": "https://sapgoodenergy.com/cdn/shop/files/0G7A5416.jpg",
+      "usedOn": [
+        "product--mens-aw26-race-kit-vest-socks"
+      ]
+    },
+    {
+      "target": "src/assets/images/products/mens-aw26-race-kit-vest-socks/0g7a5525.webp",
+      "originalUrl": "https://sapgoodenergy.com/cdn/shop/files/0G7A5525.jpg",
+      "usedOn": [
+        "product--mens-aw26-race-kit-vest-socks"
+      ]
+    },
+    {
+      "target": "src/assets/images/products/mens-aw26-race-kit-vest-socks/0g7a5758.webp",
+      "originalUrl": "https://sapgoodenergy.com/cdn/shop/files/0G7A5758.jpg",
+      "usedOn": [
+        "product--mens-aw26-race-kit-vest-socks"
+      ]
+    },
+    {
+      "target": "src/assets/images/products/mens-aw26-race-kit-vest-socks/0g7a5723.webp",
+      "originalUrl": "https://sapgoodenergy.com/cdn/shop/files/0G7A5723.jpg",
+      "usedOn": [
+        "product--mens-aw26-race-kit-vest-socks"
+      ]
+    },
+    {
+      "target": "src/assets/images/products/mens-aw26-race-kit-vest-socks/0g7a5740-1.webp",
+      "originalUrl": "https://sapgoodenergy.com/cdn/shop/files/0G7A5740_1.jpg",
+      "usedOn": [
+        "product--mens-aw26-race-kit-vest-socks"
+      ]
+    },
+    {
+      "target": "src/assets/images/products/mens-aw26-race-kit-vest-socks/0g7a5729.webp",
+      "originalUrl": "https://sapgoodenergy.com/cdn/shop/files/0G7A5729.jpg",
+      "usedOn": [
+        "product--mens-aw26-race-kit-vest-socks"
+      ]
+    },
+    {
+      "target": "src/assets/images/products/mens-aw26-race-kit-vest-socks/0g7a5479.webp",
+      "originalUrl": "https://sapgoodenergy.com/cdn/shop/files/0G7A5479.jpg",
+      "usedOn": [
+        "product--mens-aw26-race-kit-vest-socks"
+      ]
+    },
+    {
+      "target": "src/assets/images/products/mens-aw26-race-kit-vest-socks/0g7a5851.webp",
+      "originalUrl": "https://sapgoodenergy.com/cdn/shop/files/0G7A5851.jpg",
+      "usedOn": [
+        "product--mens-aw26-race-kit-vest-socks"
+      ]
+    },
+    {
+      "target": "src/assets/images/products/mens-aw26-race-kit-vest-socks/0g7a5758-1.webp",
+      "originalUrl": "https://sapgoodenergy.com/cdn/shop/files/0G7A5758_1.jpg",
+      "usedOn": [
+        "product--mens-aw26-race-kit-vest-socks"
+      ]
+    },
+    {
+      "target": "src/assets/images/products/mens-aw26-race-kit-vest-socks/0g7a58511.webp",
+      "originalUrl": "https://sapgoodenergy.com/cdn/shop/files/0G7A58511.png",
+      "usedOn": [
+        "product--mens-aw26-race-kit-vest-socks"
+      ]
+    },
+    {
+      "target": "src/assets/images/products/mens-aw26-race-kit-vest-socks/0g7a5775.webp",
+      "originalUrl": "https://sapgoodenergy.com/cdn/shop/files/0G7A5775.jpg",
+      "usedOn": [
+        "product--mens-aw26-race-kit-vest-socks"
+      ]
+    },
+    {
+      "target": "src/assets/images/products/mens-aw26-race-kit-vest-socks/0g7a57951.webp",
+      "originalUrl": "https://sapgoodenergy.com/cdn/shop/files/0G7A57951.png",
+      "usedOn": [
+        "product--mens-aw26-race-kit-vest-socks"
+      ]
+    },
+    {
+      "target": "src/assets/images/products/mens-aw26-race-kit-vest-socks/0g7a57401.webp",
+      "originalUrl": "https://sapgoodenergy.com/cdn/shop/files/0G7A57401.png",
+      "usedOn": [
+        "product--mens-aw26-race-kit-vest-socks"
+      ]
+    },
+    {
+      "target": "src/assets/images/products/mens-aw26-race-kit-vest-socks/0g7a57291.webp",
+      "originalUrl": "https://sapgoodenergy.com/cdn/shop/files/0G7A57291.png",
+      "usedOn": [
+        "product--mens-aw26-race-kit-vest-socks"
+      ]
+    },
+    {
+      "target": "src/assets/images/products/sap-drink-mix/howto-1.webp",
+      "originalUrl": "https://cdn.shopify.com/s/files/1/0928/2043/9427/files/howto-1.jpg",
+      "usedOn": [
+        "product--sap-drink-mix"
+      ]
+    },
+    {
+      "target": "src/assets/images/products/sap-drink-mix/dsc09666.webp",
+      "originalUrl": "https://sapgoodenergy.com/cdn/shop/files/DSC09666.jpg",
+      "usedOn": [
+        "product--sap-drink-mix"
+      ]
+    },
+    {
+      "target": "src/assets/images/products/sap-drink-mix/r0006420.webp",
+      "originalUrl": "https://sapgoodenergy.com/cdn/shop/files/R0006420.jpg",
+      "usedOn": [
+        "product--sap-drink-mix"
+      ]
+    },
+    {
+      "target": "src/assets/images/products/sap40-case-of-10/howto-1.webp",
+      "originalUrl": "https://cdn.shopify.com/s/files/1/0928/2043/9427/files/howto-1.jpg",
+      "usedOn": [
+        "product--sap40-case-of-10"
+      ]
+    },
+    {
+      "target": "src/assets/images/products/sap40-case-of-10/dsc09666.webp",
+      "originalUrl": "https://sapgoodenergy.com/cdn/shop/files/DSC09666.jpg",
+      "usedOn": [
+        "product--sap40-case-of-10"
+      ]
+    },
+    {
+      "target": "src/assets/images/products/sap40-case-of-10/r0006420.webp",
+      "originalUrl": "https://sapgoodenergy.com/cdn/shop/files/R0006420.jpg",
+      "usedOn": [
+        "product--sap40-case-of-10"
+      ]
+    },
+    {
+      "target": "src/assets/images/products/womens-aw26-race-kit-vest-socks/0g7a5416.webp",
+      "originalUrl": "https://sapgoodenergy.com/cdn/shop/files/0G7A5416.jpg",
+      "usedOn": [
+        "product--womens-aw26-race-kit-vest-socks"
+      ]
+    },
+    {
+      "target": "src/assets/images/products/womens-aw26-race-kit-vest-socks/0g7a5525.webp",
+      "originalUrl": "https://sapgoodenergy.com/cdn/shop/files/0G7A5525.jpg",
+      "usedOn": [
+        "product--womens-aw26-race-kit-vest-socks"
+      ]
+    },
+    {
+      "target": "src/assets/images/products/womens-aw26-race-kit-vest-socks/0g7a5758.webp",
+      "originalUrl": "https://sapgoodenergy.com/cdn/shop/files/0G7A5758.jpg",
+      "usedOn": [
+        "product--womens-aw26-race-kit-vest-socks"
+      ]
+    },
+    {
+      "target": "src/assets/images/products/womens-aw26-race-kit-vest-socks/0g7a5723.webp",
+      "originalUrl": "https://sapgoodenergy.com/cdn/shop/files/0G7A5723.jpg",
+      "usedOn": [
+        "product--womens-aw26-race-kit-vest-socks"
+      ]
+    },
+    {
+      "target": "src/assets/images/products/womens-aw26-race-kit-vest-socks/0g7a5740-1.webp",
+      "originalUrl": "https://sapgoodenergy.com/cdn/shop/files/0G7A5740_1.jpg",
+      "usedOn": [
+        "product--womens-aw26-race-kit-vest-socks"
+      ]
+    },
+    {
+      "target": "src/assets/images/products/womens-aw26-race-kit-vest-socks/0g7a5729.webp",
+      "originalUrl": "https://sapgoodenergy.com/cdn/shop/files/0G7A5729.jpg",
+      "usedOn": [
+        "product--womens-aw26-race-kit-vest-socks"
+      ]
+    },
+    {
+      "target": "src/assets/images/products/womens-aw26-race-kit-vest-socks/0g7a5479.webp",
+      "originalUrl": "https://sapgoodenergy.com/cdn/shop/files/0G7A5479.jpg",
+      "usedOn": [
+        "product--womens-aw26-race-kit-vest-socks"
+      ]
+    },
+    {
+      "target": "src/assets/images/products/womens-aw26-race-kit-vest-socks/0g7a5851.webp",
+      "originalUrl": "https://sapgoodenergy.com/cdn/shop/files/0G7A5851.jpg",
+      "usedOn": [
+        "product--womens-aw26-race-kit-vest-socks"
+      ]
+    },
+    {
+      "target": "src/assets/images/products/womens-aw26-race-kit-vest-socks/0g7a5758-1.webp",
+      "originalUrl": "https://sapgoodenergy.com/cdn/shop/files/0G7A5758_1.jpg",
+      "usedOn": [
+        "product--womens-aw26-race-kit-vest-socks"
+      ]
+    },
+    {
+      "target": "src/assets/images/products/womens-aw26-race-kit-vest-socks/0g7a58511.webp",
+      "originalUrl": "https://sapgoodenergy.com/cdn/shop/files/0G7A58511.png",
+      "usedOn": [
+        "product--womens-aw26-race-kit-vest-socks"
+      ]
+    },
+    {
+      "target": "src/assets/images/products/womens-aw26-race-kit-vest-socks/0g7a5775.webp",
+      "originalUrl": "https://sapgoodenergy.com/cdn/shop/files/0G7A5775.jpg",
+      "usedOn": [
+        "product--womens-aw26-race-kit-vest-socks"
+      ]
+    },
+    {
+      "target": "src/assets/images/products/womens-aw26-race-kit-vest-socks/0g7a57951.webp",
+      "originalUrl": "https://sapgoodenergy.com/cdn/shop/files/0G7A57951.png",
+      "usedOn": [
+        "product--womens-aw26-race-kit-vest-socks"
+      ]
+    },
+    {
+      "target": "src/assets/images/products/womens-aw26-race-kit-vest-socks/0g7a57401.webp",
+      "originalUrl": "https://sapgoodenergy.com/cdn/shop/files/0G7A57401.png",
+      "usedOn": [
+        "product--womens-aw26-race-kit-vest-socks"
+      ]
+    },
+    {
+      "target": "src/assets/images/products/womens-aw26-race-kit-vest-socks/0g7a57291.webp",
+      "originalUrl": "https://sapgoodenergy.com/cdn/shop/files/0G7A57291.png",
+      "usedOn": [
+        "product--womens-aw26-race-kit-vest-socks"
+      ]
+    },
+    {
+      "target": "src/assets/images/pages/magic-of-maple/1.webp",
+      "originalUrl": "https://sapgoodenergy.com/cdn/shop/files/1_1e420a0e-0c10-46cd-bddb-bc2566eb7721.png",
+      "usedOn": [
+        "page--magic-of-maple"
+      ]
+    },
+    {
+      "target": "src/assets/images/pages/magic-of-maple/2.webp",
+      "originalUrl": "https://sapgoodenergy.com/cdn/shop/files/2_220ff195-5c8c-4ff2-9ff4-4af8b459035f.png",
+      "usedOn": [
+        "page--magic-of-maple"
+      ]
+    },
+    {
+      "target": "src/assets/images/pages/magic-of-maple/3.webp",
+      "originalUrl": "https://sapgoodenergy.com/cdn/shop/files/3_30803231-fc77-423f-a5c6-ccb283f2e105.png",
+      "usedOn": [
+        "page--magic-of-maple"
+      ]
+    },
+    {
+      "target": "src/assets/images/pages/magic-of-maple/4.webp",
+      "originalUrl": "https://sapgoodenergy.com/cdn/shop/files/4_0f57d901-dad5-4839-8b5e-6bd62f05d77a.png",
+      "usedOn": [
+        "page--magic-of-maple"
+      ]
+    },
+    {
+      "target": "src/assets/images/pages/magic-of-maple/snapinsta-to-657593498-18567913564062211-2998243998674203368-n-1.webp",
+      "originalUrl": "https://sapgoodenergy.com/cdn/shop/files/SnapInsta.to_657593498_18567913564062211_2998243998674203368_n_1.png",
+      "usedOn": [
+        "page--magic-of-maple"
+      ]
+    },
+    {
+      "target": "src/assets/images/pages/magic-of-maple/6.webp",
+      "originalUrl": "https://sapgoodenergy.com/cdn/shop/files/6_870af50d-94cd-473f-b438-d15439212ad5.png",
+      "usedOn": [
+        "page--magic-of-maple"
+      ]
+    },
+    {
+      "target": "src/assets/images/pages/magic-of-maple/magic-of-maple-crystal.webp",
+      "originalUrl": "https://sapgoodenergy.com/cdn/shop/t/17/assets/magic-of-maple-crystal.jpg",
+      "usedOn": [
+        "page--magic-of-maple"
+      ]
+    },
+    {
+      "target": "src/assets/images/pages/magic-of-maple/magic-of-maple-process.webp",
+      "originalUrl": "https://sapgoodenergy.com/cdn/shop/t/17/assets/magic-of-maple-process.jpg",
+      "usedOn": [
+        "page--magic-of-maple"
+      ]
+    },
+    {
+      "target": "src/assets/images/pages/magic-of-maple/magic-of-maple-sachet.webp",
+      "originalUrl": "https://sapgoodenergy.com/cdn/shop/t/17/assets/magic-of-maple-sachet.png",
+      "usedOn": [
+        "page--magic-of-maple"
+      ]
+    },
+    {
+      "target": "src/assets/images/pages/why-wildcharge/1.webp",
+      "originalUrl": "https://sapgoodenergy.com/cdn/shop/files/1_77d86bda-baa2-4640-8ccd-9c2675b94f80.png",
+      "usedOn": [
+        "page--why-sap"
+      ]
+    },
+    {
+      "target": "src/assets/images/pages/why-wildcharge/add-this.webp",
+      "originalUrl": "https://sapgoodenergy.com/cdn/shop/files/Add_this.png",
+      "usedOn": [
+        "page--why-sap"
+      ]
+    },
+    {
+      "target": "src/assets/images/pages/why-wildcharge/53.webp",
+      "originalUrl": "https://sapgoodenergy.com/cdn/shop/files/53.png",
+      "usedOn": [
+        "page--why-sap"
+      ]
+    },
+    {
+      "target": "src/assets/images/pages/why-wildcharge/52.webp",
+      "originalUrl": "https://sapgoodenergy.com/cdn/shop/files/52.png",
+      "usedOn": [
+        "page--why-sap"
+      ]
+    },
+    {
+      "target": "src/assets/images/pages/why-wildcharge/51.webp",
+      "originalUrl": "https://sapgoodenergy.com/cdn/shop/files/51.png",
+      "usedOn": [
+        "page--why-sap"
+      ]
+    },
+    {
+      "target": "src/assets/images/pages/why-wildcharge/54.webp",
+      "originalUrl": "https://sapgoodenergy.com/cdn/shop/files/54.png",
+      "usedOn": [
+        "page--why-sap"
+      ]
+    },
+    {
+      "target": "src/assets/images/pages/why-wildcharge/980-1.webp",
+      "originalUrl": "https://sapgoodenergy.com/cdn/shop/files/980_1.png",
+      "usedOn": [
+        "page--why-sap"
+      ]
+    },
+    {
+      "target": "src/assets/images/pages/why-wildcharge/55.webp",
+      "originalUrl": "https://sapgoodenergy.com/cdn/shop/files/55.png",
+      "usedOn": [
+        "page--why-sap"
+      ]
+    },
+    {
+      "target": "src/assets/images/pages/why-wildcharge/56.webp",
+      "originalUrl": "https://sapgoodenergy.com/cdn/shop/files/56.png",
+      "usedOn": [
+        "page--why-sap"
+      ]
+    },
+    {
+      "target": "src/assets/images/pages/why-wildcharge/57.webp",
+      "originalUrl": "https://sapgoodenergy.com/cdn/shop/files/57.png",
+      "usedOn": [
+        "page--why-sap"
+      ]
+    }
+  ],
+  "videos": []
+}

@@ -1,0 +1,32 @@
+{
+  "title": "Fuel starter trio",
+  "description": "Drink mix + the Buy 3 Get 1 gel bundle + a cycling bottle. Save 10% when bought together.",
+  "active": true,
+  "source": "dummy:fastbundle",
+  "items": [
+    {
+      "product": "content/products/sap-drink-mix.md",
+      "variantId": "62432511820163",
+      "quantity": 1
+    },
+    {
+      "product": "content/products/b3g1-bundle.md",
+      "variantId": "58411856822659",
+      "quantity": 1
+    },
+    {
+      "product": "content/products/cycling-bottles.md",
+      "variantId": "62432548979075",
+      "quantity": 1
+    }
+  ],
+  "discount": {
+    "type": "percentage",
+    "value": 10
+  },
+  "showOn": [
+    "content/products/sap-drink-mix.md",
+    "content/products/b3g1-bundle.md",
+    "content/products/cycling-bottles.md"
+  ]
+}

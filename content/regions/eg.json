@@ -1,0 +1,11 @@
+{
+  "code": "EG",
+  "name": "Egypt",
+  "currency": "EGP",
+  "symbol": "ج.م",
+  "locale": "en-EG",
+  "fxFromGBP": 70.738122,
+  "fxSource": "crawl:Shopify.currency.rate",
+  "isDefault": false,
+  "enabled": true
+}

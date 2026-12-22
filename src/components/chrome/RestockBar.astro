@@ -1,0 +1,8 @@
+---
+// Mirror: snippets/restock-bar.liquid. Hidden on the restock page itself (as in the mirror).
+import { getEntry } from 'astro:content';
+const chrome = (await getEntry('chrome', 'chrome'))!.data;
+const { announcement } = chrome;
+const onRestockPage = Astro.url.pathname.replace(/\/$/, '') === '/pages/restock';
+---
+{announcement.enabled && !onRestockPage && <a class="sap-restock-bar" href={announcement.href} data-sap-top-bar="">{announcement.text}</a>}

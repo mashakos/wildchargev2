@@ -1,0 +1,18 @@
+---
+interface Props {
+  value: number;
+  count?: number;
+  size?: 'sm' | 'md';
+}
+const { value, count, size = 'sm' } = Astro.props;
+const pct = Math.max(0, Math.min(100, (value / 5) * 100));
+const px = size === 'sm' ? 'text-sm' : 'text-lg';
+---
+
+<span class:list={['inline-flex items-center gap-2', px]} aria-label={`Rated ${value.toFixed(2)} out of 5${count ? ` from ${count} reviews` : ''}`}>
+  <span class="relative inline-block leading-none tracking-[0.15em]" aria-hidden="true">
+    <span class="text-line">★★★★★</span>
+    <span class="absolute inset-0 overflow-hidden text-maple" style={`width:${pct}%`}>★★★★★</span>
+  </span>
+  <span class="text-graphite">{value.toFixed(1)}{count ? ` (${count})` : ''}</span>
+</span>

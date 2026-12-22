@@ -1,0 +1,11 @@
+{
+  "code": "SK",
+  "name": "Slovakia",
+  "currency": "EUR",
+  "symbol": "€",
+  "locale": "en-SK",
+  "fxFromGBP": 1.17,
+  "fxSource": "dummy",
+  "isDefault": false,
+  "enabled": true
+}

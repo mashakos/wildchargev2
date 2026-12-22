@@ -1,0 +1,43 @@
+---
+// Mirror: island `product-cards` — static cards, zero JS (the mirror's island has no behaviour beyond layout/scroll-snap).
+import PImg from '../../port/PImg.astro';
+import type { SectionProps } from '../../../lib/port/types';
+interface Card { title: string; image?: string; alt?: string; description?: string; facts?: string; buttonLabel?: string; buttonLabelShort?: string; url?: string }
+const { section: s } = Astro.props as SectionProps<{ heading?: string; cards: Card[]; showButtons?: boolean | string }>;
+const showButtons = s.showButtons !== false && s.showButtons !== 'false';
+const cards = s.cards.filter((c) => c.title || c.image);
+---
+<section id="product-cards" class="product-cards">
+  <div data-island="product-cards">
+    <section class="overflow-hidden bg-white py-16 font-sans xl:py-[98px]">
+      <div class="mx-auto max-w-[1440px] px-5 xl:px-[29px]">
+        {s.heading && (
+          <h2 class="mx-auto mb-12 max-w-[807px] whitespace-pre-line text-center font-sans text-[28px] leading-[27px] tracking-[-1.4px] uppercase text-[#C0C0C0] lg:mb-[60px] lg:text-[50px] lg:leading-[48px] lg:tracking-[-2.5px]">{s.heading}</h2>
+        )}
+        <div class="-mx-5 flex snap-x snap-mandatory gap-3 overflow-x-auto px-5 no-scrollbar md:justify-center-safe xl:mx-0 xl:justify-center xl:gap-5 xl:overflow-visible xl:px-0 xl:snap-none">
+          {cards.map((c) => (
+            <div class="min-w-[81%] snap-center sm:min-w-[380px] xl:w-[calc((100%-40px)/3)] xl:min-w-0 xl:shrink-0">
+              <article class="flex aspect-[325/440] flex-col rounded-[13px] bg-[#F6F6F1] px-[17px] pt-[16px] pb-[22px] md:aspect-[447/601] md:rounded-[18px] md:p-[23px]">
+                <div class="flex items-start justify-between gap-3">
+                  <h3 class="font-sans text-[32px] leading-[32px] tracking-[-1.6px] md:text-[44px] md:leading-[44px] md:tracking-[-2.2px] uppercase text-[#848484]">{c.title}</h3>
+                  {c.facts && <p class="shrink-0 whitespace-pre-line pt-[2px] text-left font-brand text-[12px] leading-[15px] uppercase text-[#848484] md:pt-[3px] md:text-[14px] md:leading-[16px]">{c.facts}</p>}
+                </div>
+                <div class="relative my-1 min-h-0 flex-1 md:my-[9%]">
+                  {c.image && <PImg src={c.image} alt={c.alt || c.title} class="absolute inset-0 h-full w-full object-contain" />}
+                </div>
+                <div class="flex items-end justify-between gap-3 pl-[7px] md:gap-4 md:pl-0">
+                  {c.description ? <p class="max-w-[185px] whitespace-pre-line pb-[2px] font-brand text-[14px] leading-[17px] uppercase text-[#848484] md:max-w-[222px] md:pb-[5px] md:leading-[16px]">{c.description}</p> : <span />}
+                  {showButtons && c.buttonLabel && (
+                    <a href={c.url || '#'} class="flex h-[44px] min-w-[76px] shrink-0 items-center justify-center rounded-[4px] bg-white px-4 text-center font-brand text-[14px] leading-[16px] uppercase text-black transition-opacity hover:opacity-70 md:h-[50px] md:w-[172px] md:rounded-[5px] md:px-0">
+                      {c.buttonLabelShort ? (<><span class="md:hidden">{c.buttonLabelShort}</span><span class="max-md:hidden">{c.buttonLabel}</span></>) : c.buttonLabel}
+                    </a>
+                  )}
+                </div>
+              </article>
+            </div>
+          ))}
+        </div>
+      </div>
+    </section>
+  </div>
+</section>

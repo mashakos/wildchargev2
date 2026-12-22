@@ -1,0 +1,11 @@
+{
+  "code": "PT",
+  "name": "Portugal",
+  "currency": "EUR",
+  "symbol": "€",
+  "locale": "en-PT",
+  "fxFromGBP": 1.17,
+  "fxSource": "dummy",
+  "isDefault": false,
+  "enabled": true
+}

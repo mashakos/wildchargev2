@@ -1,0 +1,8 @@
+---
+// Mirror: sections/hero_react_* (collection / product / faq / restock pages): the SAP GOOD ENERGY wordmark.
+import Wordmark from '../../port/Wordmark.astro';
+import type { SectionProps } from '../../../lib/port/types';
+const { section } = Astro.props as SectionProps<{ wordmarkLink?: boolean; heading?: string }>;
+---
+<Wordmark link={section.wordmarkLink ? '/' : null} />
+{section.heading && <h1 class="visually-hidden">{section.heading}</h1>}

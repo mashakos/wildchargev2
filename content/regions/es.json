@@ -1,0 +1,11 @@
+{
+  "code": "ES",
+  "name": "Spain",
+  "currency": "EUR",
+  "symbol": "€",
+  "locale": "en-ES",
+  "fxFromGBP": 1.17,
+  "fxSource": "dummy",
+  "isDefault": false,
+  "enabled": true
+}

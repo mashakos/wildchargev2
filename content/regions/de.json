@@ -1,0 +1,11 @@
+{
+  "code": "DE",
+  "name": "Germany",
+  "currency": "EUR",
+  "symbol": "€",
+  "locale": "en-DE",
+  "fxFromGBP": 1.17,
+  "fxSource": "dummy",
+  "isDefault": false,
+  "enabled": true
+}

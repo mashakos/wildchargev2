@@ -1,0 +1,161 @@
+{
+  "page": "product--cycling-bottles",
+  "route": "/products/cycling-bottles",
+  "source": "products/cycling-bottles.html",
+  "sections": [
+    {
+      "_template": "wordmark-hero",
+      "id": "hero_react_merch",
+      "_wrapper": {
+        "tag": "section",
+        "id": "shopify-section-template--28990288789891__hero_react_merch",
+        "class": "shopify-section"
+      },
+      "wordmarkLink": true
+    },
+    {
+      "_template": "shop-product",
+      "id": "shop_product_merch",
+      "_wrapper": {
+        "tag": "div",
+        "id": "shopify-section-template--28990288789891__shop_product_merch",
+        "class": "shopify-section"
+      },
+      "sectionClass": "",
+      "heading": "CYCLING BOTTLES",
+      "mobileTitle": [
+        "CYCLING BOTTLES"
+      ],
+      "leftTitle": [
+        "CYCLING BOTTLES"
+      ],
+      "visual": {
+        "kind": "image",
+        "src": "/src/assets/images/shared/sapbideontransparent1.webp",
+        "alt": "CYCLING BOTTLES"
+      },
+      "mobileVisual": {
+        "kind": "image",
+        "src": "/src/assets/images/shared/sapbideontransparent1.webp",
+        "alt": "CYCLING BOTTLES"
+      },
+      "main": [
+        {
+          "t": "spacer"
+        },
+        {
+          "t": "header",
+          "items": [
+            {
+              "t": "titleRow",
+              "title": "CYCLING BOTTLES"
+            }
+          ]
+        },
+        {
+          "t": "form",
+          "mode": "variants",
+          "caseButtons": [],
+          "optionLabels": [],
+          "benefits": [],
+          "intervals": [],
+          "addText": "Add to cart",
+          "restock": false,
+          "restockText": null,
+          "footerHighlight": null,
+          "footerText": "Duties and taxes included",
+          "qtyRowSingle": true
+        }
+      ],
+      "accordion": [
+        {
+          "title": "SHIPPING",
+          "className": "shop-product__details",
+          "contentClass": "details-content",
+          "open": false,
+          "blocks": [
+            {
+              "type": "p",
+              "lines": [
+                "UK",
+                "- FREE SHIPPING ON ORDERS OVER 40.00",
+                "- 48H AND 24H TRACKED",
+                "INTERNATIONAL",
+                "- PRICE INCLUDES TAXES AND CUSTOMS",
+                "- SHIPPING VARIES BY COUNTRY",
+                "- 3–7 DAYS TRACKED"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "FAQ",
+          "className": "shop-product__details",
+          "contentClass": "details-content",
+          "open": false,
+          "blocks": [
+            {
+              "type": "link",
+              "href": "/pages/faq",
+              "label": "FAQ PAGE"
+            }
+          ]
+        }
+      ],
+      "stickyMode": "mobile",
+      "hasReviewsModal": false
+    },
+    {
+      "_template": "image-slider",
+      "id": "image_slider_waKykH",
+      "_wrapper": {
+        "tag": "section",
+        "id": "shopify-section-template--28990288789891__image_slider_waKykH",
+        "class": "shopify-section"
+      },
+      "name": "Image Slider",
+      "slides": [
+        {
+          "image": "/src/assets/images/products/cycling-bottles/whatsapp-image-2026-05-11-at-16-26-37-1.webp",
+          "quote": "",
+          "attribution": ""
+        },
+        {
+          "image": "/src/assets/images/products/cycling-bottles/sapstudio-11-1.webp",
+          "quote": "",
+          "attribution": ""
+        },
+        {
+          "image": "/src/assets/images/products/cycling-bottles/whatsapp-image-2026-05-11-at-16-26-37-2.webp",
+          "quote": "",
+          "attribution": ""
+        },
+        {
+          "image": "/src/assets/images/products/cycling-bottles/whatsapp-image-2026-05-11-at-16-25-59.webp",
+          "quote": "",
+          "attribution": ""
+        },
+        {
+          "image": "/src/assets/images/products/cycling-bottles/whatsapp-image-2026-05-11-at-16-26-01-1.webp",
+          "quote": "",
+          "attribution": ""
+        },
+        {
+          "image": "/src/assets/images/products/cycling-bottles/whatsapp-image-2026-05-11-at-16-26-01.webp",
+          "quote": "",
+          "attribution": ""
+        },
+        {
+          "image": "/src/assets/images/products/cycling-bottles/sapstudio-2-1.webp",
+          "quote": "",
+          "attribution": ""
+        },
+        {
+          "image": "/src/assets/images/products/cycling-bottles/sapstudio-71.webp",
+          "quote": "",
+          "attribution": ""
+        }
+      ]
+    }
+  ]
+}

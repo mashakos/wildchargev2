@@ -1,0 +1,124 @@
+{
+  "page": "page--magic-of-maple",
+  "route": "/pages/magic-of-maple",
+  "source": "pages/magic-of-maple.html",
+  "sections": [
+    {
+      "_template": "wordmark-hero",
+      "id": "hero",
+      "_wrapper": {
+        "tag": "section",
+        "id": "shopify-section-template--29746941821315__hero",
+        "class": "shopify-section"
+      },
+      "wordmarkLink": true,
+      "heading": "Strength of Shilajit"
+    },
+    {
+      "_template": "magic-of-maple",
+      "id": "magic_of_maple",
+      "_wrapper": {
+        "tag": "section",
+        "id": "shopify-section-template--29746941821315__magic_of_maple",
+        "class": "shopify-section"
+      },
+      "payload": {
+        "intro": "Maple Syrup is Nature’s endurance fuel.\nIt’s a gut-friendly, balanced carbohydrate that digests quickly while offering a lower glycaemic index than honey. Sourced directly from trees, it’s fuel as nature intended.",
+        "forceLabel": "A Natural Force",
+        "forceHtml": "<p><strong>Maple Syrup is Nature’s endurance fuel.</strong> Before nutrition brands formulated ‘scientific’ gels, maple trees were doing something remarkable - <strong>converting the nutrients from soil and sunlight into a concentrated, mineral-rich sugar.</strong> It tastes great on pancakes, - but it turns out it’s also <strong>ideal for endurance training and racing.</strong></p>",
+        "scienceLabel": "The Science is in the SAP",
+        "scienceHeadingHtml": "<p>Maple syrup isn’t simply \"sugar from a tree.\" <strong>It’s unique composition sets it apart from every other fuel</strong> - natural and artificial - in ways that matter during exercise.</p>",
+        "sciencePoints": [
+          "<strong>It’s a natural sugar</strong> and not highly processed, making it easier on the gut due to a number of factors",
+          "<strong>It digests Quick and Tastes real,</strong> making it easy to consume lots over a race and in everyday training",
+          "<strong>It has a lower glycemic index than honey (- and much lower than artificial gels)</strong> - providing steady energy without the spike and crash.",
+          "<strong>near 1:1 CARB ratio and very low free fructose</strong> makes it easy to digest, even at high intensity.",
+          "<strong>It contains a range of essential minerals and antioxidants</strong> that most gels fuels simply don’t have."
+        ],
+        "chart1": {
+          "title": "Glycaemic index",
+          "rows": "Maple | 54 | 52\nHoney | 61 | 63\nGel | 90-100 | 89",
+          "footnote": "Lower = steadier energy"
+        },
+        "chart2": {
+          "title": "Glucose:Fructose",
+          "rows": "Maple | 1 : 1 | 50\nHoney | 0.78 : 1 | 44\nGel | Varies 1 : 0.8 | 56",
+          "footnote": "Closer to 1:1 = max dual delivery"
+        },
+        "ratioHtml": "<p><strong>A near 1:1 glucose-to-fructose ratio matters</strong> because your body absorbs carbs through both glucose and fructose pathways simultaneously. If you have too much of one type of carb and not the other, the uptake of energy is reduced and the excess sugars can ferment causing bloating.</p>",
+        "sugarsLabel": "Beyond Sugars",
+        "sugarsHtml": "<p><strong>Maple contains a variety of essential minerals like manganese, zinc, and calcium</strong> - nutrients that your body needs to function at its best. Maple is rich in plant compounds called polyphenols, which act as antioxidants in the body. These help combat oxidative stress which builds up during intense exercise. The minerals come from the rich soil that the maple tree’s roots absorb and bring up into the sap.</p>",
+        "minerals": [
+          {
+            "title": "Manganese",
+            "body": "Helps convert carbohydrates into usable energy and supports joint and tissue resilience. One SAP25 provides ~33% of your daily intake."
+          },
+          {
+            "title": "Zinc",
+            "body": "Supports immune function and recovery - particularly important for athletes under heavy training"
+          },
+          {
+            "title": "Calcium",
+            "body": "Plays a key role in muscle contraction and bone strength, keeping your structure resilient under endurance stress."
+          },
+          {
+            "title": "Polyphenols",
+            "body": "Natural antioxidants that help combat oxidative stress - the kind that builds up during intense exercise"
+          }
+        ],
+        "processLabel": "From Root to Sachet",
+        "processHeading": "Maple syrup comes straight from tree sap. The process is much more remarkable than you might think",
+        "steps": [
+          {
+            "title": "Sap starts to flow from trees",
+            "body": "Every spring in Quebec - home to 70-80% of the world’s maple syrup - temperatures start to rise and fall below freezing each day for several weeks. This natural freeze-thaw cycle builds pressure inside the trees, pushing sap up and down like a pump.",
+            "image": "/src/assets/images/pages/magic-of-maple/1.webp",
+            "video": "/src/assets/videos/pages/magic-of-maple/maple-1.webm",
+            "poster": "/src/assets/images/posters/pages/magic-of-maple/maple-1.webp"
+          },
+          {
+            "title": "Trees are tapped",
+            "body": "Farmers tap mature trees, rotating locations each year, so the tree stays healthy. A network of small tubes carry sap directly from the trees to the farm, or ‘sugar bush’.",
+            "image": "/src/assets/images/pages/magic-of-maple/2.webp",
+            "video": "/src/assets/videos/pages/magic-of-maple/maple-2.webm",
+            "poster": "/src/assets/images/posters/pages/magic-of-maple/maple-2.webp"
+          },
+          {
+            "title": "Filter & Boil",
+            "body": "Tree Sap is about 98% water and 2% sugars. The sap goes through a reverse osmosis filtration process and then is boiled until the composition is 30% water and 70% sugar.",
+            "image": "/src/assets/images/pages/magic-of-maple/3.webp",
+            "video": "/src/assets/videos/pages/magic-of-maple/maple-3.webm",
+            "poster": "/src/assets/images/posters/pages/magic-of-maple/maple-3.webp"
+          },
+          {
+            "title": "Grading and flavour",
+            "body": "Every farm and harvest season produces unique maple syrup profiles. The syrup is graded by colour - gold, amber, and dark - based on how much light goes through.",
+            "image": "/src/assets/images/pages/magic-of-maple/4.webp",
+            "video": "/src/assets/videos/pages/magic-of-maple/maple-4.webm",
+            "poster": "/src/assets/images/posters/pages/magic-of-maple/maple-4.webp"
+          },
+          {
+            "title": "SAP selects it",
+            "body": "At SAP GOOD ENERGY we partner with small Organic grade A producers to find an amber and smooth tasting maple flavour that we believe is ideal for everyday use in training and racing. This is different than the dark, robust flavoured syrup used for pancakes.",
+            "image": "/src/assets/images/pages/magic-of-maple/5.webp"
+          },
+          {
+            "title": "The Maple is shipped and packed into sachets",
+            "body": "The selected maple is shipped to SAP GOOD ENERGY where we package it in sachets for you to use in your training, racing, and pre/post workout fuel.",
+            "image": "/src/assets/images/pages/magic-of-maple/6.webp"
+          }
+        ],
+        "ctaHeading": "Nature built the\nperfect endurance fuel.\nWe put it in a sachet.",
+        "shopLabel": "SHOP SAP",
+        "shopUrl": "/collections/fuel",
+        "images": {
+          "bucket": "/src/assets/images/pages/magic-of-maple/magic-of-maple-bucket.webp",
+          "crystal": "/src/assets/images/pages/magic-of-maple/magic-of-maple-crystal.webp",
+          "texture": "/src/assets/images/pages/magic-of-maple/magic-of-maple-texture.webp",
+          "process": "/src/assets/images/pages/magic-of-maple/magic-of-maple-process.webp",
+          "sachet": "/src/assets/images/pages/magic-of-maple/magic-of-maple-sachet.webp"
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "code": "US",
+  "name": "United States",
+  "currency": "USD",
+  "symbol": "$",
+  "locale": "en-US",
+  "fxFromGBP": 1.27,
+  "fxSource": "dummy",
+  "isDefault": false,
+  "enabled": true
+}

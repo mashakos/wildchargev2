@@ -1,0 +1,11 @@
+{
+  "code": "AE",
+  "name": "United Arab Emirates",
+  "currency": "AED",
+  "symbol": "د.إ",
+  "locale": "en-AE",
+  "fxFromGBP": 4.66,
+  "fxSource": "dummy",
+  "isDefault": false,
+  "enabled": true
+}

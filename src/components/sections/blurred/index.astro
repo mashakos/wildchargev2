@@ -1,0 +1,12 @@
+---
+// Ported 1:1 from the mirror (b3g1-bundle.html [id="shopify-section-blurred_b3g1"]). Markup/classes are the mirror's; text and media come from the section props.
+import PImg from '../../port/PImg.astro';
+import type { SectionProps } from '../../../lib/port/types';
+type Props = SectionProps<any>;
+const { section } = Astro.props as Props;
+---
+<section id={`blurred-${section.id}`} class="blurred"> <div data-island="blurred"><section class="relative w-full bg-white"><div class="relative w-full max-w-[1067px] mx-auto h-[420px] md:h-auto md:aspect-1067/598">
+    <PImg src={section.imageUrl} alt="" class="absolute inset-0 w-full h-full object-cover blur-[20px]"/>
+    <div class="absolute inset-0 flex items-center justify-center m-auto px-4 max-w-[350px]"><p
+            class="text-center font-sans text-[28px] leading-[28px] md:text-[30px] md:leading-[28px] tracking-[-1.5px] text-sap-white whitespace-pre-line">{section.text ?? "We built SAP as the workhorse fuel. One that you can use everyday from easy efforts to race day"}</p>
+    </div></div></section></div> </section>

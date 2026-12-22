@@ -1,0 +1,32 @@
+{
+  "page": "page--restock",
+  "route": "/pages/restock",
+  "source": "pages/restock.html",
+  "sections": [
+    {
+      "_template": "wordmark-hero",
+      "id": "hero",
+      "_wrapper": {
+        "tag": "section",
+        "id": "shopify-section-template--30362413498755__hero",
+        "class": "shopify-section"
+      },
+      "wordmarkLink": true,
+      "heading": "Restock"
+    },
+    {
+      "_template": "restock",
+      "id": "custom_liquid_LzwK3H",
+      "_wrapper": {
+        "tag": "div",
+        "id": "shopify-section-template--30362413498755__custom_liquid_LzwK3H",
+        "class": "shopify-section"
+      },
+      "heading": "RESTOCK IS FRIDAY. GET IN FIRST.",
+      "emailLabel": "Email address",
+      "submitLabel": "Notify me",
+      "successMessage": "You are on the list. We will email you when we are back.",
+      "privacy": "TODO(klaviyo): stored locally only; nothing is sent."
+    }
+  ]
+}

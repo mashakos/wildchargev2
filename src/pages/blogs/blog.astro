@@ -1,0 +1,16 @@
+---
+// Blog index (/blogs/blog): the mirror's `.sap-blog` section (content/templates/blog-index.json + content/blog/*.md).
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import SectionRenderer from '../../components/sections/SectionRenderer.astro';
+import { getTemplate } from '../../lib/port/templates';
+
+const sections = await getTemplate('blog-index');
+---
+
+<BaseLayout
+  title="Blog – SAPGOODENERGY"
+  description="SAP guides to good fuelling, race stories and athlete interviews."
+  template="blog"
+>
+  <SectionRenderer sections={sections} page={{ key: 'blog-index', route: '/blogs/blog', kind: 'page' }} />
+</BaseLayout>

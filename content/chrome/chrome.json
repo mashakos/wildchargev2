@@ -1,0 +1,82 @@
+{
+  "announcement": {
+    "text": "SAP is back soon. Join the restock list →",
+    "href": "/pages/restock",
+    "enabled": false
+  },
+  "nav": [
+    {
+      "id": "sap",
+      "label": "WILDCHARGE",
+      "href": "/"
+    },
+    {
+      "id": "shop",
+      "label": "Shop",
+      "href": "/collections/fuel"
+    },
+    {
+      "id": "why",
+      "label": "WHY WILDCHARGE",
+      "href": "/pages/why-wildcharge"
+    },
+    {
+      "id": "maple",
+      "label": "Strength of Shilajit",
+      "href": "/pages/magic-of-maple"
+    }
+  ],
+  "footer": {
+    "columns": [
+      {
+        "links": [
+          {
+            "label": "CONTACT US",
+            "href": "https://contact.gorgias.help/forms/qub731dw",
+            "external": false
+          },
+          {
+            "label": "INSTAGRAM",
+            "href": "https://www.instagram.com/wildcharge/",
+            "external": true
+          },
+          {
+            "label": "BLOG",
+            "href": "/blogs/blog",
+            "external": false
+          },
+          {
+            "label": "FAQ",
+            "href": "/pages/faq",
+            "external": false
+          }
+        ]
+      }
+    ],
+    "account": {
+      "label": "ACCOUNT",
+      "href": "/a/account/login",
+      "external": false
+    },
+    "regionSelector": true,
+    "credits": [
+      {
+        "label": "DESIGN",
+        "href": "https://delosian.pro/",
+        "external": true
+      },
+      {
+        "label": "CODE",
+        "href": "https://delosian.pro",
+        "external": true
+      }
+    ],
+    "privacy": {
+      "label": "PRIVACY",
+      "href": "/policies/privacy-policy",
+      "external": false
+    },
+    "cookiesLabel": "COOKIES",
+    "copyright": "WILD CHARGE ENERGY © COPYRIGHT 2026"
+  }
+}

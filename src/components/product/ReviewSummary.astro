@@ -1,0 +1,44 @@
+---
+// Static Junip snapshot (no widget JS). Swappable for a new review system later.
+import { getEntry } from 'astro:content';
+import RatingStars from './RatingStars.astro';
+
+interface Props {
+  reviewId: string | null;
+}
+const entry = Astro.props.reviewId ? await getEntry('reviews', Astro.props.reviewId) : undefined;
+const r = entry?.data;
+---
+
+{
+  r && (
+    <section aria-labelledby="reviews-title" class="container-page py-16">
+      <div class="flex flex-wrap items-end justify-between gap-4 border-b border-line pb-6">
+        <div>
+          <h2 id="reviews-title" class="text-4xl">Reviews</h2>
+          <div class="mt-3">
+            <RatingStars value={r.ratingValue} count={r.ratingCount} size="md" />
+          </div>
+        </div>
+        <p class="text-xs text-mist">Rating snapshot · {r.source} · {r.capturedAt}</p>
+      </div>
+      {r.reviews.length > 0 ? (
+        <ul class="mt-8 grid gap-6 md:grid-cols-2">
+          {r.reviews.map((rev) => (
+            <li class="rounded-2xl border border-line p-6">
+              <RatingStars value={rev.rating} />
+              {rev.title && <h3 class="mt-3 text-lg">{rev.title}</h3>}
+              <p class="mt-2 text-ink-soft">{rev.body}</p>
+              <p class="mt-4 text-sm text-graphite">
+                {rev.author}
+                {rev.verified && ' · Verified buyer'} · <time datetime={rev.date}>{rev.date}</time>
+              </p>
+            </li>
+          ))}
+        </ul>
+      ) : (
+        <p class="mt-6 text-graphite">Average of {r.ratingCount} verified reviews. Full review text will appear here when the new review system is connected.</p>
+      )}
+    </section>
+  )
+}

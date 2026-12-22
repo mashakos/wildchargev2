@@ -1,0 +1,11 @@
+{
+  "code": "IT",
+  "name": "Italy",
+  "currency": "EUR",
+  "symbol": "€",
+  "locale": "en-IT",
+  "fxFromGBP": 1.17,
+  "fxSource": "dummy",
+  "isDefault": false,
+  "enabled": true
+}

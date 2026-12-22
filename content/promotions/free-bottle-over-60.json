@@ -1,0 +1,14 @@
+{
+  "title": "Free SAP bottle on orders over £60",
+  "type": "gift-with-purchase",
+  "active": true,
+  "source": "dummy:bogos",
+  "thresholdPence": 6000,
+  "gift": {
+    "product": "content/products/cycling-bottles.md",
+    "variantId": "62432548979075",
+    "quantity": 1
+  },
+  "progressMessage": "Spend {remaining} more for a free SAP bottle",
+  "unlockedMessage": "You unlocked a free SAP bottle!"
+}

@@ -1,0 +1,41 @@
+---
+// Collection template: the mirror's section list (content/templates/collection--<handle>.json).
+import type { GetStaticPaths } from 'astro';
+import { getCollection } from 'astro:content';
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import SectionRenderer from '../../components/sections/SectionRenderer.astro';
+import JsonLd from '../../components/seo/JsonLd.astro';
+import { getActiveProducts } from '../../lib/catalog';
+import type { SectionData } from '../../lib/port/types';
+
+export const getStaticPaths = (async () => {
+  const collections = await getCollection('collections');
+  const templates = await getCollection('templates');
+  return collections.map((c) => {
+    const t = templates.find((x) => x.id === `collection--${c.id}`);
+    if (!t) throw new Error(`content/templates/collection--${c.id}.json is missing`);
+    return { params: { handle: c.id }, props: { collection: c, sections: t.data.sections as SectionData[] } };
+  });
+}) satisfies GetStaticPaths;
+
+const { collection, sections } = Astro.props;
+const c = collection.data;
+const products = (await getActiveProducts()).filter((p) => c.products.includes(p.id));
+const site = Astro.site ?? new URL(Astro.url.origin);
+const itemList = {
+  '@context': 'https://schema.org',
+  '@type': 'CollectionPage',
+  name: c.title,
+  description: c.description,
+  url: new URL(`/collections/${c.handle}`, site).toString(),
+  mainEntity: {
+    '@type': 'ItemList',
+    itemListElement: products.map((p, i) => ({ '@type': 'ListItem', position: i + 1, url: new URL(`/products/${p.id}`, site).toString(), name: p.data.title })),
+  },
+};
+---
+
+<BaseLayout title={c.seo.title} description={c.seo.description} template="collection">
+  <JsonLd slot="head" data={itemList} />
+  <SectionRenderer sections={sections} page={{ key: `collection--${c.handle}`, route: `/collections/${c.handle}`, kind: 'collection', collection }} />
+</BaseLayout>

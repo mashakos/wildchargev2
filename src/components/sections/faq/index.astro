@@ -1,0 +1,48 @@
+---
+// Mirror: sections/faq (`faq` island, FAQ page). A static masonry of cards — zero JS.
+import RichText from '../rich-text/RichText.astro';
+import type { RichNode } from '../rich-text/RichText.astro';
+import type { SectionProps } from '../../../lib/port/types';
+
+const { section } = Astro.props as SectionProps<{ title?: string; questions: { _id: number; question: string; answer: RichNode; center?: boolean }[] }>;
+
+// FAQPage structured data (the mirror ships the same JSON-LD).
+const plain = (n: RichNode): string => (n.type === 'text' ? (n.value ?? '') : (n.children ?? []).map(plain).join(n.type === 'root' ? ' ' : ''));
+const ld = {
+  '@context': 'https://schema.org',
+  '@type': 'FAQPage',
+  mainEntity: section.questions.map((q) => ({ '@type': 'Question', name: q.question, acceptedAnswer: { '@type': 'Answer', text: plain(q.answer) } })),
+};
+---
+<section id="faq-section" class="faq-section">
+  <div data-island="faq">
+    <div class="font-sans">
+      <main class="pt-[90px] pb-[60px] px-[8px] md:px-[16px]">
+        <div class="mx-auto w-full max-w-[1400px] mb-[22px]">
+          <div class="relative w-full aspect-1400/491">
+            <svg width="1400" height="491" viewBox="0 0 1400 491" fill="none" xmlns="http://www.w3.org/2000/svg" class="absolute inset-0 w-full h-full" aria-hidden="true"><path d="M700 0.5C893.259 0.5 1068.2 27.9733 1194.81 72.377C1258.12 94.5796 1309.31 121.006 1344.67 150.325C1380.03 179.647 1399.5 211.812 1399.5 245.5C1399.5 279.188 1380.03 311.353 1344.67 340.675C1309.31 369.994 1258.12 396.42 1194.81 418.623C1068.2 463.027 893.259 490.5 700 490.5C506.741 490.5 331.8 463.027 205.19 418.623C141.884 396.421 90.6884 369.994 55.3291 340.675C19.9666 311.353 0.5 279.188 0.5 245.5C0.5 211.812 19.9666 179.647 55.3291 150.325C90.6884 121.006 141.884 94.5795 205.19 72.377C331.8 27.9733 506.741 0.5 700 0.5Z" stroke="#9C9C9C"></path></svg>
+            <div class="absolute inset-0 flex items-center justify-center">
+              <span class="font-sans text-[#9C9C9C] text-[24px] md:text-[48px] lg:text-[72px] tracking-[-0.04em] text-center">{section.title ?? 'Frequently Asked Questions'}</span>
+            </div>
+          </div>
+        </div>
+        <div class="faq-masonry">
+          {
+            section.questions.map((q) => (
+              <div class="break-inside-avoid mb-[20px] flex justify-center">
+                <article class="relative w-full max-w-[335px] rounded-[18px] bg-[#F4F4ED]">
+                  <span class="absolute left-1/2 -translate-x-1/2 top-[12px] w-[14px] h-[14px] rounded-full bg-white" />
+                  <h3 class="mt-[55px] mx-[55px] text-center font-sans text-[24px] leading-[90%] tracking-[-0.04em] text-[#9C9C9C] whitespace-pre-line">{q.question}</h3>
+                  <div class:list={['mt-[55px] mx-[19px] mb-[22px] font-brand uppercase text-[14px] leading-[18px] text-[#9C9C9C]', { 'text-center': q.center }]}>
+                    <RichText node={q.answer} />
+                  </div>
+                </article>
+              </div>
+            ))
+          }
+        </div>
+      </main>
+    </div>
+  </div>
+  <script type="application/ld+json" set:html={JSON.stringify(ld).replace(/</g, '\\u003c')} />
+</section>

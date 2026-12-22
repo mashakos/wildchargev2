@@ -1,0 +1,249 @@
+---
+// Ported from the mirror's sections/shop_product (+ shop_product_merch / shop_product_b3g1): sticky visual on the left,
+// buy box + accordion on the right. Markup and class names are the theme's; copy comes from the section props
+// (content/templates/product--*.json), prices/variants from the product record, interaction from Preact islands.
+import PImg from '../../port/PImg.astro';
+import PVideo from '../../port/PVideo.astro';
+import ProductForm from '../../islands/ProductForm';
+import BundleBuilder from '../../islands/BundleBuilder';
+import BuyBoxPrice from '../../islands/BuyBoxPrice';
+import StickyAtc from '../../islands/StickyAtc';
+import ReviewsModal from '../../product/ReviewsModal.astro';
+import { toCatalogVariants } from '../../../lib/catalog';
+import { imageUrl } from '../../../lib/port/assets';
+import type { SectionProps } from '../../../lib/port/types';
+
+interface Visual { kind: 'video' | 'image'; src: string | null; poster?: string | null; alt: string }
+interface Block {
+  type: 'p' | 'ul' | 'note' | 'spacer' | 'row' | 'link';
+  lines?: string[];
+  items?: string[];
+  text?: string;
+  label?: string;
+  value?: string;
+  href?: string;
+}
+interface HeaderItem {
+  t: string;
+  text?: string;
+  richtext?: boolean;
+  infoRows?: string[];
+  title?: string;
+  className?: string;
+  className2?: string;
+  pills?: { label: string; href: string | null; current: boolean; className: string }[];
+}
+interface MainItem extends HeaderItem {
+  items?: HeaderItem[];
+  header?: HeaderItem[];
+  mode?: 'case' | 'variants' | 'simple';
+  caseButtons?: never[];
+  [k: string]: unknown;
+}
+const { section, page } = Astro.props as SectionProps<{
+  sectionClass: string;
+  heading: string;
+  mobileTitle: string[];
+  leftTitle: string[];
+  visual: Visual;
+  mobileVisual: Visual;
+  main: MainItem[];
+  accordion: { title: string; className: string; contentClass: string; open: boolean; blocks: Block[] }[];
+  stickyMode: 'always' | 'mobile';
+}>;
+
+const product = page.product!;
+const p = product.data;
+const variants = await toCatalogVariants(product);
+const formVariants = variants.map((cv) => ({
+  ...cv,
+  options: Object.fromEntries((p.variants.find((v) => v.id === cv.id)?.options ?? []).map((o) => [o.name, o.value])),
+}));
+const first = variants.find((v) => v.available) ?? variants[0];
+const formId = `product-form-${p.handle}`;
+const reviewId = p.review ?? null;
+const modalId = `reviews-modal-${p.handle}`;
+
+
+// b3g1 builder cards: resolve each card to its product's first variant + a thumbnail.
+const b3g1 = section.main.find((m) => m.t === 'b3g1') as (MainItem & { cards: { label: string; sublabel: string; image: string | null; productHandle: string }[]; slots: number; pickLabel: string; priceLabel: string; addText: string }) | undefined;
+const builderCards: { label: string; sublabel: string; image: string; variant: (typeof variants)[number] }[] = [];
+if (b3g1) {
+  const { getActiveProducts } = await import('../../../lib/catalog');
+  const all = await getActiveProducts();
+  for (const c of b3g1.cards) {
+    const prod = all.find((x) => x.id === c.productHandle);
+    if (!prod) continue;
+    const vs = await toCatalogVariants(prod);
+    builderCards.push({ label: c.label, sublabel: c.sublabel, image: (await imageUrl(c.image, 600)) ?? '', variant: vs.find((v) => v.available) ?? vs[0] });
+  }
+}
+---
+<div class="nav-anchor" id="shop"></div>
+<div class:list={['shop-product-section', section.sectionClass, 'section-spacing']} id={`shop-product-${p.handle}`}>
+  <h1 class="visually-hidden">{section.heading}</h1>
+  <div class="shop-product-container">
+    <div class="shop-product__mobile-visuals">
+      <div class="shop-product__mobile-video">
+        {
+          section.mobileVisual.kind === 'video' ? (
+            <PVideo class="shop-product__video sap-poster-fix sap-poster-fix--playing" src={section.mobileVisual.src} poster={section.mobileVisual.poster} aria-label={section.mobileVisual.alt} />
+          ) : (
+            <PImg class="shop-product__video" src={section.mobileVisual.src} alt={section.mobileVisual.alt} loading="eager" />
+          )
+        }
+      </div>
+      <div class="shop-product__mobile-title">{section.mobileTitle.map((l, i) => <Fragment>{l}{i < section.mobileTitle.length - 1 && <br />}</Fragment>)}</div>
+    </div>
+
+    <div class="shop-product__left">
+      <div class="shop-product__sticky">
+        <div class="shop-product__visuals">
+          <div class="shop-product__left-text-wrapper">
+            <div class="shop-product__left-title">{section.leftTitle.map((l, i) => <Fragment>{l}{i < section.leftTitle.length - 1 && <br />}</Fragment>)}</div>
+          </div>
+          <div class="shop-product__video-container">
+            {
+              section.visual.kind === 'video' ? (
+                <PVideo class="shop-product__video sap-poster-fix sap-poster-fix--playing" src={section.visual.src} poster={section.visual.poster} aria-label={section.visual.alt} />
+              ) : (
+                <PImg class="shop-product__video" src={section.visual.src} alt={section.visual.alt} loading="eager" />
+              )
+            }
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="shop-product__right">
+      <div class="shop-product__content-wrapper">
+        <div class="shop-product__main-content">
+          {
+            section.main.map((m) => {
+              if (m.t === 'spacer') return <div class="shop-product__spacer" />;
+              if (m.t === 'switcher')
+                return (
+                  <div class={m.className} aria-label="Related products" role="group">
+                    {m.pills!.map((pill) => (pill.href ? <a class={pill.className} href={pill.href}>{pill.label}</a> : <button class={pill.className} type="button">{pill.label}</button>))}
+                  </div>
+                );
+              if (m.t === 'header')
+                return (
+                  <div class="shop-product__header">
+                    {m.items!.map((h) => {
+                      if (h.t === 'switcher')
+                        return (
+                          <div class={h.className} aria-label="Related products" role="group">
+                            {h.pills!.map((pill) => (pill.href ? <a class={pill.className} href={pill.href}>{pill.label}</a> : <button class={pill.className} type="button">{pill.label}</button>))}
+                          </div>
+                        );
+                      if (h.t === 'titleRow')
+                        return (
+                          <div class="shop-product__title-row">
+                            <h2 class="shop-product__title">{h.title}</h2>
+                            <BuyBoxPrice client:load initial={first.price} />
+                          </div>
+                        );
+                      if (h.t === 'caseCount') return <p class="shop-product__case-count">{h.text}</p>;
+                      if (h.t === 'divider') return <div class="shop-product__divider" />;
+                      if (h.t === 'description')
+                        return h.richtext ? (
+                          <div class="shop-product__description shop-product__description--richtext">
+                            <div class="shop-product__description">{h.text}</div>
+                            {h.infoRows && h.infoRows.length > 0 && (
+                              <div class="shop-product__info-rows">{h.infoRows.map((l, i) => <Fragment>{l}{i < h.infoRows!.length - 1 && <br />}</Fragment>)}</div>
+                            )}
+                          </div>
+                        ) : (
+                          <div class="shop-product__description">{h.text}</div>
+                        );
+                      if (h.t === 'reviews') return <ReviewsModal reviewId={reviewId} modalId={modalId} part="button" />;
+                      return null;
+                    })}
+                  </div>
+                );
+              if (m.t === 'form')
+                return (
+                  <div class="shop-product__form-container">
+                    <ProductForm
+                      client:load
+                      mode={m.mode as 'case'}
+                      productHandle={p.handle}
+                      productTitle={p.title}
+                      options={p.options}
+                      variants={formVariants}
+                      caseButtons={m.caseButtons as never}
+                      optionLabels={m.optionLabels as never}
+                      benefits={m.benefits as never}
+                      intervals={m.intervals as never}
+                      addText={(m.addText as string) ?? null}
+                      restockText={(m.restockText as string) ?? null}
+                      footerHighlight={(m.footerHighlight as string) ?? null}
+                      footerText={(m.footerText as string) ?? ''}
+                      qtyRowSingle={!!m.qtyRowSingle}
+                      formId={formId}
+                    />
+                  </div>
+                );
+              if (m.t === 'b3g1' && b3g1)
+                return (
+                  <div class="shop-b3g1__panel">
+                    <div class="shop-product__header shop-b3g1__header">
+                      {b3g1.header!.map((h) => {
+                        if (h.t === 'heading') return <h2 class={h.className}>{h.text}</h2>;
+                        if (h.t === 'divider') return <div class="shop-product__divider" />;
+                        if (h.t === 'description')
+                          return (
+                            <div class="shop-product__description shop-product__description--richtext">
+                              <div class="shop-product__description">{h.text}</div>
+                            </div>
+                          );
+                        return null;
+                      })}
+                    </div>
+                    <BundleBuilder client:load title={p.title} cards={builderCards} slots={b3g1.slots} pickLabel={b3g1.pickLabel} priceLabel={b3g1.priceLabel} addText={b3g1.addText} />
+                  </div>
+                );
+              return null;
+            })
+          }
+        </div>
+      </div>
+
+      <div class="shop-product__accordion">
+        {
+          section.accordion.map((a) => (
+            <Fragment>
+              <details class={a.className} open={a.open}>
+                <summary>
+                  <span class="summary-title">{a.title}</span>
+                  <span class="summary-icon">
+                    <svg class="icon-plus" width="12" height="12" viewBox="0 0 12 12" fill="none" aria-hidden="true"><path d="M6 0V12M0 6H12" stroke="currentColor" stroke-width="1.5" /></svg>
+                    <svg class="icon-minus" width="12" height="2" viewBox="0 0 12 2" fill="none" aria-hidden="true"><path d="M0 1H12" stroke="currentColor" stroke-width="1.5" /></svg>
+                  </span>
+                </summary>
+                <div class={a.contentClass}>
+                  {
+                    a.blocks.map((b) => {
+                      if (b.type === 'p') return <p>{b.lines!.map((l, i) => <Fragment>{l}{i < b.lines!.length - 1 && <br />}</Fragment>)}</p>;
+                      if (b.type === 'ul') return <ul>{b.items!.map((i) => <li>{i}</li>)}</ul>;
+                      if (b.type === 'note') return <div class="nutrition-note">{b.text}</div>;
+                      if (b.type === 'spacer') return <div class="nutrition-spacer" />;
+                      if (b.type === 'row') return <div class="nutrition-row"><span class="label">{b.label}</span><span class="value">{b.value}</span></div>;
+                      if (b.type === 'link') return <a class="shop-product__accordion-btn" href={b.href}>{b.label}</a>;
+                      return null;
+                    })
+                  }
+                </div>
+              </details>
+              <div class="shop-product__divider-dotted" />
+            </Fragment>
+          ))
+        }
+      </div>
+    </div>
+  </div>
+
+  <StickyAtc client:load mode={section.stickyMode} title={p.title} subtitle="" price={first.price} addLabel={first.available ? 'ADD TO CART' : 'SOLD OUT'} />
+  <ReviewsModal reviewId={reviewId} modalId={modalId} part="modal" />
+</div>

@@ -1,0 +1,103 @@
+---
+// Mirror: sections/main-collection (`.collection-page`). Card copy/media come from the template props; prices are
+// computed at build time from the product record (fallback pricing snapshot) and re-localised client-side
+// by src/scripts/price-localizer.ts through `data-price-gbp`.
+import { getEntry } from 'astro:content';
+import PImg from '../../port/PImg.astro';
+import { priceFor } from '../../../lib/pricing';
+import { formatMoney } from '../../../lib/money';
+import { DEFAULT_REGION } from '../../../stores/region';
+import type { SectionProps } from '../../../lib/port/types';
+
+interface Card {
+  handle: string;
+  isBundle: boolean;
+  image: string;
+  imageAlt: string;
+  tag: string;
+  title: string;
+  details: string;
+  priceUnit: string;
+  unitCount: number;
+  priceStyle: 'corner' | 'footer' | 'none';
+  imageStyle: string;
+}
+const { section } = Astro.props as SectionProps<{
+  heading: string;
+  menuLabel: string;
+  menu: { label: string; href: string | null; active: boolean }[];
+  cards: Card[];
+}>;
+
+const cards = await Promise.all(
+  section.cards.map(async (c) => {
+    const product = await getEntry('products', c.handle);
+    const v = product?.data.variants[0];
+    const snap = v ? priceFor(v.id) : undefined;
+    const base = snap?.price ?? v?.price;
+    const pct = product?.data.subscription?.plans?.[0]?.discountPercent ?? 0;
+    const regular = base != null ? Math.round(base / c.unitCount) : null;
+    const subscribe = regular != null && pct ? Math.round(regular * (1 - pct / 100)) : null;
+    return { ...c, regular, subscribe };
+  }),
+);
+const fmt = (p: number) => formatMoney(p, DEFAULT_REGION);
+---
+<section class="collection-page">
+  <h1 class="visually-hidden">{section.heading}</h1>
+  <div class="collection-page__content">
+    <nav class="collection-page__menu" aria-label={section.menuLabel}>
+      <ul class="collection-page__menu-list">
+        {
+          section.menu.map((m) => (
+            <li class="collection-page__menu-item">
+              {m.active ? (
+                <span class="collection-page__menu-label collection-page__menu-label--active" aria-current="page">{m.label}</span>
+              ) : (
+                <a class="collection-page__menu-link" href={m.href}>{m.label}</a>
+              )}
+            </li>
+          ))
+        }
+      </ul>
+    </nav>
+    <div class="collection-page__products">
+      <div class="collection-page__products-grid">
+        {
+          cards.map((c) => (
+            <article class="collection-page__product">
+              <a class="collection-page__product-link" href={`/products/${c.handle}`}>
+                <div class="collection-page__product-media">
+                  <PImg src={c.image} alt={c.imageAlt} class="collection-page__product-image" style={c.imageStyle || undefined} />
+                </div>
+                {c.priceStyle === 'footer' ? (
+                  <div class="collection-page__product-footer">
+                    <span class="collection-page__product-title">{c.title}</span>
+                    {c.regular != null && <span class="collection-page__product-price" data-price-gbp={c.regular}>{fmt(c.regular)}</span>}
+                  </div>
+                ) : (
+                  <>
+                    {c.tag && <p class="collection-page__product-tag collection-page__product-tag--brand">{c.tag}</p>}
+                    <p class="collection-page__product-title collection-page__product-title--top">{c.title}</p>
+                    <div class="collection-page__product-details">{c.details}</div>
+                    {c.priceStyle === 'corner' && c.regular != null && (
+                      <span class="collection-page__product-price collection-page__product-price--corner">
+                        <span data-price-gbp={c.regular}>{fmt(c.regular)}</span>
+                        {c.subscribe != null && (
+                          <>
+                            -<span data-price-gbp={c.subscribe}>{fmt(c.subscribe)}</span>
+                          </>
+                        )}
+                        {c.priceUnit && <span class="collection-page__product-price-unit"> / {c.priceUnit}</span>}
+                      </span>
+                    )}
+                  </>
+                )}
+              </a>
+            </article>
+          ))
+        }
+      </div>
+    </div>
+  </div>
+</section>

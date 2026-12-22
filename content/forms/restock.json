@@ -1,0 +1,10 @@
+{
+  "id": "restock",
+  "heading": "Back soon. Get notified.",
+  "body": "This one sold out. Leave your email and we'll let you know as soon as it's back in stock.",
+  "emailLabel": "Email address",
+  "submitLabel": "Notify me",
+  "successMessage": "You're on the list. We'll email you when it's back.",
+  "consentText": "By signing up you agree to receive a one-off restock email. No spam.",
+  "delivery": "local-only"
+}

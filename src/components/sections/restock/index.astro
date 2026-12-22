@@ -1,0 +1,14 @@
+---
+// Mirror: pages/restock → custom_liquid section ("RESTOCK IS FRIDAY. GET IN FIRST." + Klaviyo form).
+// The Klaviyo embed is replaced by a local-only sign-up island (nanostores + localStorage, nothing is submitted).
+import RestockSignup from './RestockSignup';
+import type { SectionProps } from '../../../lib/port/types';
+const { section } = Astro.props as SectionProps<{ heading: string; emailLabel: string; submitLabel: string; successMessage: string }>;
+---
+<div class="section-background color-scheme-1"></div>
+<div class="section section--page-width spacing-style color-scheme-1" style="--padding-block-start: 0px; --padding-block-end:0px; --padding-inline-start:0px; --padding-inline-end:0px; ">
+  <div style="max-width:520px;margin:0 auto;padding:220px 16px 120px;text-align:center;">
+    <h1 style="margin:0 0 24px;font-family:var(--font-sans);font-size:clamp(36px,6vw,64px);font-weight:700;line-height:1;letter-spacing:-0.05em;color:#BDBDBD;text-transform:uppercase;">{section.heading}<br /></h1>
+    <RestockSignup client:visible label={section.emailLabel} submitLabel={section.submitLabel} successMessage={section.successMessage} />
+  </div>
+</div>

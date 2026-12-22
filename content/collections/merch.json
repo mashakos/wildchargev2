@@ -1,0 +1,14 @@
+{
+  "handle": "merch",
+  "title": "Merch",
+  "description": "Race kit, bottles and SAP merchandise.",
+  "seo": {
+    "title": "Merch | SAPGOODENERGY",
+    "description": "Race kit, bottles and SAP merchandise."
+  },
+  "products": [
+    "content/products/cycling-bottles.md",
+    "content/products/mens-aw26-race-kit-vest-socks.md",
+    "content/products/womens-aw26-race-kit-vest-socks.md"
+  ]
+}

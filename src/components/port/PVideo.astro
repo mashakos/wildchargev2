@@ -1,0 +1,51 @@
+---
+// Ported <video>: same element/classes/player flags as the mirror. Source is the local .webm;
+// until it is converted the element still renders (poster only), so layout is unchanged.
+import { imageUrl, videoUrl } from '../../lib/port/assets';
+
+interface Props {
+  src: string | null | undefined;
+  poster?: string | null;
+  class?: string;
+  style?: string;
+  autoplay?: boolean;
+  loop?: boolean;
+  muted?: boolean;
+  playsinline?: boolean;
+  controls?: boolean;
+  preload?: 'none' | 'metadata' | 'auto';
+  posterWidth?: number;
+  [key: string]: unknown;
+}
+const {
+  src,
+  poster,
+  class: className,
+  style,
+  autoplay = true,
+  loop = true,
+  muted = true,
+  playsinline = true,
+  controls = false,
+  preload = 'metadata',
+  posterWidth = 1600,
+  ...rest
+} = Astro.props;
+const url = videoUrl(src);
+const posterUrl = poster ? await imageUrl(poster, posterWidth) : undefined;
+const mimeType = url?.endsWith('.mp4') ? 'video/mp4' : 'video/webm';
+
+---
+<video
+  class={className}
+  style={style}
+  poster={posterUrl ?? undefined}
+  autoplay={autoplay && !!url}
+  loop={loop}
+  muted={muted}
+  playsinline={playsinline}
+  controls={controls}
+  preload={preload}
+  data-missing-asset={url ? undefined : (src ?? 'none')}
+  {...rest}
+>{url && <source src={url} type={mimeType} />}</video>

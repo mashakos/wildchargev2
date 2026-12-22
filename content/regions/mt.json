@@ -1,0 +1,11 @@
+{
+  "code": "MT",
+  "name": "Malta",
+  "currency": "EUR",
+  "symbol": "€",
+  "locale": "en-MT",
+  "fxFromGBP": 1.17,
+  "fxSource": "dummy",
+  "isDefault": false,
+  "enabled": true
+}

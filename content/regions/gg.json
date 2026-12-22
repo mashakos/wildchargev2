@@ -1,0 +1,11 @@
+{
+  "code": "GG",
+  "name": "Guernsey",
+  "currency": "GBP",
+  "symbol": "£",
+  "locale": "en-GG",
+  "fxFromGBP": 1,
+  "fxSource": "dummy",
+  "isDefault": false,
+  "enabled": true
+}

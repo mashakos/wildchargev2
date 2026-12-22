@@ -1,0 +1,378 @@
+{
+  "generatedAt": "2026-12-22T19:41:49.999Z",
+  "currency": "GBP",
+  "source": "build-time-fallback",
+  "items": {
+    "58411856822659": {
+      "productHandle": "b3g1-bundle",
+      "price": 2700,
+      "compareAtPrice": 2500,
+      "available": true,
+      "inventoryQuantity": 24
+    },
+    "62227601555843": {
+      "productHandle": "block-bundle-2x-sap25-bottle",
+      "price": 4500,
+      "compareAtPrice": null,
+      "available": false,
+      "inventoryQuantity": 0
+    },
+    "56306842894723": {
+      "productHandle": "case-with-10-sap",
+      "price": 2700,
+      "compareAtPrice": 2700,
+      "available": false,
+      "inventoryQuantity": 0
+    },
+    "62432548979075": {
+      "productHandle": "cycling-bottles",
+      "price": 1000,
+      "compareAtPrice": null,
+      "available": true,
+      "inventoryQuantity": 24
+    },
+    "62679888036227": {
+      "productHandle": "cycling-bottles",
+      "price": 1000,
+      "compareAtPrice": null,
+      "available": true,
+      "inventoryQuantity": 24
+    },
+    "62432549011843": {
+      "productHandle": "cycling-bottles",
+      "price": 1000,
+      "compareAtPrice": null,
+      "available": true,
+      "inventoryQuantity": 24
+    },
+    "62584462606723": {
+      "productHandle": "cycling-bottles",
+      "price": 1000,
+      "compareAtPrice": null,
+      "available": true,
+      "inventoryQuantity": 24
+    },
+    "62584462639491": {
+      "productHandle": "cycling-bottles",
+      "price": 1000,
+      "compareAtPrice": null,
+      "available": true,
+      "inventoryQuantity": 24
+    },
+    "62663782662531": {
+      "productHandle": "mens-aw26-race-kit-vest-socks",
+      "price": 5500,
+      "compareAtPrice": null,
+      "available": false,
+      "inventoryQuantity": 0
+    },
+    "62663782695299": {
+      "productHandle": "mens-aw26-race-kit-vest-socks",
+      "price": 5500,
+      "compareAtPrice": null,
+      "available": false,
+      "inventoryQuantity": 0
+    },
+    "62663782728067": {
+      "productHandle": "mens-aw26-race-kit-vest-socks",
+      "price": 5500,
+      "compareAtPrice": null,
+      "available": true,
+      "inventoryQuantity": 24
+    },
+    "62663782760835": {
+      "productHandle": "mens-aw26-race-kit-vest-socks",
+      "price": 5500,
+      "compareAtPrice": null,
+      "available": true,
+      "inventoryQuantity": 24
+    },
+    "62663782793603": {
+      "productHandle": "mens-aw26-race-kit-vest-socks",
+      "price": 5500,
+      "compareAtPrice": null,
+      "available": false,
+      "inventoryQuantity": 0
+    },
+    "62663782826371": {
+      "productHandle": "mens-aw26-race-kit-vest-socks",
+      "price": 5500,
+      "compareAtPrice": null,
+      "available": false,
+      "inventoryQuantity": 0
+    },
+    "62663782859139": {
+      "productHandle": "mens-aw26-race-kit-vest-socks",
+      "price": 5500,
+      "compareAtPrice": null,
+      "available": true,
+      "inventoryQuantity": 24
+    },
+    "62663782891907": {
+      "productHandle": "mens-aw26-race-kit-vest-socks",
+      "price": 5500,
+      "compareAtPrice": null,
+      "available": true,
+      "inventoryQuantity": 24
+    },
+    "62663782924675": {
+      "productHandle": "mens-aw26-race-kit-vest-socks",
+      "price": 5500,
+      "compareAtPrice": null,
+      "available": true,
+      "inventoryQuantity": 24
+    },
+    "62663782957443": {
+      "productHandle": "mens-aw26-race-kit-vest-socks",
+      "price": 5500,
+      "compareAtPrice": null,
+      "available": true,
+      "inventoryQuantity": 24
+    },
+    "62663782990211": {
+      "productHandle": "mens-aw26-race-kit-vest-socks",
+      "price": 5500,
+      "compareAtPrice": null,
+      "available": false,
+      "inventoryQuantity": 0
+    },
+    "62663783022979": {
+      "productHandle": "mens-aw26-race-kit-vest-socks",
+      "price": 5500,
+      "compareAtPrice": null,
+      "available": false,
+      "inventoryQuantity": 0
+    },
+    "62663783055747": {
+      "productHandle": "mens-aw26-race-kit-vest-socks",
+      "price": 5500,
+      "compareAtPrice": null,
+      "available": false,
+      "inventoryQuantity": 0
+    },
+    "62663783088515": {
+      "productHandle": "mens-aw26-race-kit-vest-socks",
+      "price": 5500,
+      "compareAtPrice": null,
+      "available": false,
+      "inventoryQuantity": 0
+    },
+    "62663783121283": {
+      "productHandle": "mens-aw26-race-kit-vest-socks",
+      "price": 5500,
+      "compareAtPrice": null,
+      "available": false,
+      "inventoryQuantity": 0
+    },
+    "62663783154051": {
+      "productHandle": "mens-aw26-race-kit-vest-socks",
+      "price": 5500,
+      "compareAtPrice": null,
+      "available": false,
+      "inventoryQuantity": 0
+    },
+    "62663783186819": {
+      "productHandle": "mens-aw26-race-kit-vest-socks",
+      "price": 5500,
+      "compareAtPrice": null,
+      "available": true,
+      "inventoryQuantity": 24
+    },
+    "62663783219587": {
+      "productHandle": "mens-aw26-race-kit-vest-socks",
+      "price": 5500,
+      "compareAtPrice": null,
+      "available": true,
+      "inventoryQuantity": 24
+    },
+    "62663783252355": {
+      "productHandle": "mens-aw26-race-kit-vest-socks",
+      "price": 5500,
+      "compareAtPrice": null,
+      "available": true,
+      "inventoryQuantity": 24
+    },
+    "62663783285123": {
+      "productHandle": "mens-aw26-race-kit-vest-socks",
+      "price": 5500,
+      "compareAtPrice": null,
+      "available": true,
+      "inventoryQuantity": 24
+    },
+    "62432511820163": {
+      "productHandle": "sap-drink-mix",
+      "price": 3600,
+      "compareAtPrice": null,
+      "available": true,
+      "inventoryQuantity": 24
+    },
+    "57482638819715": {
+      "productHandle": "sap40-case-of-10",
+      "price": 3500,
+      "compareAtPrice": null,
+      "available": false,
+      "inventoryQuantity": 0
+    },
+    "58357472657795": {
+      "productHandle": "summer-bundle-2x-sap25-bottle",
+      "price": 4500,
+      "compareAtPrice": null,
+      "available": false,
+      "inventoryQuantity": 0
+    },
+    "58357486813571": {
+      "productHandle": "summer-bundle-40g-x2",
+      "price": 6000,
+      "compareAtPrice": null,
+      "available": false,
+      "inventoryQuantity": 0
+    },
+    "58357550514563": {
+      "productHandle": "summer-bundle-sap25-sap40",
+      "price": 5000,
+      "compareAtPrice": null,
+      "available": false,
+      "inventoryQuantity": 0
+    },
+    "62663784399235": {
+      "productHandle": "womens-aw26-race-kit-vest-socks",
+      "price": 5500,
+      "compareAtPrice": null,
+      "available": true,
+      "inventoryQuantity": 24
+    },
+    "62663784432003": {
+      "productHandle": "womens-aw26-race-kit-vest-socks",
+      "price": 5500,
+      "compareAtPrice": null,
+      "available": true,
+      "inventoryQuantity": 24
+    },
+    "62663784464771": {
+      "productHandle": "womens-aw26-race-kit-vest-socks",
+      "price": 5500,
+      "compareAtPrice": null,
+      "available": true,
+      "inventoryQuantity": 24
+    },
+    "62663784497539": {
+      "productHandle": "womens-aw26-race-kit-vest-socks",
+      "price": 5500,
+      "compareAtPrice": null,
+      "available": true,
+      "inventoryQuantity": 24
+    },
+    "62663784530307": {
+      "productHandle": "womens-aw26-race-kit-vest-socks",
+      "price": 5500,
+      "compareAtPrice": null,
+      "available": true,
+      "inventoryQuantity": 24
+    },
+    "62663784563075": {
+      "productHandle": "womens-aw26-race-kit-vest-socks",
+      "price": 5500,
+      "compareAtPrice": null,
+      "available": true,
+      "inventoryQuantity": 24
+    },
+    "62663784595843": {
+      "productHandle": "womens-aw26-race-kit-vest-socks",
+      "price": 5500,
+      "compareAtPrice": null,
+      "available": true,
+      "inventoryQuantity": 24
+    },
+    "62663784628611": {
+      "productHandle": "womens-aw26-race-kit-vest-socks",
+      "price": 5500,
+      "compareAtPrice": null,
+      "available": true,
+      "inventoryQuantity": 24
+    },
+    "62663784661379": {
+      "productHandle": "womens-aw26-race-kit-vest-socks",
+      "price": 5500,
+      "compareAtPrice": null,
+      "available": false,
+      "inventoryQuantity": 0
+    },
+    "62663784694147": {
+      "productHandle": "womens-aw26-race-kit-vest-socks",
+      "price": 5500,
+      "compareAtPrice": null,
+      "available": false,
+      "inventoryQuantity": 0
+    },
+    "62663784726915": {
+      "productHandle": "womens-aw26-race-kit-vest-socks",
+      "price": 5500,
+      "compareAtPrice": null,
+      "available": true,
+      "inventoryQuantity": 24
+    },
+    "62663784759683": {
+      "productHandle": "womens-aw26-race-kit-vest-socks",
+      "price": 5500,
+      "compareAtPrice": null,
+      "available": true,
+      "inventoryQuantity": 24
+    },
+    "62663784792451": {
+      "productHandle": "womens-aw26-race-kit-vest-socks",
+      "price": 5500,
+      "compareAtPrice": null,
+      "available": true,
+      "inventoryQuantity": 24
+    },
+    "62663784825219": {
+      "productHandle": "womens-aw26-race-kit-vest-socks",
+      "price": 5500,
+      "compareAtPrice": null,
+      "available": true,
+      "inventoryQuantity": 24
+    },
+    "62663784857987": {
+      "productHandle": "womens-aw26-race-kit-vest-socks",
+      "price": 5500,
+      "compareAtPrice": null,
+      "available": true,
+      "inventoryQuantity": 24
+    },
+    "62663784890755": {
+      "productHandle": "womens-aw26-race-kit-vest-socks",
+      "price": 5500,
+      "compareAtPrice": null,
+      "available": true,
+      "inventoryQuantity": 24
+    },
+    "62663784923523": {
+      "productHandle": "womens-aw26-race-kit-vest-socks",
+      "price": 5500,
+      "compareAtPrice": null,
+      "available": true,
+      "inventoryQuantity": 24
+    },
+    "62663784956291": {
+      "productHandle": "womens-aw26-race-kit-vest-socks",
+      "price": 5500,
+      "compareAtPrice": null,
+      "available": true,
+      "inventoryQuantity": 24
+    },
+    "62663784989059": {
+      "productHandle": "womens-aw26-race-kit-vest-socks",
+      "price": 5500,
+      "compareAtPrice": null,
+      "available": false,
+      "inventoryQuantity": 0
+    },
+    "62663785021827": {
+      "productHandle": "womens-aw26-race-kit-vest-socks",
+      "price": 5500,
+      "compareAtPrice": null,
+      "available": false,
+      "inventoryQuantity": 0
+    }
+  }
+}

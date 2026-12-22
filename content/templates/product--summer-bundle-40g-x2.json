@@ -1,0 +1,282 @@
+{
+  "page": "product--summer-bundle-40g-x2",
+  "route": "/products/summer-bundle-40g-x2",
+  "source": "products/summer-bundle-40g-x2.html",
+  "sections": [
+    {
+      "_template": "wordmark-hero",
+      "id": "hero_react_bundle",
+      "_wrapper": {
+        "tag": "section",
+        "id": "shopify-section-template--29669403984259__hero_react_bundle",
+        "class": "shopify-section"
+      },
+      "wordmarkLink": true
+    },
+    {
+      "_template": "shop-product",
+      "id": "shop_product_merch",
+      "_wrapper": {
+        "tag": "div",
+        "id": "shopify-section-template--29669403984259__shop_product_merch",
+        "class": "shopify-section"
+      },
+      "sectionClass": "",
+      "heading": "BUNDLE: 2x SAP40 + BOTTLE",
+      "mobileTitle": [
+        "BUNDLE: 2x SAP40 + BOTTLE"
+      ],
+      "leftTitle": [
+        "BUNDLE: 2x SAP40 + BOTTLE"
+      ],
+      "visual": {
+        "kind": "image",
+        "src": "/src/assets/images/products/summer-bundle-40g-x2/20260616-sap-cgi-summer-bundle-40g.webp",
+        "alt": "BUNDLE: 2x SAP40 + BOTTLE"
+      },
+      "mobileVisual": {
+        "kind": "image",
+        "src": "/src/assets/images/products/summer-bundle-40g-x2/20260616-sap-cgi-summer-bundle-40g.webp",
+        "alt": "BUNDLE: 2x SAP40 + BOTTLE"
+      },
+      "main": [
+        {
+          "t": "spacer"
+        },
+        {
+          "t": "header",
+          "items": [
+            {
+              "t": "switcher",
+              "className": "shop-product__title-switcher shop-product__title-switcher--stacked",
+              "pills": [
+                {
+                  "label": "BUNDLE: 1x SAP25 + 1x SAP40 + BOTTLE",
+                  "href": "/products/summer-bundle-sap25-sap40",
+                  "current": false,
+                  "className": "shop-product__title-pill shop-product__title-pill--alt"
+                },
+                {
+                  "label": "BUNDLE: 2x SAP25 + BOTTLE",
+                  "href": "/products/summer-bundle-2x-sap25-bottle",
+                  "current": false,
+                  "className": "shop-product__title-pill shop-product__title-pill--alt"
+                },
+                {
+                  "label": "BUNDLE: 2x SAP40 + BOTTLE",
+                  "href": null,
+                  "current": true,
+                  "className": "shop-product__title-pill shop-product__title-pill--current"
+                }
+              ]
+            },
+            {
+              "t": "titleRow",
+              "title": "BUNDLE: 2x SAP40 + BOTTLE"
+            },
+            {
+              "t": "divider"
+            },
+            {
+              "t": "description",
+              "richtext": true,
+              "text": "2 X CASE OF 10 SAP40",
+              "infoRows": [
+                "1 SAP Bottle"
+              ]
+            },
+            {
+              "t": "divider"
+            }
+          ]
+        },
+        {
+          "t": "form",
+          "mode": "simple",
+          "caseButtons": [],
+          "optionLabels": [],
+          "benefits": [],
+          "intervals": [],
+          "addText": "Sold out",
+          "restock": false,
+          "restockText": null,
+          "footerHighlight": null,
+          "footerText": "Duties and taxes included",
+          "qtyRowSingle": true
+        }
+      ],
+      "accordion": [
+        {
+          "title": "SHIPPING",
+          "className": "shop-product__details",
+          "contentClass": "details-content",
+          "open": false,
+          "blocks": [
+            {
+              "type": "p",
+              "lines": [
+                "UK",
+                "- FREE SHIPPING ON ORDERS OVER 40.00",
+                "- 48H AND 24H TRACKED",
+                "INTERNATIONAL",
+                "- PRICE INCLUDES TAXES AND CUSTOMS",
+                "- SHIPPING VARIES BY COUNTRY",
+                "- 3–7 DAYS TRACKED"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "FAQ",
+          "className": "shop-product__details",
+          "contentClass": "details-content",
+          "open": false,
+          "blocks": [
+            {
+              "type": "link",
+              "href": "/pages/faq",
+              "label": "FAQ PAGE"
+            }
+          ]
+        }
+      ],
+      "stickyMode": "always",
+      "hasReviewsModal": false
+    },
+    {
+      "_template": "image-slider",
+      "id": "image_slider_wbnEzf",
+      "_wrapper": {
+        "tag": "section",
+        "id": "shopify-section-template--29669403984259__image_slider_wbnEzf",
+        "class": "shopify-section"
+      },
+      "name": "Image Slider",
+      "slides": [
+        {
+          "type": "image",
+          "image": "/src/assets/images/shared/cherelle-clarke.webp",
+          "quote": "\"every mile starts with SAP\"",
+          "attribution": "Cherelle Clarke\nRunner",
+          "alt": ""
+        },
+        {
+          "type": "image",
+          "image": "/src/assets/images/shared/george-grassly.webp",
+          "quote": "”SAP helps me fuel on the days I don’t want to fuel”",
+          "attribution": "George Grassly\nLondon Marathon, 2:12",
+          "alt": ""
+        },
+        {
+          "type": "image",
+          "image": "/src/assets/images/shared/martha.webp",
+          "quote": "”SAP is the only fuel I’ll ever use!!”",
+          "attribution": "Martha Walsh\nRunner",
+          "alt": ""
+        },
+        {
+          "type": "image",
+          "image": "/src/assets/images/shared/henry-goodfellow.webp",
+          "quote": "“SAP over anything”",
+          "attribution": "Henry Goodfellow\nCycling & Triathlon",
+          "alt": ""
+        },
+        {
+          "type": "image",
+          "image": "/src/assets/images/shared/inca-p.webp",
+          "quote": "\"the only fuel that actually works for me throughout my training”",
+          "attribution": "Inca Padfield\nLondon Marathon, 2:42",
+          "alt": ""
+        },
+        {
+          "type": "image",
+          "image": "/src/assets/images/shared/jay-blu-option-1.webp",
+          "quote": "\"SAP isn’t just nutrition it’s a lifestyle\"",
+          "attribution": "Jay Blu\nManchester Marathon, Sub 3",
+          "alt": ""
+        },
+        {
+          "type": "image",
+          "image": "/src/assets/images/shared/ben-rouse.webp",
+          "quote": "\"Fuel I actually crave\"",
+          "attribution": "Ben Rouse\nHackney Half, 1:11",
+          "alt": ""
+        },
+        {
+          "type": "image",
+          "image": "/src/assets/images/shared/freeman.webp",
+          "quote": "“SAP is my go to. Gels should be easy to consume and give you the energy you need. SAP does that and some”",
+          "attribution": "Freeman Williams \n5k, 15:56",
+          "alt": ""
+        },
+        {
+          "type": "image",
+          "image": "/src/assets/images/shared/georgia-burdock.webp",
+          "quote": "\"Sap because good fuel doesn’t need a long ingredient list\"",
+          "attribution": "Georgia Burdock \nRunner",
+          "alt": ""
+        },
+        {
+          "type": "image",
+          "image": "/src/assets/images/shared/gordon-la.webp",
+          "quote": "“SAP Fuelled. PB Incoming.”",
+          "attribution": "Gordon La\nRunning & Hyrox",
+          "alt": ""
+        },
+        {
+          "type": "image",
+          "image": "/src/assets/images/shared/sean-willimas.webp",
+          "quote": "\"I love how versatile SAP is - whether it’s a crit, tri, or 4 hour gravel race\"",
+          "attribution": "Sean Willliams\nCrit, Gravel, and Triathlete",
+          "alt": ""
+        },
+        {
+          "type": "image",
+          "image": "/src/assets/images/shared/majken-2.webp",
+          "quote": "\"I thought feeling good during a marathon wasn’t an option, until i tried SAP\"",
+          "attribution": "Majken\nRunner",
+          "alt": ""
+        },
+        {
+          "type": "image",
+          "image": "/src/assets/images/shared/caleb.webp",
+          "quote": "“SAP comes in. You can’t TAP out”",
+          "attribution": "Caleb Mossley \n5k & 10K",
+          "alt": ""
+        },
+        {
+          "type": "image",
+          "image": "/src/assets/images/shared/saschas.webp",
+          "quote": "“Big miles demand good fuel, and sap kept me feeling strong & my gut steady across my last two six hour marathons”",
+          "attribution": "Sasha Dior\nRunner",
+          "alt": ""
+        },
+        {
+          "type": "image",
+          "image": "/src/assets/images/shared/william.webp",
+          "quote": "“Only used SAP and it was the first ultra race where I never cramped”",
+          "attribution": "William Hagalid\nUltra runner",
+          "alt": ""
+        }
+      ]
+    },
+    {
+      "_template": "why-accordion",
+      "id": "why_accordion_djUXYp",
+      "_wrapper": {
+        "tag": "section",
+        "id": "shopify-section-template--29669403984259__why_accordion_djUXYp",
+        "class": "shopify-section"
+      }
+    },
+    {
+      "_template": "compare-table",
+      "id": "compare_table_8dcpex",
+      "_wrapper": {
+        "tag": "section",
+        "id": "shopify-section-template--29669403984259__compare_table_8dcpex",
+        "class": "shopify-section"
+      }
+    }
+  ]
+}

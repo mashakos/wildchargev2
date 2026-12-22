@@ -1,0 +1,16 @@
+{
+  "page": "page--data-sharing-opt-out",
+  "route": "/pages/data-sharing-opt-out",
+  "source": "pages/data-sharing-opt-out.html",
+  "sections": [
+    {
+      "_template": "rich-content",
+      "id": "main",
+      "_wrapper": {
+        "tag": "div",
+        "id": "shopify-section-template--26995643744643__main",
+        "class": "shopify-section section-wrapper"
+      }
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+---
+// Mirror: sections/magic_of_maple_teaser — island `particle-cloud`. The cloud itself is the ParticleCloud island (motion).
+import ParticleCloud from '../../islands/ParticleCloud';
+import shapeUrl from './shape.svg?url';
+import type { SectionProps } from '../../../lib/port/types';
+
+const { section: s } = Astro.props as SectionProps<Record<string, string>>;
+const n = (k: string, d = 0) => (s[k] !== undefined && s[k] !== '' ? Number(s[k]) : d);
+---
+<section id="particle-cloud" class="particle-cloud">
+  <div data-island="particle-cloud">
+    <ParticleCloud
+      client:visible
+      shapeUrl={shapeUrl}
+      height={s.height ?? '90vh'}
+      bgColor={s.bgColor ?? '#2a0a0a'}
+      dotColor={s.dotColor ?? '#ffffff'}
+      ambientColor={s.ambientColor ?? '#a99a9a'}
+      gap={n('gap', 3)}
+      scale={n('scale', 0.83)}
+      dotSizeMin={n('dotSizeMin', 0.2)}
+      dotSizeMax={n('dotSizeMax', 1.5)}
+      jitter={n('jitter', 7.5)}
+      speed={n('speed', 1.8)}
+      cohesion={n('cohesion', 0.03)}
+      damping={n('damping', 0.86)}
+      brightnessVar={n('brightnessVar', 0.52)}
+      ambientCount={n('ambientCount', 220)}
+      ambientJitter={n('ambientJitter', 72)}
+      twinkleSpeed={n('twinkleSpeed', 4.6)}
+      assemble={n('assemble', 1)}
+      formationSpeed={n('formationSpeed', 0.3)}
+      mouseStrength={n('mouseStrength', 3)}
+      mouseRadius={n('mouseRadius', 365)}
+      heading={s.heading || undefined}
+      body={s.body || undefined}
+      buttonText={s.buttonText}
+      buttonLink={s.buttonLink}
+      textColor={s.textColor ?? '#ffffff'}
+      buttonBgColor={s.buttonBgColor ?? '#ffffff'}
+      buttonTextColor={s.buttonTextColor ?? '#1c0606'}
+    />
+  </div>
+</section>

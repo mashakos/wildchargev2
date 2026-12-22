@@ -1,0 +1,70 @@
+---
+// Page shell, mirroring the theme's layout/theme.liquid body order:
+//   skip link -> cart drawer -> restock bar -> sap_nav -> <main id="MainContent"> -> sap_footer.
+// No third-party scripts, pixels or app blocks are loaded (see docs/REMOVED_INTEGRATIONS.md).
+import '../styles/app.css';
+import Seo from '../components/seo/Seo.astro';
+import RestockBar from '../components/chrome/RestockBar.astro';
+import SapNav from '../components/chrome/SapNav.astro';
+import SapFooter from '../components/chrome/SapFooter.astro';
+import CartDrawer from '../components/islands/CartDrawer';
+import { getCartRules, getFullCatalog, getRegions, getSiteSettings } from '../lib/catalog';
+
+interface Props {
+  title: string;
+  description?: string;
+  ogImage?: string | null;
+  ogImageAlt?: string;
+  ogType?: 'website' | 'product' | 'article';
+  noindex?: boolean;
+  product?: { price: number; currency: string; availability: 'instock' | 'oos' };
+  /** Value for <main data-template>, which the theme CSS keys off (index | product | collection | page | blog | article). */
+  template?: string;
+}
+
+const settings = await getSiteSettings();
+const { title, description = settings.description, ogImage = settings.defaultOgImage, ogImageAlt, ogType, noindex, product, template = 'page' } = Astro.props;
+const [catalog, rules, regions] = await Promise.all([getFullCatalog(), getCartRules(), getRegions()]);
+---
+
+<!doctype html>
+<html lang="en-GB" data-currency="GBP">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#ffffff" />
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <link rel="sitemap" href="/sitemap-index.xml" />
+    <Seo
+      title={title}
+      description={description}
+      siteName={settings.name}
+      image={ogImage}
+      fallbackImage={settings.defaultOgImage}
+      imageAlt={ogImageAlt}
+      type={ogType}
+      noindex={noindex}
+      twitterHandle={settings.twitterHandle}
+      product={product}
+    />
+    <slot name="head" />
+  </head>
+  <body class="page-width-narrow card-hover-effect-none">
+    <a href="#MainContent" class="skip-to-content-link button-secondary">Skip to content</a>
+    <div id="shopify-section-sap-cart-drawer" class="shopify-section sap-cart-drawer-shopify-section">
+      <div class="sap-cart-drawer-section">
+        <CartDrawer client:idle catalog={catalog} rules={rules} />
+      </div>
+    </div>
+    <RestockBar />
+    <SapNav />
+    <main id="MainContent" class="content-for-layout" role="main" data-template={template}>
+      <slot />
+    </main>
+    <SapFooter />
+    <script type="application/json" id="sap-regions" set:html={JSON.stringify(regions).replace(/</g, '\\u003c')} />
+    <script>
+      import '../scripts/price-localizer';
+    </script>
+  </body>
+</html>

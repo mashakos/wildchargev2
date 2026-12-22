@@ -1,0 +1,19 @@
+---
+// Mirror: sections/bundle_promo — static, zero JS.
+import PImg from '../../port/PImg.astro';
+import type { SectionProps } from '../../../lib/port/types';
+const { section: s } = Astro.props as SectionProps<{
+  headingLines: string[]; cardHeading: string; cardLink: string; image: string; imageAlt: string; captionLines: string[]; buttonText: string;
+}>;
+---
+<div class="bundle-promo">
+  <div class="bundle-promo__inner">
+    <h2 class="bundle-promo__heading">{s.headingLines.map((l, i) => <>{i > 0 && <br />}{l}</>)}</h2>
+    <a class="bundle-promo__card" href={s.cardLink}>
+      <span class="bundle-promo__card-heading">{s.cardHeading}</span>
+      <PImg src={s.image} alt={s.imageAlt} class="bundle-promo__image" width={900} height={1210} />
+      <span class="bundle-promo__caption">{s.captionLines.map((l, i) => <>{i > 0 && <br />}{l}</>)}</span>
+      <span class="bundle-promo__button">{s.buttonText}</span>
+    </a>
+  </div>
+</div>

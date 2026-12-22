@@ -1,0 +1,11 @@
+{
+  "code": "CZ",
+  "name": "Czechia",
+  "currency": "CZK",
+  "symbol": "Kč",
+  "locale": "en-CZ",
+  "fxFromGBP": 29.1,
+  "fxSource": "dummy",
+  "isDefault": false,
+  "enabled": true
+}

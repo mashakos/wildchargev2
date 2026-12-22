@@ -1,0 +1,3060 @@
+{
+  "images": [
+    {
+      "source": "cdn.shopify.com/s/files/1/0928/2043/9427/files/electrolytes-crystal.png",
+      "sourceExt": "png",
+      "realFormat": "avif",
+      "bytes": 45197,
+      "usedOn": [
+        "products/b3g1-bundle",
+        "products/sap-drink-mix"
+      ],
+      "action": "convert-from-avif",
+      "target": "src/assets/images/products/_shared/electrolytes-crystal.webp"
+    },
+    {
+      "source": "cdn.shopify.com/s/files/1/0928/2043/9427/files/howto-4-salt.png",
+      "sourceExt": "png",
+      "realFormat": "webp",
+      "bytes": 50778,
+      "usedOn": [
+        "pages/why-wildcharge"
+      ],
+      "action": "staged-rename-only",
+      "target": "src/assets/images/pages/why-wildcharge/howto-4-salt.webp"
+    },
+    {
+      "source": "cdn.shopify.com/s/files/1/0928/2043/9427/files/Portrait_aqqg78_s.webp",
+      "sourceExt": "webp",
+      "realFormat": "webp",
+      "bytes": 6770,
+      "usedOn": [
+        "pages/why-wildcharge"
+      ],
+      "action": "staged-rename-only",
+      "target": "src/assets/images/pages/why-wildcharge/portrait-aqqg78-s.webp"
+    },
+    {
+      "source": "cdn.shopify.com/s/files/1/0928/2043/9427/files/SAP_Case_xh2v5g_new_d.webp",
+      "sourceExt": "webp",
+      "realFormat": "webp",
+      "bytes": 22372,
+      "usedOn": [
+        "pages/why-wildcharge"
+      ],
+      "action": "staged-rename-only",
+      "target": "src/assets/images/pages/why-wildcharge/sap-case-xh2v5g-new-d.webp"
+    },
+    {
+      "source": "cdn.shopify.com/s/files/1/0928/2043/9427/files/SAP_Case_xh2v5g_new_m.webp",
+      "sourceExt": "webp",
+      "realFormat": "webp",
+      "bytes": 10296,
+      "usedOn": [
+        "pages/why-wildcharge"
+      ],
+      "action": "staged-rename-only",
+      "target": "src/assets/images/pages/why-wildcharge/sap-case-xh2v5g-new-m.webp"
+    },
+    {
+      "source": "cdn.shopify.com/s/files/1/0928/2043/9427/files/SAP_Logo_Artwork_1_200x60@2x.png",
+      "sourceExt": "png",
+      "realFormat": "avif",
+      "bytes": 4945,
+      "usedOn": [],
+      "action": "drop-unreferenced",
+      "target": null
+    },
+    {
+      "source": "cdn.shopify.com/s/files/1/0928/2043/9427/files/story-1-bucket.png",
+      "sourceExt": "png",
+      "realFormat": "webp",
+      "bytes": 102222,
+      "usedOn": [
+        "pages/why-wildcharge"
+      ],
+      "action": "staged-rename-only",
+      "target": "src/assets/images/pages/why-wildcharge/story-1-bucket.webp"
+    },
+    {
+      "source": "cdn.shopify.com/s/files/1/0928/2043/9427/files/story-2-trash.jpg",
+      "sourceExt": "jpg",
+      "realFormat": "jpeg",
+      "bytes": 312888,
+      "usedOn": [
+        "blogs/blog/energy-gels-stomach-problems",
+        "pages/why-wildcharge",
+        "products/block-bundle-2x-sap25-bottle"
+      ],
+      "action": "convert-to-webp",
+      "target": "src/assets/images/shared/story-2-trash.webp"
+    },
+    {
+      "source": "cdn.shopify.com/s/files/1/0928/2043/9427/files/table-1-banana.png",
+      "sourceExt": "png",
+      "realFormat": "webp",
+      "bytes": 34292,
+      "usedOn": [
+        "blogs/blog/natural-marathon-fuelling",
+        "pages/why-wildcharge",
+        "products/mens-aw26-race-kit-vest-socks",
+        "products/summer-bundle-2x-sap25-bottle",
+        "products/summer-bundle-40g-x2",
+        "products/summer-bundle-sap25-sap40",
+        "products/womens-aw26-race-kit-vest-socks"
+      ],
+      "action": "staged-rename-only",
+      "target": "src/assets/images/shared/table-1-banana.webp"
+    },
+    {
+      "source": "cdn.shopify.com/s/files/1/0928/2043/9427/files/table-2-sap.png",
+      "sourceExt": "png",
+      "realFormat": "avif",
+      "bytes": 38608,
+      "usedOn": [
+        "products/b3g1-bundle",
+        "products/case-with-10-sap",
+        "products/mens-aw26-race-kit-vest-socks",
+        "products/sap-drink-mix",
+        "products/sap40-case-of-10",
+        "products/summer-bundle-2x-sap25-bottle",
+        "products/summer-bundle-40g-x2",
+        "products/summer-bundle-sap25-sap40",
+        "products/womens-aw26-race-kit-vest-socks"
+      ],
+      "action": "convert-from-avif",
+      "target": "src/assets/images/shared/table-2-sap.webp"
+    },
+    {
+      "source": "cdn.shopify.com/s/files/1/0928/2043/9427/files/table-3-gel.png",
+      "sourceExt": "png",
+      "realFormat": "avif",
+      "bytes": 16990,
+      "usedOn": [
+        "products/b3g1-bundle",
+        "products/case-with-10-sap",
+        "products/mens-aw26-race-kit-vest-socks",
+        "products/sap-drink-mix",
+        "products/sap40-case-of-10",
+        "products/summer-bundle-2x-sap25-bottle",
+        "products/summer-bundle-40g-x2",
+        "products/summer-bundle-sap25-sap40",
+        "products/womens-aw26-race-kit-vest-socks"
+      ],
+      "action": "convert-from-avif",
+      "target": "src/assets/images/shared/table-3-gel.webp"
+    },
+    {
+      "source": "sapgoodenergy.com/cdn/shop/articles/0G7A5479_1.jpg",
+      "sourceExt": "jpg",
+      "realFormat": "avif",
+      "bytes": 26454,
+      "usedOn": [
+        "blogs/blog",
+        "blogs/blog/himalayan-salt-energy-gels"
+      ],
+      "action": "duplicate",
+      "target": null,
+      "duplicateOf": "sapgoodenergy.com/cdn/shop/files/0G7A5479_1.jpg"
+    },
+    {
+      "source": "sapgoodenergy.com/cdn/shop/articles/Gordon_La.jpg",
+      "sourceExt": "jpg",
+      "realFormat": "avif",
+      "bytes": 24111,
+      "usedOn": [
+        "blogs/blog",
+        "blogs/blog/carbs-per-hour",
+        "products/summer-bundle-2x-sap25-bottle",
+        "products/summer-bundle-40g-x2",
+        "products/summer-bundle-sap25-sap40"
+      ],
+      "action": "duplicate",
+      "target": null,
+      "duplicateOf": "sapgoodenergy.com/cdn/shop/files/Gordon_La.jpg"
+    },
+    {
+      "source": "sapgoodenergy.com/cdn/shop/articles/SAP_SUMMER_BUNDLE_7.jpg",
+      "sourceExt": "jpg",
+      "realFormat": "avif",
+      "bytes": 20628,
+      "usedOn": [
+        "blogs/blog",
+        "blogs/blog/long-ride-fuelling",
+        "index",
+        "products/summer-bundle-40g-x2"
+      ],
+      "action": "duplicate",
+      "target": null,
+      "duplicateOf": "sapgoodenergy.com/cdn/shop/files/SAP_SUMMER_BUNDLE_7.jpg"
+    },
+    {
+      "source": "sapgoodenergy.com/cdn/shop/articles/SAP_SUMMER_BUNDLE_7_f7622ade-a8c7-46cf-bf9d-ab7adc936b0a.jpg",
+      "sourceExt": "jpg",
+      "realFormat": "avif",
+      "bytes": 20628,
+      "usedOn": [
+        "blogs/blog",
+        "blogs/blog/maple-syrup-vs-energy-gels",
+        "products/summer-bundle-sap25-sap40"
+      ],
+      "action": "duplicate",
+      "target": null,
+      "duplicateOf": "sapgoodenergy.com/cdn/shop/files/SAP_SUMMER_BUNDLE_7.jpg"
+    },
+    {
+      "source": "sapgoodenergy.com/cdn/shop/articles/SAP_TS_33_ef34a3e9-7b00-46eb-a79a-4313b2480513.jpg",
+      "sourceExt": "jpg",
+      "realFormat": "avif",
+      "bytes": 22384,
+      "usedOn": [
+        "blogs/blog",
+        "blogs/blog/natural-marathon-fuelling"
+      ],
+      "action": "convert-from-avif",
+      "target": "src/assets/images/blog/_shared/sap-ts-33.webp"
+    },
+    {
+      "source": "sapgoodenergy.com/cdn/shop/articles/Skarmavbild_2026-02-10_kl._13.35.12_3c2aa87a-4b8b-46c2-9211-8d5476ab70f0.png",
+      "sourceExt": "png",
+      "realFormat": "avif",
+      "bytes": 17133,
+      "usedOn": [
+        "blogs/blog",
+        "blogs/blog/winter-energy"
+      ],
+      "action": "duplicate",
+      "target": null,
+      "duplicateOf": "sapgoodenergy.com/cdn/shop/files/Skarmavbild_2026-02-10_kl._13.35.12.png"
+    },
+    {
+      "source": "sapgoodenergy.com/cdn/shop/articles/Skarmavbild_2026-05-28_kl._21.22.06_e7c8e85b-4de7-4097-9eb4-41132bb0e577.png",
+      "sourceExt": "png",
+      "realFormat": "avif",
+      "bytes": 41475,
+      "usedOn": [
+        "blogs/blog",
+        "blogs/blog/hackney-half-2026"
+      ],
+      "action": "convert-from-avif",
+      "target": "src/assets/images/blog/_shared/skarmavbild-2026-05-28-kl-21-22-06.webp"
+    },
+    {
+      "source": "sapgoodenergy.com/cdn/shop/articles/tn_60ecb3eb-3250-46e9-b5b8-7d17bc50af18.png",
+      "sourceExt": "png",
+      "realFormat": "avif",
+      "bytes": 73919,
+      "usedOn": [
+        "blogs/blog",
+        "blogs/blog/race"
+      ],
+      "action": "duplicate",
+      "target": null,
+      "duplicateOf": "sapgoodenergy.com/cdn/shop/files/tn.png"
+    },
+    {
+      "source": "sapgoodenergy.com/cdn/shop/files/0G7A48861.png",
+      "sourceExt": "png",
+      "realFormat": "avif",
+      "bytes": 52258,
+      "usedOn": [
+        "products/mens-aw26-race-kit-vest-socks",
+        "products/womens-aw26-race-kit-vest-socks"
+      ],
+      "action": "convert-from-avif",
+      "target": "src/assets/images/products/_shared/0g7a48861.webp"
+    },
+    {
+      "source": "sapgoodenergy.com/cdn/shop/files/0G7A5077.jpg",
+      "sourceExt": "jpg",
+      "realFormat": "avif",
+      "bytes": 69832,
+      "usedOn": [
+        "products/mens-aw26-race-kit-vest-socks",
+        "products/womens-aw26-race-kit-vest-socks"
+      ],
+      "action": "convert-from-avif",
+      "target": "src/assets/images/products/_shared/0g7a5077.webp"
+    },
+    {
+      "source": "sapgoodenergy.com/cdn/shop/files/0G7A5162.jpg",
+      "sourceExt": "jpg",
+      "realFormat": "avif",
+      "bytes": 61653,
+      "usedOn": [
+        "products/mens-aw26-race-kit-vest-socks",
+        "products/womens-aw26-race-kit-vest-socks"
+      ],
+      "action": "convert-from-avif",
+      "target": "src/assets/images/products/_shared/0g7a5162.webp"
+    },
+    {
+      "source": "sapgoodenergy.com/cdn/shop/files/0G7A5479_1.jpg",
+      "sourceExt": "jpg",
+      "realFormat": "avif",
+      "bytes": 70779,
+      "usedOn": [
+        "blogs/blog",
+        "blogs/blog/himalayan-salt-energy-gels"
+      ],
+      "action": "convert-from-avif",
+      "target": "src/assets/images/blog/_shared/0g7a5479-1.webp"
+    },
+    {
+      "source": "sapgoodenergy.com/cdn/shop/files/0G7A55251.png",
+      "sourceExt": "png",
+      "realFormat": "avif",
+      "bytes": 120718,
+      "usedOn": [
+        "collections/merch",
+        "products/mens-aw26-race-kit-vest-socks",
+        "products/womens-aw26-race-kit-vest-socks"
+      ],
+      "action": "convert-from-avif",
+      "target": "src/assets/images/shared/0g7a55251.webp"
+    },
+    {
+      "source": "sapgoodenergy.com/cdn/shop/files/0G7A5662.jpg",
+      "sourceExt": "jpg",
+      "realFormat": "avif",
+      "bytes": 60086,
+      "usedOn": [
+        "products/mens-aw26-race-kit-vest-socks",
+        "products/womens-aw26-race-kit-vest-socks"
+      ],
+      "action": "convert-from-avif",
+      "target": "src/assets/images/products/_shared/0g7a5662.webp"
+    },
+    {
+      "source": "sapgoodenergy.com/cdn/shop/files/0G7A5695.jpg",
+      "sourceExt": "jpg",
+      "realFormat": "avif",
+      "bytes": 49318,
+      "usedOn": [
+        "blogs/blog/himalayan-salt-energy-gels",
+        "products/mens-aw26-race-kit-vest-socks",
+        "products/womens-aw26-race-kit-vest-socks"
+      ],
+      "action": "convert-from-avif",
+      "target": "src/assets/images/shared/0g7a5695.webp"
+    },
+    {
+      "source": "sapgoodenergy.com/cdn/shop/files/0G7A56951.png",
+      "sourceExt": "png",
+      "realFormat": "avif",
+      "bytes": 57586,
+      "usedOn": [
+        "products/mens-aw26-race-kit-vest-socks",
+        "products/womens-aw26-race-kit-vest-socks"
+      ],
+      "action": "convert-from-avif",
+      "target": "src/assets/images/products/_shared/0g7a56951.webp"
+    },
+    {
+      "source": "sapgoodenergy.com/cdn/shop/files/0G7A5706.jpg",
+      "sourceExt": "jpg",
+      "realFormat": "avif",
+      "bytes": 70128,
+      "usedOn": [
+        "products/mens-aw26-race-kit-vest-socks",
+        "products/womens-aw26-race-kit-vest-socks"
+      ],
+      "action": "convert-from-avif",
+      "target": "src/assets/images/products/_shared/0g7a5706.webp"
+    },
+    {
+      "source": "sapgoodenergy.com/cdn/shop/files/0G7A57231.png",
+      "sourceExt": "png",
+      "realFormat": "webp",
+      "bytes": 87104,
+      "usedOn": [
+        "collections/merch",
+        "products/mens-aw26-race-kit-vest-socks",
+        "products/womens-aw26-race-kit-vest-socks"
+      ],
+      "action": "staged-rename-only",
+      "target": "src/assets/images/shared/0g7a57231.webp"
+    },
+    {
+      "source": "sapgoodenergy.com/cdn/shop/files/11.png",
+      "sourceExt": "png",
+      "realFormat": "avif",
+      "bytes": 364214,
+      "usedOn": [
+        "blogs/blog/marathon-fuel-guide",
+        "blogs/blog/natural-marathon-fuelling",
+        "products/mens-aw26-race-kit-vest-socks",
+        "products/womens-aw26-race-kit-vest-socks"
+      ],
+      "action": "convert-from-avif",
+      "target": "src/assets/images/shared/11.webp"
+    },
+    {
+      "source": "sapgoodenergy.com/cdn/shop/files/1_059c779e-1891-41a1-af61-ce25833db559.png",
+      "sourceExt": "png",
+      "realFormat": "avif",
+      "bytes": 42951,
+      "usedOn": [
+        "blogs/blog/introducing-sap-mix"
+      ],
+      "action": "convert-from-avif",
+      "target": "src/assets/images/blog/introducing-sap-mix/1.webp"
+    },
+    {
+      "source": "sapgoodenergy.com/cdn/shop/files/1_1f51cbfc-1810-4927-9d5f-c7ca2dd62771.png",
+      "sourceExt": "png",
+      "realFormat": "avif",
+      "bytes": 86634,
+      "usedOn": [
+        "blogs/blog/half-marathon-fuel-guide"
+      ],
+      "action": "convert-from-avif",
+      "target": "src/assets/images/blog/half-marathon-fuel-guide/1.webp"
+    },
+    {
+      "source": "sapgoodenergy.com/cdn/shop/files/1_265b4c15-5215-4480-9df5-c943b7f7a1ea.png",
+      "sourceExt": "png",
+      "realFormat": "webp",
+      "bytes": 30496,
+      "usedOn": [
+        "products/b3g1-bundle",
+        "products/case-with-10-sap",
+        "products/sap40-case-of-10"
+      ],
+      "action": "staged-rename-only",
+      "target": "src/assets/images/products/_shared/1.webp"
+    },
+    {
+      "source": "sapgoodenergy.com/cdn/shop/files/1_ae114d6f-0689-4625-8d5c-31dfa74c2f12.png",
+      "sourceExt": "png",
+      "realFormat": "avif",
+      "bytes": 7553,
+      "usedOn": [
+        "blogs/blog/marathon-fuel-guide"
+      ],
+      "action": "convert-from-avif",
+      "target": "src/assets/images/blog/marathon-fuel-guide/1.webp"
+    },
+    {
+      "source": "sapgoodenergy.com/cdn/shop/files/1_f04f48a2-9a5d-4d26-8c9d-c6010ba096ae.png",
+      "sourceExt": "png",
+      "realFormat": "avif",
+      "bytes": 63071,
+      "usedOn": [
+        "blogs/blog/weekly-training-fuel-guide"
+      ],
+      "action": "convert-from-avif",
+      "target": "src/assets/images/blog/weekly-training-fuel-guide/1.webp"
+    },
+    {
+      "source": "sapgoodenergy.com/cdn/shop/files/20260616_SAP_CGI__Summer_Bundle_25G.png",
+      "sourceExt": "png",
+      "realFormat": "avif",
+      "bytes": 33292,
+      "usedOn": [
+        "blogs/blog/beyond-running-with-pascale-schoeman",
+        "blogs/blog/carbs-per-hour",
+        "blogs/blog/energy-gels-stomach-problems",
+        "blogs/blog/good-energy-for-hoka-hackney-half",
+        "blogs/blog/hackney-half-2026",
+        "blogs/blog/half-marathon-fuel-guide",
+        "blogs/blog/himalayan-salt-energy-gels",
+        "blogs/blog/introducing-sap-mix",
+        "blogs/blog/long-ride-fuelling",
+        "blogs/blog/maple-syrup-vs-energy-gels",
+        "blogs/blog/marathon-fuel-guide",
+        "blogs/blog/natural-marathon-fuelling",
+        "blogs/blog/race",
+        "blogs/blog/weekly-training-fuel-guide",
+        "blogs/blog/winter-energy",
+        "collections/fuel",
+        "collections/merch",
+        "index",
+        "pages/data-sharing-opt-out",
+        "pages/faq",
+        "pages/restock",
+        "pages/why-wildcharge",
+        "policies/privacy-policy",
+        "products/b3g1-bundle",
+        "products/block-bundle-2x-sap25-bottle",
+        "products/case-with-10-sap",
+        "products/cycling-bottles",
+        "products/mens-aw26-race-kit-vest-socks",
+        "products/sap-drink-mix",
+        "products/sap40-case-of-10",
+        "products/summer-bundle-2x-sap25-bottle",
+        "products/summer-bundle-40g-x2",
+        "products/summer-bundle-sap25-sap40",
+        "products/womens-aw26-race-kit-vest-socks"
+      ],
+      "action": "convert-from-avif",
+      "target": "src/assets/images/shared/20260616-sap-cgi-summer-bundle-25g.webp"
+    },
+    {
+      "source": "sapgoodenergy.com/cdn/shop/files/20260616_SAP_CGI__Summer_Bundle_25G_40G.png",
+      "sourceExt": "png",
+      "realFormat": "avif",
+      "bytes": 3604,
+      "usedOn": [
+        "blogs/blog/beyond-running-with-pascale-schoeman",
+        "blogs/blog/carbs-per-hour",
+        "blogs/blog/energy-gels-stomach-problems",
+        "blogs/blog/good-energy-for-hoka-hackney-half",
+        "blogs/blog/hackney-half-2026",
+        "blogs/blog/half-marathon-fuel-guide",
+        "blogs/blog/himalayan-salt-energy-gels",
+        "blogs/blog/introducing-sap-mix",
+        "blogs/blog/long-ride-fuelling",
+        "blogs/blog/maple-syrup-vs-energy-gels",
+        "blogs/blog/marathon-fuel-guide",
+        "blogs/blog/natural-marathon-fuelling",
+        "blogs/blog/race",
+        "blogs/blog/weekly-training-fuel-guide",
+        "blogs/blog/winter-energy",
+        "collections/fuel",
+        "collections/merch",
+        "index",
+        "pages/data-sharing-opt-out",
+        "pages/faq",
+        "pages/restock",
+        "pages/why-wildcharge",
+        "policies/privacy-policy",
+        "products/b3g1-bundle",
+        "products/block-bundle-2x-sap25-bottle",
+        "products/case-with-10-sap",
+        "products/cycling-bottles",
+        "products/mens-aw26-race-kit-vest-socks",
+        "products/sap-drink-mix",
+        "products/sap40-case-of-10",
+        "products/summer-bundle-2x-sap25-bottle",
+        "products/summer-bundle-40g-x2",
+        "products/summer-bundle-sap25-sap40",
+        "products/womens-aw26-race-kit-vest-socks"
+      ],
+      "action": "convert-from-avif",
+      "target": "src/assets/images/shared/20260616-sap-cgi-summer-bundle-25g-40g.webp"
+    },
+    {
+      "source": "sapgoodenergy.com/cdn/shop/files/20260616_SAP_CGI__Summer_Bundle_40G.png",
+      "sourceExt": "png",
+      "realFormat": "avif",
+      "bytes": 33535,
+      "usedOn": [
+        "products/summer-bundle-40g-x2"
+      ],
+      "action": "convert-from-avif",
+      "target": "src/assets/images/products/summer-bundle-40g-x2/20260616-sap-cgi-summer-bundle-40g.webp"
+    },
+    {
+      "source": "sapgoodenergy.com/cdn/shop/files/2609.jpg",
+      "sourceExt": "jpg",
+      "realFormat": "avif",
+      "bytes": 50004,
+      "usedOn": [
+        "blogs/blog/beyond-running-with-pascale-schoeman",
+        "blogs/blog/himalayan-salt-energy-gels"
+      ],
+      "action": "convert-from-avif",
+      "target": "src/assets/images/blog/_shared/2609.webp"
+    },
+    {
+      "source": "sapgoodenergy.com/cdn/shop/files/2611.jpg",
+      "sourceExt": "jpg",
+      "realFormat": "avif",
+      "bytes": 29303,
+      "usedOn": [
+        "blogs/blog/beyond-running-with-pascale-schoeman"
+      ],
+      "action": "convert-from-avif",
+      "target": "src/assets/images/blog/beyond-running-with-pascale-schoeman/2611.webp"
+    },
+    {
+      "source": "sapgoodenergy.com/cdn/shop/files/2612.jpg",
+      "sourceExt": "jpg",
+      "realFormat": "avif",
+      "bytes": 105567,
+      "usedOn": [
+        "blogs/blog/beyond-running-with-pascale-schoeman",
+        "blogs/blog/himalayan-salt-energy-gels"
+      ],
+      "action": "convert-from-avif",
+      "target": "src/assets/images/blog/_shared/2612.webp"
+    },
+    {
+      "source": "sapgoodenergy.com/cdn/shop/files/2613.jpg",
+      "sourceExt": "jpg",
+      "realFormat": "avif",
+      "bytes": 42810,
+      "usedOn": [
+        "blogs/blog/beyond-running-with-pascale-schoeman",
+        "blogs/blog/maple-syrup-vs-energy-gels"
+      ],
+      "action": "convert-from-avif",
+      "target": "src/assets/images/blog/_shared/2613.webp"
+    },
+    {
+      "source": "sapgoodenergy.com/cdn/shop/files/2_0b67bb11-f4e1-4aa0-9529-fbac0b5cddc4.png",
+      "sourceExt": "png",
+      "realFormat": "avif",
+      "bytes": 86047,
+      "usedOn": [
+        "blogs/blog/marathon-fuel-guide"
+      ],
+      "action": "convert-from-avif",
+      "target": "src/assets/images/blog/marathon-fuel-guide/2.webp"
+    },
+    {
+      "source": "sapgoodenergy.com/cdn/shop/files/2_2e7d897f-c8ea-4452-b325-e3457e89ecde.png",
+      "sourceExt": "png",
+      "realFormat": "avif",
+      "bytes": 75084,
+      "usedOn": [
+        "blogs/blog/weekly-training-fuel-guide"
+      ],
+      "action": "convert-from-avif",
+      "target": "src/assets/images/blog/weekly-training-fuel-guide/2.webp"
+    },
+    {
+      "source": "sapgoodenergy.com/cdn/shop/files/2_54377408-a2be-4c92-84c0-17427df86c68.png",
+      "sourceExt": "png",
+      "realFormat": "avif",
+      "bytes": 7818,
+      "usedOn": [
+        "blogs/blog/half-marathon-fuel-guide"
+      ],
+      "action": "convert-from-avif",
+      "target": "src/assets/images/blog/half-marathon-fuel-guide/2.webp"
+    },
+    {
+      "source": "sapgoodenergy.com/cdn/shop/files/2_802f0217-e900-4fc6-84df-61e3832bc3c4.png",
+      "sourceExt": "png",
+      "realFormat": "avif",
+      "bytes": 65664,
+      "usedOn": [
+        "blogs/blog/introducing-sap-mix"
+      ],
+      "action": "convert-from-avif",
+      "target": "src/assets/images/blog/introducing-sap-mix/2.webp"
+    },
+    {
+      "source": "sapgoodenergy.com/cdn/shop/files/3-pack-image01.png",
+      "sourceExt": "png",
+      "realFormat": "avif",
+      "bytes": 4971,
+      "usedOn": [
+        "products/block-bundle-2x-sap25-bottle",
+        "products/summer-bundle-2x-sap25-bottle"
+      ],
+      "action": "convert-from-avif",
+      "target": "src/assets/images/products/_shared/3-pack-image01.webp"
+    },
+    {
+      "source": "sapgoodenergy.com/cdn/shop/files/3-pack-image02.png",
+      "sourceExt": "png",
+      "realFormat": "avif",
+      "bytes": 5742,
+      "usedOn": [
+        "blogs/blog/beyond-running-with-pascale-schoeman",
+        "blogs/blog/carbs-per-hour",
+        "blogs/blog/energy-gels-stomach-problems",
+        "blogs/blog/good-energy-for-hoka-hackney-half",
+        "blogs/blog/hackney-half-2026",
+        "blogs/blog/half-marathon-fuel-guide",
+        "blogs/blog/himalayan-salt-energy-gels",
+        "blogs/blog/introducing-sap-mix",
+        "blogs/blog/long-ride-fuelling",
+        "blogs/blog/maple-syrup-vs-energy-gels",
+        "blogs/blog/marathon-fuel-guide",
+        "blogs/blog/natural-marathon-fuelling",
+        "blogs/blog/race",
+        "blogs/blog/weekly-training-fuel-guide",
+        "blogs/blog/winter-energy",
+        "collections/fuel",
+        "collections/merch",
+        "index",
+        "pages/data-sharing-opt-out",
+        "pages/faq",
+        "pages/restock",
+        "pages/why-wildcharge",
+        "policies/privacy-policy",
+        "products/b3g1-bundle",
+        "products/block-bundle-2x-sap25-bottle",
+        "products/case-with-10-sap",
+        "products/cycling-bottles",
+        "products/mens-aw26-race-kit-vest-socks",
+        "products/sap-drink-mix",
+        "products/sap40-case-of-10",
+        "products/summer-bundle-2x-sap25-bottle",
+        "products/summer-bundle-40g-x2",
+        "products/summer-bundle-sap25-sap40",
+        "products/womens-aw26-race-kit-vest-socks"
+      ],
+      "action": "convert-from-avif",
+      "target": "src/assets/images/shared/3-pack-image02.webp"
+    },
+    {
+      "source": "sapgoodenergy.com/cdn/shop/files/3-pack-image04.png",
+      "sourceExt": "png",
+      "realFormat": "avif",
+      "bytes": 5020,
+      "usedOn": [
+        "blogs/blog/beyond-running-with-pascale-schoeman",
+        "blogs/blog/carbs-per-hour",
+        "blogs/blog/energy-gels-stomach-problems",
+        "blogs/blog/good-energy-for-hoka-hackney-half",
+        "blogs/blog/hackney-half-2026",
+        "blogs/blog/half-marathon-fuel-guide",
+        "blogs/blog/himalayan-salt-energy-gels",
+        "blogs/blog/introducing-sap-mix",
+        "blogs/blog/long-ride-fuelling",
+        "blogs/blog/maple-syrup-vs-energy-gels",
+        "blogs/blog/marathon-fuel-guide",
+        "blogs/blog/natural-marathon-fuelling",
+        "blogs/blog/race",
+        "blogs/blog/weekly-training-fuel-guide",
+        "blogs/blog/winter-energy",
+        "collections/fuel",
+        "collections/merch",
+        "index",
+        "pages/data-sharing-opt-out",
+        "pages/faq",
+        "pages/restock",
+        "pages/why-wildcharge",
+        "policies/privacy-policy",
+        "products/b3g1-bundle",
+        "products/block-bundle-2x-sap25-bottle",
+        "products/case-with-10-sap",
+        "products/cycling-bottles",
+        "products/mens-aw26-race-kit-vest-socks",
+        "products/sap-drink-mix",
+        "products/sap40-case-of-10",
+        "products/summer-bundle-2x-sap25-bottle",
+        "products/summer-bundle-40g-x2",
+        "products/summer-bundle-sap25-sap40",
+        "products/womens-aw26-race-kit-vest-socks"
+      ],
+      "action": "convert-from-avif",
+      "target": "src/assets/images/shared/3-pack-image04.webp"
+    },
+    {
+      "source": "sapgoodenergy.com/cdn/shop/files/3-pack-image05.png",
+      "sourceExt": "png",
+      "realFormat": "avif",
+      "bytes": 5161,
+      "usedOn": [
+        "products/block-bundle-2x-sap25-bottle",
+        "products/summer-bundle-2x-sap25-bottle"
+      ],
+      "action": "convert-from-avif",
+      "target": "src/assets/images/products/_shared/3-pack-image05.webp"
+    },
+    {
+      "source": "sapgoodenergy.com/cdn/shop/files/3-pack-image06.png",
+      "sourceExt": "png",
+      "realFormat": "avif",
+      "bytes": 2276,
+      "usedOn": [
+        "products/block-bundle-2x-sap25-bottle",
+        "products/summer-bundle-2x-sap25-bottle"
+      ],
+      "action": "convert-from-avif",
+      "target": "src/assets/images/products/_shared/3-pack-image06.webp"
+    },
+    {
+      "source": "sapgoodenergy.com/cdn/shop/files/3-pack-image07.png",
+      "sourceExt": "png",
+      "realFormat": "avif",
+      "bytes": 4577,
+      "usedOn": [
+        "products/block-bundle-2x-sap25-bottle",
+        "products/summer-bundle-2x-sap25-bottle"
+      ],
+      "action": "convert-from-avif",
+      "target": "src/assets/images/products/_shared/3-pack-image07.webp"
+    },
+    {
+      "source": "sapgoodenergy.com/cdn/shop/files/3_19f9a78a-0e4f-47d4-9cc4-ea87715260cf.png",
+      "sourceExt": "png",
+      "realFormat": "avif",
+      "bytes": 7996,
+      "usedOn": [
+        "blogs/blog/marathon-fuel-guide"
+      ],
+      "action": "convert-from-avif",
+      "target": "src/assets/images/blog/marathon-fuel-guide/3.webp"
+    },
+    {
+      "source": "sapgoodenergy.com/cdn/shop/files/3_37c11e05-6001-4fff-bfa1-700320f82101.png",
+      "sourceExt": "png",
+      "realFormat": "avif",
+      "bytes": 23028,
+      "usedOn": [
+        "blogs/blog/introducing-sap-mix"
+      ],
+      "action": "convert-from-avif",
+      "target": "src/assets/images/blog/introducing-sap-mix/3.webp"
+    },
+    {
+      "source": "sapgoodenergy.com/cdn/shop/files/3_afa7b3db-d1c1-4e7f-9175-6466f0236de7.png",
+      "sourceExt": "png",
+      "realFormat": "avif",
+      "bytes": 156152,
+      "usedOn": [
+        "blogs/blog/half-marathon-fuel-guide"
+      ],
+      "action": "convert-from-avif",
+      "target": "src/assets/images/blog/half-marathon-fuel-guide/3.webp"
+    },
+    {
+      "source": "sapgoodenergy.com/cdn/shop/files/3_bbf4d678-61da-45e7-83fd-9d3b5c5b1a75.png",
+      "sourceExt": "png",
+      "realFormat": "jxl",
+      "bytes": 40343,
+      "usedOn": [
+        "products/b3g1-bundle",
+        "products/case-with-10-sap",
+        "products/sap40-case-of-10"
+      ],
+      "action": "convert-from-jxl",
+      "target": "src/assets/images/products/_shared/3.webp"
+    },
+    {
+      "source": "sapgoodenergy.com/cdn/shop/files/3_eb7cbd12-5646-4952-85cb-81f06956e575.png",
+      "sourceExt": "png",
+      "realFormat": "avif",
+      "bytes": 115345,
+      "usedOn": [
+        "blogs/blog/weekly-training-fuel-guide"
+      ],
+      "action": "convert-from-avif",
+      "target": "src/assets/images/blog/weekly-training-fuel-guide/3.webp"
+    },
+    {
+      "source": "sapgoodenergy.com/cdn/shop/files/492859c0-d732-4afb-a284-ed347d462a19.png",
+      "sourceExt": "png",
+      "realFormat": "avif",
+      "bytes": 89102,
+      "usedOn": [
+        "blogs/blog/good-energy-for-hoka-hackney-half"
+      ],
+      "action": "convert-from-avif",
+      "target": "src/assets/images/blog/good-energy-for-hoka-hackney-half/image.webp"
+    },
+    {
+      "source": "sapgoodenergy.com/cdn/shop/files/4_89f7eb8a-2afb-43c5-a411-5a148af7099e.png",
+      "sourceExt": "png",
+      "realFormat": "avif",
+      "bytes": 68710,
+      "usedOn": [
+        "blogs/blog/weekly-training-fuel-guide"
+      ],
+      "action": "convert-from-avif",
+      "target": "src/assets/images/blog/weekly-training-fuel-guide/4.webp"
+    },
+    {
+      "source": "sapgoodenergy.com/cdn/shop/files/4_94e5c47c-5625-428e-98a4-84f242a478aa.png",
+      "sourceExt": "png",
+      "realFormat": "avif",
+      "bytes": 57928,
+      "usedOn": [
+        "blogs/blog/marathon-fuel-guide"
+      ],
+      "action": "convert-from-avif",
+      "target": "src/assets/images/blog/marathon-fuel-guide/4.webp"
+    },
+    {
+      "source": "sapgoodenergy.com/cdn/shop/files/4_fced15d1-d624-4269-9262-e0d0cda7b089.png",
+      "sourceExt": "png",
+      "realFormat": "webp",
+      "bytes": 11122,
+      "usedOn": [
+        "products/b3g1-bundle",
+        "products/case-with-10-sap",
+        "products/sap40-case-of-10"
+      ],
+      "action": "staged-rename-only",
+      "target": "src/assets/images/products/_shared/4.webp"
+    },
+    {
+      "source": "sapgoodenergy.com/cdn/shop/files/7.png",
+      "sourceExt": "png",
+      "realFormat": "avif",
+      "bytes": 35224,
+      "usedOn": [
+        "blogs/blog",
+        "blogs/blog/beyond-running-with-pascale-schoeman",
+        "blogs/blog/carbs-per-hour",
+        "blogs/blog/energy-gels-stomach-problems",
+        "blogs/blog/good-energy-for-hoka-hackney-half",
+        "blogs/blog/hackney-half-2026",
+        "blogs/blog/half-marathon-fuel-guide",
+        "blogs/blog/himalayan-salt-energy-gels",
+        "blogs/blog/introducing-sap-mix",
+        "blogs/blog/long-ride-fuelling",
+        "blogs/blog/maple-syrup-vs-energy-gels",
+        "blogs/blog/marathon-fuel-guide",
+        "blogs/blog/natural-marathon-fuelling",
+        "blogs/blog/race",
+        "blogs/blog/weekly-training-fuel-guide",
+        "blogs/blog/winter-energy",
+        "collections/fuel",
+        "collections/merch",
+        "index",
+        "pages/data-sharing-opt-out",
+        "pages/faq",
+        "pages/magic-of-maple",
+        "pages/restock",
+        "pages/why-wildcharge",
+        "policies/privacy-policy",
+        "products/b3g1-bundle",
+        "products/block-bundle-2x-sap25-bottle",
+        "products/case-with-10-sap",
+        "products/cycling-bottles",
+        "products/mens-aw26-race-kit-vest-socks",
+        "products/sap-drink-mix",
+        "products/sap40-case-of-10",
+        "products/summer-bundle-2x-sap25-bottle",
+        "products/summer-bundle-40g-x2",
+        "products/summer-bundle-sap25-sap40",
+        "products/womens-aw26-race-kit-vest-socks"
+      ],
+      "action": "convert-from-avif",
+      "target": "src/assets/images/shared/7.webp"
+    },
+    {
+      "source": "sapgoodenergy.com/cdn/shop/files/ben_Rouse.jpg",
+      "sourceExt": "jpg",
+      "realFormat": "avif",
+      "bytes": 63814,
+      "usedOn": [
+        "blogs/blog/carbs-per-hour",
+        "index",
+        "products/b3g1-bundle",
+        "products/block-bundle-2x-sap25-bottle",
+        "products/case-with-10-sap",
+        "products/sap-drink-mix",
+        "products/sap40-case-of-10",
+        "products/summer-bundle-2x-sap25-bottle",
+        "products/summer-bundle-40g-x2",
+        "products/summer-bundle-sap25-sap40"
+      ],
+      "action": "convert-from-avif",
+      "target": "src/assets/images/shared/ben-rouse.webp"
+    },
+    {
+      "source": "sapgoodenergy.com/cdn/shop/files/Caleb.png",
+      "sourceExt": "png",
+      "realFormat": "avif",
+      "bytes": 23467,
+      "usedOn": [
+        "index",
+        "products/b3g1-bundle",
+        "products/block-bundle-2x-sap25-bottle",
+        "products/case-with-10-sap",
+        "products/sap-drink-mix",
+        "products/sap40-case-of-10",
+        "products/summer-bundle-2x-sap25-bottle",
+        "products/summer-bundle-40g-x2",
+        "products/summer-bundle-sap25-sap40"
+      ],
+      "action": "convert-from-avif",
+      "target": "src/assets/images/shared/caleb.webp"
+    },
+    {
+      "source": "sapgoodenergy.com/cdn/shop/files/Cherelle_Clarke.jpg",
+      "sourceExt": "jpg",
+      "realFormat": "webp",
+      "bytes": 51564,
+      "usedOn": [
+        "blogs/blog/natural-marathon-fuelling",
+        "index",
+        "products/b3g1-bundle",
+        "products/block-bundle-2x-sap25-bottle",
+        "products/case-with-10-sap",
+        "products/sap-drink-mix",
+        "products/sap40-case-of-10",
+        "products/summer-bundle-2x-sap25-bottle",
+        "products/summer-bundle-40g-x2",
+        "products/summer-bundle-sap25-sap40"
+      ],
+      "action": "staged-rename-only",
+      "target": "src/assets/images/shared/cherelle-clarke.webp"
+    },
+    {
+      "source": "sapgoodenergy.com/cdn/shop/files/DSC09666_1.png",
+      "sourceExt": "png",
+      "realFormat": "webp",
+      "bytes": 27008,
+      "usedOn": [
+        "blogs/blog/maple-syrup-vs-energy-gels",
+        "products/b3g1-bundle",
+        "products/case-with-10-sap",
+        "products/sap40-case-of-10"
+      ],
+      "action": "staged-rename-only",
+      "target": "src/assets/images/shared/dsc09666-1.webp"
+    },
+    {
+      "source": "sapgoodenergy.com/cdn/shop/files/DSCF4962_large_111ad213-937f-41b3-b0df-f9b57fd0ffb5.png",
+      "sourceExt": "png",
+      "realFormat": "avif",
+      "bytes": 551483,
+      "usedOn": [
+        "blogs/blog/weekly-training-fuel-guide"
+      ],
+      "action": "convert-from-avif",
+      "target": "src/assets/images/blog/weekly-training-fuel-guide/dscf4962-large.webp"
+    },
+    {
+      "source": "sapgoodenergy.com/cdn/shop/files/Freeman.jpg",
+      "sourceExt": "jpg",
+      "realFormat": "avif",
+      "bytes": 36397,
+      "usedOn": [
+        "index",
+        "products/b3g1-bundle",
+        "products/block-bundle-2x-sap25-bottle",
+        "products/case-with-10-sap",
+        "products/sap-drink-mix",
+        "products/sap40-case-of-10",
+        "products/summer-bundle-2x-sap25-bottle",
+        "products/summer-bundle-40g-x2",
+        "products/summer-bundle-sap25-sap40"
+      ],
+      "action": "convert-from-avif",
+      "target": "src/assets/images/shared/freeman.webp"
+    },
+    {
+      "source": "sapgoodenergy.com/cdn/shop/files/George_Grassly.jpg",
+      "sourceExt": "jpg",
+      "realFormat": "avif",
+      "bytes": 42994,
+      "usedOn": [
+        "blogs/blog/natural-marathon-fuelling",
+        "index",
+        "products/b3g1-bundle",
+        "products/block-bundle-2x-sap25-bottle",
+        "products/case-with-10-sap",
+        "products/sap-drink-mix",
+        "products/sap40-case-of-10",
+        "products/summer-bundle-2x-sap25-bottle",
+        "products/summer-bundle-40g-x2",
+        "products/summer-bundle-sap25-sap40"
+      ],
+      "action": "convert-from-avif",
+      "target": "src/assets/images/shared/george-grassly.webp"
+    },
+    {
+      "source": "sapgoodenergy.com/cdn/shop/files/Georgia_Burdock.jpg",
+      "sourceExt": "jpg",
+      "realFormat": "avif",
+      "bytes": 43622,
+      "usedOn": [
+        "index",
+        "products/b3g1-bundle",
+        "products/block-bundle-2x-sap25-bottle",
+        "products/case-with-10-sap",
+        "products/sap-drink-mix",
+        "products/sap40-case-of-10",
+        "products/summer-bundle-2x-sap25-bottle",
+        "products/summer-bundle-40g-x2",
+        "products/summer-bundle-sap25-sap40"
+      ],
+      "action": "convert-from-avif",
+      "target": "src/assets/images/shared/georgia-burdock.webp"
+    },
+    {
+      "source": "sapgoodenergy.com/cdn/shop/files/Gordon_La.jpg",
+      "sourceExt": "jpg",
+      "realFormat": "avif",
+      "bytes": 54202,
+      "usedOn": [
+        "blogs/blog",
+        "blogs/blog/carbs-per-hour",
+        "products/summer-bundle-2x-sap25-bottle",
+        "products/summer-bundle-40g-x2",
+        "products/summer-bundle-sap25-sap40"
+      ],
+      "action": "convert-from-avif",
+      "target": "src/assets/images/shared/gordon-la.webp"
+    },
+    {
+      "source": "sapgoodenergy.com/cdn/shop/files/henry_goodfellow.jpg",
+      "sourceExt": "jpg",
+      "realFormat": "avif",
+      "bytes": 27882,
+      "usedOn": [
+        "blogs/blog/long-ride-fuelling",
+        "index",
+        "products/b3g1-bundle",
+        "products/block-bundle-2x-sap25-bottle",
+        "products/case-with-10-sap",
+        "products/sap-drink-mix",
+        "products/sap40-case-of-10",
+        "products/summer-bundle-2x-sap25-bottle",
+        "products/summer-bundle-40g-x2",
+        "products/summer-bundle-sap25-sap40"
+      ],
+      "action": "convert-from-avif",
+      "target": "src/assets/images/shared/henry-goodfellow.webp"
+    },
+    {
+      "source": "sapgoodenergy.com/cdn/shop/files/Himalayan_233915d1-1f15-44f4-bce7-06051c9a5ca6.png",
+      "sourceExt": "png",
+      "realFormat": "webp",
+      "bytes": 55550,
+      "usedOn": [
+        "index",
+        "products/b3g1-bundle",
+        "products/case-with-10-sap",
+        "products/sap-drink-mix",
+        "products/sap40-case-of-10"
+      ],
+      "action": "staged-rename-only",
+      "target": "src/assets/images/shared/himalayan.webp"
+    },
+    {
+      "source": "sapgoodenergy.com/cdn/shop/files/Illustration3.png",
+      "sourceExt": "png",
+      "realFormat": "avif",
+      "bytes": 18697,
+      "usedOn": [
+        "blogs/blog/good-energy-for-hoka-hackney-half"
+      ],
+      "action": "convert-from-avif",
+      "target": "src/assets/images/blog/good-energy-for-hoka-hackney-half/illustration3.webp"
+    },
+    {
+      "source": "sapgoodenergy.com/cdn/shop/files/IMG_7031.heic",
+      "sourceExt": "heic",
+      "realFormat": "avif",
+      "bytes": 25966,
+      "usedOn": [
+        "blogs/blog/carbs-per-hour"
+      ],
+      "action": "convert-from-avif",
+      "target": "src/assets/images/blog/carbs-per-hour/img-7031.webp"
+    },
+    {
+      "source": "sapgoodenergy.com/cdn/shop/files/inca_p.jpg",
+      "sourceExt": "jpg",
+      "realFormat": "avif",
+      "bytes": 38667,
+      "usedOn": [
+        "blogs/blog/energy-gels-stomach-problems",
+        "index",
+        "products/b3g1-bundle",
+        "products/block-bundle-2x-sap25-bottle",
+        "products/case-with-10-sap",
+        "products/sap-drink-mix",
+        "products/sap40-case-of-10",
+        "products/summer-bundle-2x-sap25-bottle",
+        "products/summer-bundle-40g-x2",
+        "products/summer-bundle-sap25-sap40"
+      ],
+      "action": "convert-from-avif",
+      "target": "src/assets/images/shared/inca-p.webp"
+    },
+    {
+      "source": "sapgoodenergy.com/cdn/shop/files/informed_sport_logo.png",
+      "sourceExt": "png",
+      "realFormat": "avif",
+      "bytes": 20359,
+      "usedOn": [
+        "products/block-bundle-2x-sap25-bottle"
+      ],
+      "action": "convert-from-avif",
+      "target": "src/assets/images/products/block-bundle-2x-sap25-bottle/informed-sport-logo.webp"
+    },
+    {
+      "source": "sapgoodenergy.com/cdn/shop/files/Jay_blu_option_1.jpg",
+      "sourceExt": "jpg",
+      "realFormat": "avif",
+      "bytes": 28875,
+      "usedOn": [
+        "index",
+        "products/b3g1-bundle",
+        "products/block-bundle-2x-sap25-bottle",
+        "products/case-with-10-sap",
+        "products/sap-drink-mix",
+        "products/sap40-case-of-10",
+        "products/summer-bundle-2x-sap25-bottle",
+        "products/summer-bundle-40g-x2",
+        "products/summer-bundle-sap25-sap40"
+      ],
+      "action": "convert-from-avif",
+      "target": "src/assets/images/shared/jay-blu-option-1.webp"
+    },
+    {
+      "source": "sapgoodenergy.com/cdn/shop/files/Landscape_tyrdo9.webp",
+      "sourceExt": "webp",
+      "realFormat": "webp",
+      "bytes": 44694,
+      "usedOn": [
+        "blogs/blog/maple-syrup-vs-energy-gels"
+      ],
+      "action": "staged-rename-only",
+      "target": "src/assets/images/blog/maple-syrup-vs-energy-gels/landscape-tyrdo9.webp"
+    },
+    {
+      "source": "sapgoodenergy.com/cdn/shop/files/Majken_2.jpg",
+      "sourceExt": "jpg",
+      "realFormat": "avif",
+      "bytes": 57741,
+      "usedOn": [
+        "blogs/blog",
+        "blogs/blog/energy-gels-stomach-problems",
+        "index",
+        "products/b3g1-bundle",
+        "products/block-bundle-2x-sap25-bottle",
+        "products/case-with-10-sap",
+        "products/sap-drink-mix",
+        "products/sap40-case-of-10",
+        "products/summer-bundle-2x-sap25-bottle",
+        "products/summer-bundle-40g-x2",
+        "products/summer-bundle-sap25-sap40"
+      ],
+      "action": "convert-from-avif",
+      "target": "src/assets/images/shared/majken-2.webp"
+    },
+    {
+      "source": "sapgoodenergy.com/cdn/shop/files/Marathon_Header.png",
+      "sourceExt": "png",
+      "realFormat": "avif",
+      "bytes": 137847,
+      "usedOn": [
+        "blogs/blog/marathon-fuel-guide"
+      ],
+      "action": "convert-from-avif",
+      "target": "src/assets/images/blog/marathon-fuel-guide/marathon-header.webp"
+    },
+    {
+      "source": "sapgoodenergy.com/cdn/shop/files/Martha.jpg",
+      "sourceExt": "jpg",
+      "realFormat": "webp",
+      "bytes": 107448,
+      "usedOn": [
+        "blogs/blog/energy-gels-stomach-problems",
+        "index",
+        "products/b3g1-bundle",
+        "products/block-bundle-2x-sap25-bottle",
+        "products/case-with-10-sap",
+        "products/sap-drink-mix",
+        "products/sap40-case-of-10",
+        "products/summer-bundle-2x-sap25-bottle",
+        "products/summer-bundle-40g-x2",
+        "products/summer-bundle-sap25-sap40"
+      ],
+      "action": "staged-rename-only",
+      "target": "src/assets/images/shared/martha.webp"
+    },
+    {
+      "source": "sapgoodenergy.com/cdn/shop/files/preview_images/08516903ec43400a8bb8612c8f3d2c1a.thumbnail.0000000000.jpg",
+      "sourceExt": "jpg",
+      "realFormat": "avif",
+      "bytes": 240198,
+      "usedOn": [
+        "products/block-bundle-2x-sap25-bottle"
+      ],
+      "action": "convert-from-avif",
+      "target": "src/assets/images/posters/products/block-bundle-2x-sap25-bottle/carousel-4.webp"
+    },
+    {
+      "source": "sapgoodenergy.com/cdn/shop/files/preview_images/0f08b4f499d84bf98276c34d551854eb.thumbnail.0000000000.jpg",
+      "sourceExt": "jpg",
+      "realFormat": "avif",
+      "bytes": 326610,
+      "usedOn": [
+        "products/block-bundle-2x-sap25-bottle"
+      ],
+      "action": "convert-from-avif",
+      "target": "src/assets/images/posters/products/block-bundle-2x-sap25-bottle/carousel-1.webp"
+    },
+    {
+      "source": "sapgoodenergy.com/cdn/shop/files/preview_images/1afcb33077254f8c96f5ca4c247ce443.thumbnail.0000000000.jpg",
+      "sourceExt": "jpg",
+      "realFormat": "webp",
+      "bytes": 151850,
+      "usedOn": [
+        "index"
+      ],
+      "action": "staged-rename-only",
+      "target": "src/assets/images/posters/home/hero.webp"
+    },
+    {
+      "source": "sapgoodenergy.com/cdn/shop/files/preview_images/1c9e9ca4b1c643b487f3e426b8e09b18.thumbnail.0000000000.jpg",
+      "sourceExt": "jpg",
+      "realFormat": "webp",
+      "bytes": 29324,
+      "usedOn": [
+        "index",
+        "products/case-with-10-sap"
+      ],
+      "action": "staged-rename-only",
+      "target": "src/assets/images/posters/shared/case-product-video.webp"
+    },
+    {
+      "source": "sapgoodenergy.com/cdn/shop/files/preview_images/1c9e9ca4b1c643b487f3e426b8e09b18.thumbnail.0000000000_2200x.jpg",
+      "sourceExt": "jpg",
+      "realFormat": "webp",
+      "bytes": 29134,
+      "usedOn": [
+        "products/case-with-10-sap"
+      ],
+      "action": "duplicate",
+      "target": null,
+      "duplicateOf": "sapgoodenergy.com/cdn/shop/files/preview_images/1c9e9ca4b1c643b487f3e426b8e09b18.thumbnail.0000000000.jpg"
+    },
+    {
+      "source": "sapgoodenergy.com/cdn/shop/files/preview_images/40d12b50a1d9432eb8f1befa81405818.thumbnail.0000000000.jpg",
+      "sourceExt": "jpg",
+      "realFormat": "webp",
+      "bytes": 14200,
+      "usedOn": [
+        "index"
+      ],
+      "action": "staged-rename-only",
+      "target": "src/assets/images/posters/home/shop-simple.webp"
+    },
+    {
+      "source": "sapgoodenergy.com/cdn/shop/files/preview_images/4c201cda51334f0ca7b079ab2d3a8666.thumbnail.0000000000.jpg",
+      "sourceExt": "jpg",
+      "realFormat": "webp",
+      "bytes": 62880,
+      "usedOn": [
+        "pages/magic-of-maple"
+      ],
+      "action": "staged-rename-only",
+      "target": "src/assets/images/posters/pages/magic-of-maple/maple-3.webp"
+    },
+    {
+      "source": "sapgoodenergy.com/cdn/shop/files/preview_images/78eace6b09234b63876294810ee9840b.thumbnail.0000000000_2200x.jpg",
+      "sourceExt": "jpg",
+      "realFormat": "webp",
+      "bytes": 38356,
+      "usedOn": [
+        "products/sap40-case-of-10"
+      ],
+      "action": "staged-rename-only",
+      "target": "src/assets/images/posters/products/sap40-case-of-10/product-video.webp"
+    },
+    {
+      "source": "sapgoodenergy.com/cdn/shop/files/preview_images/9255de495081439d92656276e8170d24.thumbnail.0000000000.jpg",
+      "sourceExt": "jpg",
+      "realFormat": "avif",
+      "bytes": 530155,
+      "usedOn": [
+        "products/block-bundle-2x-sap25-bottle"
+      ],
+      "action": "convert-from-avif",
+      "target": "src/assets/images/posters/products/block-bundle-2x-sap25-bottle/carousel-5.webp"
+    },
+    {
+      "source": "sapgoodenergy.com/cdn/shop/files/preview_images/9745c712323142069e8b42e598de1bda.thumbnail.0000000000.jpg",
+      "sourceExt": "jpg",
+      "realFormat": "webp",
+      "bytes": 83758,
+      "usedOn": [
+        "pages/magic-of-maple"
+      ],
+      "action": "staged-rename-only",
+      "target": "src/assets/images/posters/pages/magic-of-maple/maple-4.webp"
+    },
+    {
+      "source": "sapgoodenergy.com/cdn/shop/files/preview_images/9a755f7520844968973bc07b9177eeae.thumbnail.0000000000.jpg",
+      "sourceExt": "jpg",
+      "realFormat": "webp",
+      "bytes": 55294,
+      "usedOn": [
+        "products/case-with-10-sap",
+        "products/sap40-case-of-10"
+      ],
+      "action": "staged-rename-only",
+      "target": "src/assets/images/posters/products/_shared/video-text-case.webp"
+    },
+    {
+      "source": "sapgoodenergy.com/cdn/shop/files/preview_images/a6eb7c8448064351833427d36c44cc3f.thumbnail.0000000000.jpg",
+      "sourceExt": "jpg",
+      "realFormat": "avif",
+      "bytes": 217022,
+      "usedOn": [
+        "products/block-bundle-2x-sap25-bottle"
+      ],
+      "action": "convert-from-avif",
+      "target": "src/assets/images/posters/products/block-bundle-2x-sap25-bottle/carousel-2.webp"
+    },
+    {
+      "source": "sapgoodenergy.com/cdn/shop/files/preview_images/ad1f9eca2b214385b6773bb898f5e294.thumbnail.0000000000_2200x.jpg",
+      "sourceExt": "jpg",
+      "realFormat": "webp",
+      "bytes": 95748,
+      "usedOn": [
+        "products/sap-drink-mix"
+      ],
+      "action": "staged-rename-only",
+      "target": "src/assets/images/posters/products/sap-drink-mix/product-video.webp"
+    },
+    {
+      "source": "sapgoodenergy.com/cdn/shop/files/preview_images/be355134b9094beeb9e4d07a15877f28.thumbnail.0000000000.jpg",
+      "sourceExt": "jpg",
+      "realFormat": "jpeg",
+      "bytes": 237586,
+      "usedOn": [
+        "pages/magic-of-maple"
+      ],
+      "action": "staged-keep-jpeg",
+      "target": "src/assets/images/posters/pages/magic-of-maple/maple-2.jpg"
+    },
+    {
+      "source": "sapgoodenergy.com/cdn/shop/files/preview_images/bf2c0ac90ef74197bafbbf85d9961f89.thumbnail.0000000000.jpg",
+      "sourceExt": "jpg",
+      "realFormat": "jpeg",
+      "bytes": 229152,
+      "usedOn": [
+        "pages/magic-of-maple"
+      ],
+      "action": "staged-keep-jpeg",
+      "target": "src/assets/images/posters/pages/magic-of-maple/maple-1.jpg"
+    },
+    {
+      "source": "sapgoodenergy.com/cdn/shop/files/preview_images/dd23fe4686f1467ea7191344a6c1b0f6.thumbnail.0000000000.jpg",
+      "sourceExt": "jpg",
+      "realFormat": "webp",
+      "bytes": 67226,
+      "usedOn": [
+        "index",
+        "products/b3g1-bundle",
+        "products/sap-drink-mix"
+      ],
+      "action": "staged-rename-only",
+      "target": "src/assets/images/posters/shared/hero-loop.webp"
+    },
+    {
+      "source": "sapgoodenergy.com/cdn/shop/files/preview_images/f8a47ea3c3534b2ebe498085ffbc0afd.thumbnail.0000000000.jpg",
+      "sourceExt": "jpg",
+      "realFormat": "avif",
+      "bytes": 397333,
+      "usedOn": [
+        "products/block-bundle-2x-sap25-bottle"
+      ],
+      "action": "convert-from-avif",
+      "target": "src/assets/images/posters/products/block-bundle-2x-sap25-bottle/carousel-3.webp"
+    },
+    {
+      "source": "sapgoodenergy.com/cdn/shop/files/product-b3g1-bundle-card.png",
+      "sourceExt": "png",
+      "realFormat": "webp",
+      "bytes": 92644,
+      "usedOn": [
+        "blogs/blog/beyond-running-with-pascale-schoeman",
+        "blogs/blog/carbs-per-hour",
+        "blogs/blog/energy-gels-stomach-problems",
+        "blogs/blog/good-energy-for-hoka-hackney-half",
+        "blogs/blog/hackney-half-2026",
+        "blogs/blog/half-marathon-fuel-guide",
+        "blogs/blog/himalayan-salt-energy-gels",
+        "blogs/blog/introducing-sap-mix",
+        "blogs/blog/long-ride-fuelling",
+        "blogs/blog/maple-syrup-vs-energy-gels",
+        "blogs/blog/marathon-fuel-guide",
+        "blogs/blog/natural-marathon-fuelling",
+        "blogs/blog/race",
+        "blogs/blog/weekly-training-fuel-guide",
+        "blogs/blog/winter-energy",
+        "collections/fuel",
+        "collections/merch",
+        "index",
+        "pages/data-sharing-opt-out",
+        "pages/faq",
+        "pages/restock",
+        "pages/why-wildcharge",
+        "policies/privacy-policy",
+        "products/b3g1-bundle",
+        "products/block-bundle-2x-sap25-bottle",
+        "products/case-with-10-sap",
+        "products/cycling-bottles",
+        "products/mens-aw26-race-kit-vest-socks",
+        "products/sap-drink-mix",
+        "products/sap40-case-of-10",
+        "products/summer-bundle-2x-sap25-bottle",
+        "products/summer-bundle-40g-x2",
+        "products/summer-bundle-sap25-sap40",
+        "products/womens-aw26-race-kit-vest-socks"
+      ],
+      "action": "staged-rename-only",
+      "target": "src/assets/images/shared/product-b3g1-bundle-card.webp"
+    },
+    {
+      "source": "sapgoodenergy.com/cdn/shop/files/product-card-sap-mix.png",
+      "sourceExt": "png",
+      "realFormat": "webp",
+      "bytes": 131820,
+      "usedOn": [
+        "blogs/blog",
+        "blogs/blog/beyond-running-with-pascale-schoeman",
+        "blogs/blog/carbs-per-hour",
+        "blogs/blog/energy-gels-stomach-problems",
+        "blogs/blog/good-energy-for-hoka-hackney-half",
+        "blogs/blog/hackney-half-2026",
+        "blogs/blog/half-marathon-fuel-guide",
+        "blogs/blog/himalayan-salt-energy-gels",
+        "blogs/blog/introducing-sap-mix",
+        "blogs/blog/long-ride-fuelling",
+        "blogs/blog/maple-syrup-vs-energy-gels",
+        "blogs/blog/marathon-fuel-guide",
+        "blogs/blog/natural-marathon-fuelling",
+        "blogs/blog/race",
+        "blogs/blog/weekly-training-fuel-guide",
+        "blogs/blog/winter-energy",
+        "collections/fuel",
+        "collections/merch",
+        "index",
+        "pages/data-sharing-opt-out",
+        "pages/faq",
+        "pages/magic-of-maple",
+        "pages/restock",
+        "pages/why-wildcharge",
+        "policies/privacy-policy",
+        "products/b3g1-bundle",
+        "products/block-bundle-2x-sap25-bottle",
+        "products/case-with-10-sap",
+        "products/cycling-bottles",
+        "products/mens-aw26-race-kit-vest-socks",
+        "products/sap-drink-mix",
+        "products/sap40-case-of-10",
+        "products/summer-bundle-2x-sap25-bottle",
+        "products/summer-bundle-40g-x2",
+        "products/summer-bundle-sap25-sap40",
+        "products/womens-aw26-race-kit-vest-socks"
+      ],
+      "action": "staged-rename-only",
+      "target": "src/assets/images/shared/product-card-sap-mix.webp"
+    },
+    {
+      "source": "sapgoodenergy.com/cdn/shop/files/product-card-sap25.png",
+      "sourceExt": "png",
+      "realFormat": "webp",
+      "bytes": 53912,
+      "usedOn": [
+        "blogs/blog",
+        "blogs/blog/beyond-running-with-pascale-schoeman",
+        "blogs/blog/carbs-per-hour",
+        "blogs/blog/energy-gels-stomach-problems",
+        "blogs/blog/good-energy-for-hoka-hackney-half",
+        "blogs/blog/hackney-half-2026",
+        "blogs/blog/half-marathon-fuel-guide",
+        "blogs/blog/himalayan-salt-energy-gels",
+        "blogs/blog/introducing-sap-mix",
+        "blogs/blog/long-ride-fuelling",
+        "blogs/blog/maple-syrup-vs-energy-gels",
+        "blogs/blog/marathon-fuel-guide",
+        "blogs/blog/natural-marathon-fuelling",
+        "blogs/blog/race",
+        "blogs/blog/weekly-training-fuel-guide",
+        "blogs/blog/winter-energy",
+        "collections/fuel",
+        "collections/merch",
+        "index",
+        "pages/data-sharing-opt-out",
+        "pages/faq",
+        "pages/magic-of-maple",
+        "pages/restock",
+        "pages/why-wildcharge",
+        "policies/privacy-policy",
+        "products/b3g1-bundle",
+        "products/block-bundle-2x-sap25-bottle",
+        "products/case-with-10-sap",
+        "products/cycling-bottles",
+        "products/mens-aw26-race-kit-vest-socks",
+        "products/sap-drink-mix",
+        "products/sap40-case-of-10",
+        "products/summer-bundle-2x-sap25-bottle",
+        "products/summer-bundle-40g-x2",
+        "products/summer-bundle-sap25-sap40",
+        "products/womens-aw26-race-kit-vest-socks"
+      ],
+      "action": "staged-rename-only",
+      "target": "src/assets/images/shared/product-card-sap25.webp"
+    },
+    {
+      "source": "sapgoodenergy.com/cdn/shop/files/product-card-sap40.png",
+      "sourceExt": "png",
+      "realFormat": "webp",
+      "bytes": 53934,
+      "usedOn": [
+        "blogs/blog",
+        "blogs/blog/beyond-running-with-pascale-schoeman",
+        "blogs/blog/carbs-per-hour",
+        "blogs/blog/energy-gels-stomach-problems",
+        "blogs/blog/good-energy-for-hoka-hackney-half",
+        "blogs/blog/hackney-half-2026",
+        "blogs/blog/half-marathon-fuel-guide",
+        "blogs/blog/himalayan-salt-energy-gels",
+        "blogs/blog/introducing-sap-mix",
+        "blogs/blog/long-ride-fuelling",
+        "blogs/blog/maple-syrup-vs-energy-gels",
+        "blogs/blog/marathon-fuel-guide",
+        "blogs/blog/natural-marathon-fuelling",
+        "blogs/blog/race",
+        "blogs/blog/weekly-training-fuel-guide",
+        "blogs/blog/winter-energy",
+        "collections/fuel",
+        "collections/merch",
+        "index",
+        "pages/data-sharing-opt-out",
+        "pages/faq",
+        "pages/magic-of-maple",
+        "pages/restock",
+        "pages/why-wildcharge",
+        "policies/privacy-policy",
+        "products/b3g1-bundle",
+        "products/block-bundle-2x-sap25-bottle",
+        "products/case-with-10-sap",
+        "products/cycling-bottles",
+        "products/mens-aw26-race-kit-vest-socks",
+        "products/sap-drink-mix",
+        "products/sap40-case-of-10",
+        "products/summer-bundle-2x-sap25-bottle",
+        "products/summer-bundle-40g-x2",
+        "products/summer-bundle-sap25-sap40",
+        "products/womens-aw26-race-kit-vest-socks"
+      ],
+      "action": "staged-rename-only",
+      "target": "src/assets/images/shared/product-card-sap40.webp"
+    },
+    {
+      "source": "sapgoodenergy.com/cdn/shop/files/product-sap-mix.png",
+      "sourceExt": "png",
+      "realFormat": "webp",
+      "bytes": 23754,
+      "usedOn": [
+        "blogs/blog",
+        "blogs/blog/beyond-running-with-pascale-schoeman",
+        "blogs/blog/carbs-per-hour",
+        "blogs/blog/energy-gels-stomach-problems",
+        "blogs/blog/good-energy-for-hoka-hackney-half",
+        "blogs/blog/hackney-half-2026",
+        "blogs/blog/half-marathon-fuel-guide",
+        "blogs/blog/himalayan-salt-energy-gels",
+        "blogs/blog/introducing-sap-mix",
+        "blogs/blog/long-ride-fuelling",
+        "blogs/blog/maple-syrup-vs-energy-gels",
+        "blogs/blog/marathon-fuel-guide",
+        "blogs/blog/natural-marathon-fuelling",
+        "blogs/blog/race",
+        "blogs/blog/weekly-training-fuel-guide",
+        "blogs/blog/winter-energy",
+        "collections/fuel",
+        "collections/merch",
+        "index",
+        "pages/data-sharing-opt-out",
+        "pages/faq",
+        "pages/magic-of-maple",
+        "pages/restock",
+        "pages/why-wildcharge",
+        "policies/privacy-policy",
+        "products/b3g1-bundle",
+        "products/block-bundle-2x-sap25-bottle",
+        "products/case-with-10-sap",
+        "products/cycling-bottles",
+        "products/mens-aw26-race-kit-vest-socks",
+        "products/sap-drink-mix",
+        "products/sap40-case-of-10",
+        "products/summer-bundle-2x-sap25-bottle",
+        "products/summer-bundle-40g-x2",
+        "products/summer-bundle-sap25-sap40",
+        "products/womens-aw26-race-kit-vest-socks"
+      ],
+      "action": "staged-rename-only",
+      "target": "src/assets/images/shared/product-sap-mix.webp"
+    },
+    {
+      "source": "sapgoodenergy.com/cdn/shop/files/product-sap25.png",
+      "sourceExt": "png",
+      "realFormat": "webp",
+      "bytes": 10918,
+      "usedOn": [
+        "blogs/blog",
+        "blogs/blog/beyond-running-with-pascale-schoeman",
+        "blogs/blog/carbs-per-hour",
+        "blogs/blog/energy-gels-stomach-problems",
+        "blogs/blog/good-energy-for-hoka-hackney-half",
+        "blogs/blog/hackney-half-2026",
+        "blogs/blog/half-marathon-fuel-guide",
+        "blogs/blog/himalayan-salt-energy-gels",
+        "blogs/blog/introducing-sap-mix",
+        "blogs/blog/long-ride-fuelling",
+        "blogs/blog/maple-syrup-vs-energy-gels",
+        "blogs/blog/marathon-fuel-guide",
+        "blogs/blog/natural-marathon-fuelling",
+        "blogs/blog/race",
+        "blogs/blog/weekly-training-fuel-guide",
+        "blogs/blog/winter-energy",
+        "collections/fuel",
+        "collections/merch",
+        "index",
+        "pages/data-sharing-opt-out",
+        "pages/faq",
+        "pages/magic-of-maple",
+        "pages/restock",
+        "pages/why-wildcharge",
+        "policies/privacy-policy",
+        "products/b3g1-bundle",
+        "products/block-bundle-2x-sap25-bottle",
+        "products/case-with-10-sap",
+        "products/cycling-bottles",
+        "products/mens-aw26-race-kit-vest-socks",
+        "products/sap-drink-mix",
+        "products/sap40-case-of-10",
+        "products/summer-bundle-2x-sap25-bottle",
+        "products/summer-bundle-40g-x2",
+        "products/summer-bundle-sap25-sap40",
+        "products/womens-aw26-race-kit-vest-socks"
+      ],
+      "action": "staged-rename-only",
+      "target": "src/assets/images/shared/product-sap25.webp"
+    },
+    {
+      "source": "sapgoodenergy.com/cdn/shop/files/product-sap40.png",
+      "sourceExt": "png",
+      "realFormat": "webp",
+      "bytes": 10908,
+      "usedOn": [
+        "blogs/blog",
+        "blogs/blog/beyond-running-with-pascale-schoeman",
+        "blogs/blog/carbs-per-hour",
+        "blogs/blog/energy-gels-stomach-problems",
+        "blogs/blog/good-energy-for-hoka-hackney-half",
+        "blogs/blog/hackney-half-2026",
+        "blogs/blog/half-marathon-fuel-guide",
+        "blogs/blog/himalayan-salt-energy-gels",
+        "blogs/blog/introducing-sap-mix",
+        "blogs/blog/long-ride-fuelling",
+        "blogs/blog/maple-syrup-vs-energy-gels",
+        "blogs/blog/marathon-fuel-guide",
+        "blogs/blog/natural-marathon-fuelling",
+        "blogs/blog/race",
+        "blogs/blog/weekly-training-fuel-guide",
+        "blogs/blog/winter-energy",
+        "collections/fuel",
+        "collections/merch",
+        "index",
+        "pages/data-sharing-opt-out",
+        "pages/faq",
+        "pages/magic-of-maple",
+        "pages/restock",
+        "pages/why-wildcharge",
+        "policies/privacy-policy",
+        "products/b3g1-bundle",
+        "products/block-bundle-2x-sap25-bottle",
+        "products/case-with-10-sap",
+        "products/cycling-bottles",
+        "products/mens-aw26-race-kit-vest-socks",
+        "products/sap-drink-mix",
+        "products/sap40-case-of-10",
+        "products/summer-bundle-2x-sap25-bottle",
+        "products/summer-bundle-40g-x2",
+        "products/summer-bundle-sap25-sap40",
+        "products/womens-aw26-race-kit-vest-socks"
+      ],
+      "action": "staged-rename-only",
+      "target": "src/assets/images/shared/product-sap40.webp"
+    },
+    {
+      "source": "sapgoodenergy.com/cdn/shop/files/R0006076.jpg",
+      "sourceExt": "jpg",
+      "realFormat": "webp",
+      "bytes": 226732,
+      "usedOn": [
+        "index",
+        "products/b3g1-bundle",
+        "products/case-with-10-sap",
+        "products/sap-drink-mix",
+        "products/sap40-case-of-10"
+      ],
+      "action": "staged-rename-only",
+      "target": "src/assets/images/shared/r0006076.webp"
+    },
+    {
+      "source": "sapgoodenergy.com/cdn/shop/files/R0006116.jpg",
+      "sourceExt": "jpg",
+      "realFormat": "avif",
+      "bytes": 269824,
+      "usedOn": [
+        "blogs/blog/long-ride-fuelling"
+      ],
+      "action": "convert-from-avif",
+      "target": "src/assets/images/blog/long-ride-fuelling/r0006116.webp"
+    },
+    {
+      "source": "sapgoodenergy.com/cdn/shop/files/review-slide-3.png",
+      "sourceExt": "png",
+      "realFormat": "webp",
+      "bytes": 157432,
+      "usedOn": [
+        "index",
+        "products/b3g1-bundle",
+        "products/case-with-10-sap",
+        "products/sap-drink-mix",
+        "products/sap40-case-of-10"
+      ],
+      "action": "staged-rename-only",
+      "target": "src/assets/images/shared/review-slide-3.webp"
+    },
+    {
+      "source": "sapgoodenergy.com/cdn/shop/files/sap-explore-bundle.jpg",
+      "sourceExt": "jpg",
+      "realFormat": "avif",
+      "bytes": 784673,
+      "usedOn": [
+        "blogs/blog/carbs-per-hour"
+      ],
+      "action": "convert-from-avif",
+      "target": "src/assets/images/blog/carbs-per-hour/sap-explore-bundle.webp"
+    },
+    {
+      "source": "sapgoodenergy.com/cdn/shop/files/SAP17437_2.jpg",
+      "sourceExt": "jpg",
+      "realFormat": "webp",
+      "bytes": 32484,
+      "usedOn": [
+        "products/sap-drink-mix"
+      ],
+      "action": "staged-rename-only",
+      "target": "src/assets/images/products/sap-drink-mix/sap17437-2.webp"
+    },
+    {
+      "source": "sapgoodenergy.com/cdn/shop/files/SAP17843_3.jpg",
+      "sourceExt": "jpg",
+      "realFormat": "avif",
+      "bytes": 24602,
+      "usedOn": [
+        "products/sap-drink-mix"
+      ],
+      "action": "convert-from-avif",
+      "target": "src/assets/images/products/sap-drink-mix/sap17843-3.webp"
+    },
+    {
+      "source": "sapgoodenergy.com/cdn/shop/files/SAP17880_1_2.jpg",
+      "sourceExt": "jpg",
+      "realFormat": "avif",
+      "bytes": 29673,
+      "usedOn": [
+        "blogs/blog/energy-gels-stomach-problems",
+        "products/sap-drink-mix"
+      ],
+      "action": "convert-from-avif",
+      "target": "src/assets/images/shared/sap17880-1-2.webp"
+    },
+    {
+      "source": "sapgoodenergy.com/cdn/shop/files/SAP17979_2.jpg",
+      "sourceExt": "jpg",
+      "realFormat": "avif",
+      "bytes": 26642,
+      "usedOn": [
+        "products/sap-drink-mix"
+      ],
+      "action": "convert-from-avif",
+      "target": "src/assets/images/products/sap-drink-mix/sap17979-2.webp"
+    },
+    {
+      "source": "sapgoodenergy.com/cdn/shop/files/SAP18048_2.jpg",
+      "sourceExt": "jpg",
+      "realFormat": "avif",
+      "bytes": 27404,
+      "usedOn": [
+        "products/sap-drink-mix"
+      ],
+      "action": "convert-from-avif",
+      "target": "src/assets/images/products/sap-drink-mix/sap18048-2.webp"
+    },
+    {
+      "source": "sapgoodenergy.com/cdn/shop/files/SAP18119_2_dd917022-7da8-4b4f-9dd5-63e7515679a3.png",
+      "sourceExt": "png",
+      "realFormat": "avif",
+      "bytes": 395637,
+      "usedOn": [
+        "blogs/blog/himalayan-salt-energy-gels",
+        "blogs/blog/introducing-sap-mix"
+      ],
+      "action": "convert-from-avif",
+      "target": "src/assets/images/blog/_shared/sap18119-2.webp"
+    },
+    {
+      "source": "sapgoodenergy.com/cdn/shop/files/SAPBideontransparent1.png",
+      "sourceExt": "png",
+      "realFormat": "avif",
+      "bytes": 293997,
+      "usedOn": [
+        "blogs/blog",
+        "blogs/blog/beyond-running-with-pascale-schoeman",
+        "blogs/blog/carbs-per-hour",
+        "blogs/blog/energy-gels-stomach-problems",
+        "blogs/blog/good-energy-for-hoka-hackney-half",
+        "blogs/blog/hackney-half-2026",
+        "blogs/blog/half-marathon-fuel-guide",
+        "blogs/blog/himalayan-salt-energy-gels",
+        "blogs/blog/introducing-sap-mix",
+        "blogs/blog/long-ride-fuelling",
+        "blogs/blog/maple-syrup-vs-energy-gels",
+        "blogs/blog/marathon-fuel-guide",
+        "blogs/blog/natural-marathon-fuelling",
+        "blogs/blog/race",
+        "blogs/blog/weekly-training-fuel-guide",
+        "blogs/blog/winter-energy",
+        "collections/fuel",
+        "collections/merch",
+        "index",
+        "pages/data-sharing-opt-out",
+        "pages/faq",
+        "pages/magic-of-maple",
+        "pages/restock",
+        "pages/why-wildcharge",
+        "policies/privacy-policy",
+        "products/b3g1-bundle",
+        "products/block-bundle-2x-sap25-bottle",
+        "products/case-with-10-sap",
+        "products/cycling-bottles",
+        "products/mens-aw26-race-kit-vest-socks",
+        "products/sap-drink-mix",
+        "products/sap40-case-of-10",
+        "products/summer-bundle-2x-sap25-bottle",
+        "products/summer-bundle-40g-x2",
+        "products/summer-bundle-sap25-sap40",
+        "products/womens-aw26-race-kit-vest-socks"
+      ],
+      "action": "convert-from-avif",
+      "target": "src/assets/images/shared/sapbideontransparent1.webp"
+    },
+    {
+      "source": "sapgoodenergy.com/cdn/shop/files/SAPSTUDIO-11_1.png",
+      "sourceExt": "png",
+      "realFormat": "avif",
+      "bytes": 41073,
+      "usedOn": [
+        "products/cycling-bottles"
+      ],
+      "action": "convert-from-avif",
+      "target": "src/assets/images/products/cycling-bottles/sapstudio-11-1.webp"
+    },
+    {
+      "source": "sapgoodenergy.com/cdn/shop/files/SAPSTUDIO-2_1.png",
+      "sourceExt": "png",
+      "realFormat": "avif",
+      "bytes": 42555,
+      "usedOn": [
+        "products/cycling-bottles"
+      ],
+      "action": "convert-from-avif",
+      "target": "src/assets/images/products/cycling-bottles/sapstudio-2-1.webp"
+    },
+    {
+      "source": "sapgoodenergy.com/cdn/shop/files/SAPSTUDIO-71.png",
+      "sourceExt": "png",
+      "realFormat": "avif",
+      "bytes": 37076,
+      "usedOn": [
+        "products/cycling-bottles"
+      ],
+      "action": "convert-from-avif",
+      "target": "src/assets/images/products/cycling-bottles/sapstudio-71.webp"
+    },
+    {
+      "source": "sapgoodenergy.com/cdn/shop/files/SAP_ECOM18735_2.jpg",
+      "sourceExt": "jpg",
+      "realFormat": "webp",
+      "bytes": 62786,
+      "usedOn": [
+        "products/sap-drink-mix"
+      ],
+      "action": "staged-rename-only",
+      "target": "src/assets/images/products/sap-drink-mix/sap-ecom18735-2.webp"
+    },
+    {
+      "source": "sapgoodenergy.com/cdn/shop/files/SAP_ECOM18739_2.jpg",
+      "sourceExt": "jpg",
+      "realFormat": "avif",
+      "bytes": 58075,
+      "usedOn": [
+        "blogs/blog/energy-gels-stomach-problems",
+        "products/sap-drink-mix"
+      ],
+      "action": "convert-from-avif",
+      "target": "src/assets/images/shared/sap-ecom18739-2.webp"
+    },
+    {
+      "source": "sapgoodenergy.com/cdn/shop/files/SAP_SUMMER_BUNDLE_3_933b7fa9-c016-43c3-b07c-9a4a289db795.jpg",
+      "sourceExt": "jpg",
+      "realFormat": "avif",
+      "bytes": 59460,
+      "usedOn": [
+        "blogs/blog/maple-syrup-vs-energy-gels",
+        "products/b3g1-bundle",
+        "products/case-with-10-sap",
+        "products/sap40-case-of-10",
+        "products/summer-bundle-sap25-sap40"
+      ],
+      "action": "convert-from-avif",
+      "target": "src/assets/images/shared/sap-summer-bundle-3.webp"
+    },
+    {
+      "source": "sapgoodenergy.com/cdn/shop/files/SAP_SUMMER_BUNDLE_5.jpg",
+      "sourceExt": "jpg",
+      "realFormat": "avif",
+      "bytes": 47737,
+      "usedOn": [
+        "blogs/blog/long-ride-fuelling",
+        "products/summer-bundle-40g-x2"
+      ],
+      "action": "convert-from-avif",
+      "target": "src/assets/images/shared/sap-summer-bundle-5.webp"
+    },
+    {
+      "source": "sapgoodenergy.com/cdn/shop/files/SAP_SUMMER_BUNDLE_6_c278792e-94f0-4b4a-ae0d-9da650f1d056.jpg",
+      "sourceExt": "jpg",
+      "realFormat": "avif",
+      "bytes": 109755,
+      "usedOn": [
+        "blogs/blog/natural-marathon-fuelling",
+        "index",
+        "products/b3g1-bundle",
+        "products/case-with-10-sap",
+        "products/sap-drink-mix",
+        "products/sap40-case-of-10",
+        "products/summer-bundle-sap25-sap40"
+      ],
+      "action": "convert-from-avif",
+      "target": "src/assets/images/shared/sap-summer-bundle-6.webp"
+    },
+    {
+      "source": "sapgoodenergy.com/cdn/shop/files/SAP_SUMMER_BUNDLE_7.jpg",
+      "sourceExt": "jpg",
+      "realFormat": "avif",
+      "bytes": 66061,
+      "usedOn": [
+        "blogs/blog",
+        "blogs/blog/long-ride-fuelling",
+        "blogs/blog/maple-syrup-vs-energy-gels",
+        "index",
+        "products/summer-bundle-40g-x2",
+        "products/summer-bundle-sap25-sap40"
+      ],
+      "action": "convert-from-avif",
+      "target": "src/assets/images/shared/sap-summer-bundle-7.webp"
+    },
+    {
+      "source": "sapgoodenergy.com/cdn/shop/files/SAP_tqykef_d.webp",
+      "sourceExt": "webp",
+      "realFormat": "webp",
+      "bytes": 19200,
+      "usedOn": [
+        "index"
+      ],
+      "action": "staged-rename-only",
+      "target": "src/assets/images/home/sap-tqykef-d.webp"
+    },
+    {
+      "source": "sapgoodenergy.com/cdn/shop/files/SAP_TS_17_583017a3-f21f-4877-a94e-7499cf4cb59a.png",
+      "sourceExt": "png",
+      "realFormat": "avif",
+      "bytes": 256080,
+      "usedOn": [
+        "blogs/blog/half-marathon-fuel-guide"
+      ],
+      "action": "convert-from-avif",
+      "target": "src/assets/images/blog/half-marathon-fuel-guide/sap-ts-17.webp"
+    },
+    {
+      "source": "sapgoodenergy.com/cdn/shop/files/Saschas.jpg",
+      "sourceExt": "jpg",
+      "realFormat": "webp",
+      "bytes": 110446,
+      "usedOn": [
+        "blogs/blog/natural-marathon-fuelling",
+        "index",
+        "products/b3g1-bundle",
+        "products/block-bundle-2x-sap25-bottle",
+        "products/case-with-10-sap",
+        "products/sap-drink-mix",
+        "products/sap40-case-of-10",
+        "products/summer-bundle-2x-sap25-bottle",
+        "products/summer-bundle-40g-x2",
+        "products/summer-bundle-sap25-sap40"
+      ],
+      "action": "staged-rename-only",
+      "target": "src/assets/images/shared/saschas.webp"
+    },
+    {
+      "source": "sapgoodenergy.com/cdn/shop/files/Sean_Willimas.jpg",
+      "sourceExt": "jpg",
+      "realFormat": "avif",
+      "bytes": 29842,
+      "usedOn": [
+        "index",
+        "products/b3g1-bundle",
+        "products/block-bundle-2x-sap25-bottle",
+        "products/case-with-10-sap",
+        "products/sap-drink-mix",
+        "products/sap40-case-of-10",
+        "products/summer-bundle-2x-sap25-bottle",
+        "products/summer-bundle-40g-x2",
+        "products/summer-bundle-sap25-sap40"
+      ],
+      "action": "convert-from-avif",
+      "target": "src/assets/images/shared/sean-willimas.webp"
+    },
+    {
+      "source": "sapgoodenergy.com/cdn/shop/files/shop-product-fuel-gallery-01.png",
+      "sourceExt": "png",
+      "realFormat": "avif",
+      "bytes": 44594,
+      "usedOn": [
+        "blogs/blog/maple-syrup-vs-energy-gels",
+        "products/b3g1-bundle",
+        "products/case-with-10-sap",
+        "products/sap40-case-of-10"
+      ],
+      "action": "convert-from-avif",
+      "target": "src/assets/images/shared/shop-product-fuel-gallery-01.webp"
+    },
+    {
+      "source": "sapgoodenergy.com/cdn/shop/files/shop-product-fuel-gallery-03.png",
+      "sourceExt": "png",
+      "realFormat": "avif",
+      "bytes": 38378,
+      "usedOn": [
+        "products/b3g1-bundle",
+        "products/case-with-10-sap",
+        "products/sap40-case-of-10"
+      ],
+      "action": "convert-from-avif",
+      "target": "src/assets/images/products/_shared/shop-product-fuel-gallery-03.webp"
+    },
+    {
+      "source": "sapgoodenergy.com/cdn/shop/files/shop-product-fuel-gallery-04.png",
+      "sourceExt": "png",
+      "realFormat": "avif",
+      "bytes": 37272,
+      "usedOn": [
+        "blogs/blog/maple-syrup-vs-energy-gels",
+        "products/b3g1-bundle",
+        "products/case-with-10-sap",
+        "products/sap40-case-of-10"
+      ],
+      "action": "convert-from-avif",
+      "target": "src/assets/images/shared/shop-product-fuel-gallery-04.webp"
+    },
+    {
+      "source": "sapgoodenergy.com/cdn/shop/files/shop-product-fuel-gallery-05.png",
+      "sourceExt": "png",
+      "realFormat": "avif",
+      "bytes": 43575,
+      "usedOn": [
+        "products/b3g1-bundle",
+        "products/case-with-10-sap",
+        "products/sap40-case-of-10"
+      ],
+      "action": "convert-from-avif",
+      "target": "src/assets/images/products/_shared/shop-product-fuel-gallery-05.webp"
+    },
+    {
+      "source": "sapgoodenergy.com/cdn/shop/files/Skarmavbild_2026-02-10_kl._13.35.12.png",
+      "sourceExt": "png",
+      "realFormat": "avif",
+      "bytes": 31527,
+      "usedOn": [
+        "blogs/blog",
+        "blogs/blog/winter-energy"
+      ],
+      "action": "convert-from-avif",
+      "target": "src/assets/images/blog/_shared/skarmavbild-2026-02-10-kl-13-35-12.webp"
+    },
+    {
+      "source": "sapgoodenergy.com/cdn/shop/files/Skarmavbild_2026-03-19_kl._14.49.08.png",
+      "sourceExt": "png",
+      "realFormat": "avif",
+      "bytes": 72613,
+      "usedOn": [
+        "blogs/blog/energy-gels-stomach-problems"
+      ],
+      "action": "convert-from-avif",
+      "target": "src/assets/images/blog/energy-gels-stomach-problems/skarmavbild-2026-03-19-kl-14-49-08.webp"
+    },
+    {
+      "source": "sapgoodenergy.com/cdn/shop/files/Skarmavbild_2026-03-31_kl._20.53.10.png",
+      "sourceExt": "png",
+      "realFormat": "avif",
+      "bytes": 438688,
+      "usedOn": [
+        "blogs/blog/beyond-running-with-pascale-schoeman"
+      ],
+      "action": "convert-from-avif",
+      "target": "src/assets/images/blog/beyond-running-with-pascale-schoeman/skarmavbild-2026-03-31-kl-20-53-10.webp"
+    },
+    {
+      "source": "sapgoodenergy.com/cdn/shop/files/story-2-trash.jpg",
+      "sourceExt": "jpg",
+      "realFormat": "avif",
+      "bytes": 104107,
+      "usedOn": [
+        "blogs/blog/energy-gels-stomach-problems",
+        "pages/why-wildcharge",
+        "products/block-bundle-2x-sap25-bottle"
+      ],
+      "action": "duplicate",
+      "target": null,
+      "duplicateOf": "cdn.shopify.com/s/files/1/0928/2043/9427/files/story-2-trash.jpg"
+    },
+    {
+      "source": "sapgoodenergy.com/cdn/shop/files/table-1-banana.png",
+      "sourceExt": "png",
+      "realFormat": "avif",
+      "bytes": 19412,
+      "usedOn": [
+        "blogs/blog/natural-marathon-fuelling",
+        "pages/why-wildcharge",
+        "products/mens-aw26-race-kit-vest-socks",
+        "products/summer-bundle-2x-sap25-bottle",
+        "products/summer-bundle-40g-x2",
+        "products/summer-bundle-sap25-sap40",
+        "products/womens-aw26-race-kit-vest-socks"
+      ],
+      "action": "duplicate",
+      "target": null,
+      "duplicateOf": "cdn.shopify.com/s/files/1/0928/2043/9427/files/table-1-banana.png"
+    },
+    {
+      "source": "sapgoodenergy.com/cdn/shop/files/Tee_278458e9-57fa-4f22-a1e6-5b0ae8bf3f8b.png",
+      "sourceExt": "png",
+      "realFormat": "avif",
+      "bytes": 11737,
+      "usedOn": [
+        "blogs/blog/good-energy-for-hoka-hackney-half"
+      ],
+      "action": "convert-from-avif",
+      "target": "src/assets/images/blog/good-energy-for-hoka-hackney-half/tee.webp"
+    },
+    {
+      "source": "sapgoodenergy.com/cdn/shop/files/tn.png",
+      "sourceExt": "png",
+      "realFormat": "avif",
+      "bytes": 176194,
+      "usedOn": [
+        "blogs/blog",
+        "blogs/blog/race"
+      ],
+      "action": "convert-from-avif",
+      "target": "src/assets/images/blog/_shared/tn.webp"
+    },
+    {
+      "source": "sapgoodenergy.com/cdn/shop/files/WhatsApp_Image_2026-05-11_at_16.25.59.jpg",
+      "sourceExt": "jpg",
+      "realFormat": "avif",
+      "bytes": 32136,
+      "usedOn": [
+        "products/cycling-bottles"
+      ],
+      "action": "convert-from-avif",
+      "target": "src/assets/images/products/cycling-bottles/whatsapp-image-2026-05-11-at-16-25-59.webp"
+    },
+    {
+      "source": "sapgoodenergy.com/cdn/shop/files/WhatsApp_Image_2026-05-11_at_16.26.01.jpg",
+      "sourceExt": "jpg",
+      "realFormat": "avif",
+      "bytes": 39468,
+      "usedOn": [
+        "products/cycling-bottles"
+      ],
+      "action": "convert-from-avif",
+      "target": "src/assets/images/products/cycling-bottles/whatsapp-image-2026-05-11-at-16-26-01.webp"
+    },
+    {
+      "source": "sapgoodenergy.com/cdn/shop/files/WhatsApp_Image_2026-05-11_at_16.26.01_1.jpg",
+      "sourceExt": "jpg",
+      "realFormat": "avif",
+      "bytes": 34576,
+      "usedOn": [
+        "products/cycling-bottles"
+      ],
+      "action": "convert-from-avif",
+      "target": "src/assets/images/products/cycling-bottles/whatsapp-image-2026-05-11-at-16-26-01-1.webp"
+    },
+    {
+      "source": "sapgoodenergy.com/cdn/shop/files/WhatsApp_Image_2026-05-11_at_16.26.37_1.jpg",
+      "sourceExt": "jpg",
+      "realFormat": "avif",
+      "bytes": 41610,
+      "usedOn": [
+        "products/cycling-bottles"
+      ],
+      "action": "convert-from-avif",
+      "target": "src/assets/images/products/cycling-bottles/whatsapp-image-2026-05-11-at-16-26-37-1.webp"
+    },
+    {
+      "source": "sapgoodenergy.com/cdn/shop/files/WhatsApp_Image_2026-05-11_at_16.26.37_2.jpg",
+      "sourceExt": "jpg",
+      "realFormat": "avif",
+      "bytes": 50453,
+      "usedOn": [
+        "products/cycling-bottles"
+      ],
+      "action": "convert-from-avif",
+      "target": "src/assets/images/products/cycling-bottles/whatsapp-image-2026-05-11-at-16-26-37-2.webp"
+    },
+    {
+      "source": "sapgoodenergy.com/cdn/shop/files/WhatsApp_Image_2026-06-30_at_09.49.24_1.jpg",
+      "sourceExt": "jpg",
+      "realFormat": "avif",
+      "bytes": 100084,
+      "usedOn": [
+        "blogs/blog/natural-marathon-fuelling",
+        "products/summer-bundle-40g-x2",
+        "products/summer-bundle-sap25-sap40"
+      ],
+      "action": "convert-from-avif",
+      "target": "src/assets/images/shared/whatsapp-image-2026-06-30-at-09-49-24-1.webp"
+    },
+    {
+      "source": "sapgoodenergy.com/cdn/shop/files/why-wildcharge-image.jpg",
+      "sourceExt": "jpg",
+      "realFormat": "webp",
+      "bytes": 413340,
+      "usedOn": [
+        "index",
+        "products/b3g1-bundle",
+        "products/case-with-10-sap",
+        "products/sap-drink-mix",
+        "products/sap40-case-of-10"
+      ],
+      "action": "staged-rename-only",
+      "target": "src/assets/images/shared/why-wildcharge-image.webp"
+    },
+    {
+      "source": "sapgoodenergy.com/cdn/shop/files/why-we-built-sap-02.png",
+      "sourceExt": "png",
+      "realFormat": "avif",
+      "bytes": 168883,
+      "usedOn": [
+        "blogs/blog/carbs-per-hour",
+        "products/block-bundle-2x-sap25-bottle",
+        "products/case-with-10-sap"
+      ],
+      "action": "convert-from-avif",
+      "target": "src/assets/images/shared/why-we-built-sap-02.webp"
+    },
+    {
+      "source": "sapgoodenergy.com/cdn/shop/files/why-we-built-sap-03.jpg",
+      "sourceExt": "jpg",
+      "realFormat": "webp",
+      "bytes": 371590,
+      "usedOn": [
+        "index",
+        "products/b3g1-bundle",
+        "products/block-bundle-2x-sap25-bottle",
+        "products/case-with-10-sap",
+        "products/sap-drink-mix",
+        "products/sap40-case-of-10"
+      ],
+      "action": "staged-rename-only",
+      "target": "src/assets/images/shared/why-we-built-sap-03.webp"
+    },
+    {
+      "source": "sapgoodenergy.com/cdn/shop/files/Wide_one.png",
+      "sourceExt": "png",
+      "realFormat": "webp",
+      "bytes": 64626,
+      "usedOn": [
+        "index"
+      ],
+      "action": "staged-rename-only",
+      "target": "src/assets/images/home/wide-one.webp"
+    },
+    {
+      "source": "sapgoodenergy.com/cdn/shop/files/William.jpg",
+      "sourceExt": "jpg",
+      "realFormat": "webp",
+      "bytes": 106156,
+      "usedOn": [
+        "blogs/blog/himalayan-salt-energy-gels",
+        "index",
+        "products/b3g1-bundle",
+        "products/block-bundle-2x-sap25-bottle",
+        "products/case-with-10-sap",
+        "products/sap-drink-mix",
+        "products/sap40-case-of-10",
+        "products/summer-bundle-2x-sap25-bottle",
+        "products/summer-bundle-40g-x2",
+        "products/summer-bundle-sap25-sap40"
+      ],
+      "action": "staged-rename-only",
+      "target": "src/assets/images/shared/william.webp"
+    },
+    {
+      "source": "sapgoodenergy.com/cdn/shop/t/17/assets/magic-of-maple-bucket.jpg",
+      "sourceExt": "jpg",
+      "realFormat": "jxl",
+      "bytes": 50263,
+      "usedOn": [
+        "pages/magic-of-maple"
+      ],
+      "action": "convert-from-jxl",
+      "target": "src/assets/images/pages/magic-of-maple/magic-of-maple-bucket.webp"
+    },
+    {
+      "source": "sapgoodenergy.com/cdn/shop/t/17/assets/magic-of-maple-texture.webp",
+      "sourceExt": "webp",
+      "realFormat": "webp",
+      "bytes": 133984,
+      "usedOn": [
+        "pages/magic-of-maple"
+      ],
+      "action": "staged-rename-only",
+      "target": "src/assets/images/pages/magic-of-maple/magic-of-maple-texture.webp"
+    }
+  ],
+  "videos": [
+    {
+      "id": "1afcb33077254f8c96f5ca4c247ce443",
+      "usage": "Home hero background loop",
+      "usedOn": [
+        "index"
+      ],
+      "status": "needs-conversion",
+      "sourceKind": "hls",
+      "source": "sapgoodenergy.com/cdn/shop/videos/c/vp/1afcb33077254f8c96f5ca4c247ce443/1afcb33077254f8c96f5ca4c247ce443.m3u8",
+      "hlsPlaylistWithoutSegments": false,
+      "target": "src/assets/videos/home/hero.webm",
+      "posterTarget": "src/assets/images/posters/home/hero.webp"
+    },
+    {
+      "id": "40d12b50a1d9432eb8f1befa81405818",
+      "usage": "Home \"shop simple\" section",
+      "usedOn": [
+        "index"
+      ],
+      "status": "needs-conversion",
+      "sourceKind": "mp4",
+      "source": "sapgoodenergy.com/cdn/shop/videos/c/vp/40d12b50a1d9432eb8f1befa81405818/40d12b50a1d9432eb8f1befa81405818.HD-720p-1.6Mbps-58640544.mp4",
+      "hlsPlaylistWithoutSegments": false,
+      "target": "src/assets/videos/home/shop-simple.webm",
+      "posterTarget": "src/assets/images/posters/home/shop-simple.webp"
+    },
+    {
+      "id": "dd23fe4686f1467ea7191344a6c1b0f6",
+      "usage": "Home hero + product video_text (b3g1, sap-drink-mix)",
+      "usedOn": [
+        "index",
+        "products/b3g1-bundle",
+        "products/sap-drink-mix"
+      ],
+      "status": "needs-conversion",
+      "sourceKind": "hls",
+      "source": "sapgoodenergy.com/cdn/shop/videos/c/vp/dd23fe4686f1467ea7191344a6c1b0f6/dd23fe4686f1467ea7191344a6c1b0f6.m3u8",
+      "hlsPlaylistWithoutSegments": false,
+      "target": "src/assets/videos/shared/hero-loop.webm",
+      "posterTarget": "src/assets/images/posters/shared/hero-loop.webp"
+    },
+    {
+      "id": "1c9e9ca4b1c643b487f3e426b8e09b18",
+      "usage": "Home shop_simple + case-with-10-sap product media",
+      "usedOn": [
+        "index",
+        "products/case-with-10-sap"
+      ],
+      "status": "needs-conversion",
+      "sourceKind": "mp4",
+      "source": "sapgoodenergy.com/cdn/shop/videos/c/vp/1c9e9ca4b1c643b487f3e426b8e09b18/1c9e9ca4b1c643b487f3e426b8e09b18.HD-1080p-2.5Mbps-61073215.mp4",
+      "hlsPlaylistWithoutSegments": false,
+      "target": "src/assets/videos/shared/case-product-video.webm",
+      "posterTarget": "src/assets/images/posters/shared/case-product-video.webp"
+    },
+    {
+      "id": "ad1f9eca2b214385b6773bb898f5e294",
+      "usage": "sap-drink-mix product media",
+      "usedOn": [
+        "products/sap-drink-mix"
+      ],
+      "status": "needs-conversion",
+      "sourceKind": "mp4",
+      "source": "sapgoodenergy.com/cdn/shop/videos/c/vp/ad1f9eca2b214385b6773bb898f5e294/ad1f9eca2b214385b6773bb898f5e294.HD-1080p-7.2Mbps-94160862.mp4",
+      "hlsPlaylistWithoutSegments": false,
+      "target": "src/assets/videos/products/sap-drink-mix/product-video.webm",
+      "posterTarget": "src/assets/images/posters/products/sap-drink-mix/product-video.webp"
+    },
+    {
+      "id": "78eace6b09234b63876294810ee9840b",
+      "usage": "sap40-case-of-10 product media",
+      "usedOn": [
+        "products/sap40-case-of-10"
+      ],
+      "status": "needs-conversion",
+      "sourceKind": "mp4",
+      "source": "sapgoodenergy.com/cdn/shop/videos/c/vp/78eace6b09234b63876294810ee9840b/78eace6b09234b63876294810ee9840b.HD-1080p-2.5Mbps-79570554.mp4",
+      "hlsPlaylistWithoutSegments": false,
+      "target": "src/assets/videos/products/sap40-case-of-10/product-video.webm",
+      "posterTarget": "src/assets/images/posters/products/sap40-case-of-10/product-video.webp"
+    },
+    {
+      "id": "9a755f7520844968973bc07b9177eeae",
+      "usage": "video_text on case-with-10-sap + sap40-case-of-10",
+      "usedOn": [
+        "products/case-with-10-sap",
+        "products/sap40-case-of-10"
+      ],
+      "status": "needs-conversion",
+      "sourceKind": "hls",
+      "source": "sapgoodenergy.com/cdn/shop/videos/c/vp/9a755f7520844968973bc07b9177eeae/9a755f7520844968973bc07b9177eeae.m3u8",
+      "hlsPlaylistWithoutSegments": false,
+      "target": "src/assets/videos/products/_shared/video-text-case.webm",
+      "posterTarget": "src/assets/images/posters/products/_shared/video-text-case.webp"
+    },
+    {
+      "id": "985b49b4397b40a3ad0eed03373459fe",
+      "usage": "block bundle \"the recipe\" section",
+      "usedOn": [
+        "products/block-bundle-2x-sap25-bottle"
+      ],
+      "status": "needs-conversion",
+      "sourceKind": "hls",
+      "source": "sapgoodenergy.com/cdn/shop/videos/c/vp/985b49b4397b40a3ad0eed03373459fe/985b49b4397b40a3ad0eed03373459fe.m3u8",
+      "hlsPlaylistWithoutSegments": false,
+      "target": "src/assets/videos/products/block-bundle-2x-sap25-bottle/the-recipe.webm",
+      "posterTarget": "src/assets/images/posters/products/block-bundle-2x-sap25-bottle/the-recipe.webp"
+    },
+    {
+      "id": "45fdadd7cd1147538051d5667ff14812",
+      "usage": "why_accordion (race kits + summer bundles)",
+      "usedOn": [
+        "products/mens-aw26-race-kit-vest-socks",
+        "products/summer-bundle-2x-sap25-bottle",
+        "products/summer-bundle-40g-x2",
+        "products/summer-bundle-sap25-sap40",
+        "products/womens-aw26-race-kit-vest-socks"
+      ],
+      "status": "needs-conversion",
+      "sourceKind": "mp4",
+      "source": "cdn.shopify.com/videos/c/o/v/45fdadd7cd1147538051d5667ff14812.mp4",
+      "hlsPlaylistWithoutSegments": false,
+      "target": "src/assets/videos/products/_shared/why-accordion-1.webm",
+      "posterTarget": "src/assets/images/posters/products/_shared/why-accordion-1.webp"
+    },
+    {
+      "id": "f5c6937d1e8c4f0b88839f86334982f6",
+      "usage": "why_accordion",
+      "usedOn": [
+        "products/mens-aw26-race-kit-vest-socks",
+        "products/summer-bundle-2x-sap25-bottle",
+        "products/summer-bundle-40g-x2",
+        "products/summer-bundle-sap25-sap40",
+        "products/womens-aw26-race-kit-vest-socks"
+      ],
+      "status": "needs-conversion",
+      "sourceKind": "mp4",
+      "source": "cdn.shopify.com/videos/c/o/v/f5c6937d1e8c4f0b88839f86334982f6.mp4",
+      "hlsPlaylistWithoutSegments": false,
+      "target": "src/assets/videos/products/_shared/why-accordion-2.webm",
+      "posterTarget": "src/assets/images/posters/products/_shared/why-accordion-2.webp"
+    },
+    {
+      "id": "8c5f6fc77a2b4b98a4d2f04c375dc92d",
+      "usage": "why_accordion",
+      "usedOn": [
+        "products/mens-aw26-race-kit-vest-socks",
+        "products/summer-bundle-2x-sap25-bottle",
+        "products/summer-bundle-40g-x2",
+        "products/summer-bundle-sap25-sap40",
+        "products/womens-aw26-race-kit-vest-socks"
+      ],
+      "status": "needs-conversion",
+      "sourceKind": "mp4",
+      "source": "cdn.shopify.com/videos/c/o/v/8c5f6fc77a2b4b98a4d2f04c375dc92d.mp4",
+      "hlsPlaylistWithoutSegments": false,
+      "target": "src/assets/videos/products/_shared/why-accordion-3.webm",
+      "posterTarget": "src/assets/images/posters/products/_shared/why-accordion-3.webp"
+    },
+    {
+      "id": "7b3e3c7cadaf4e82a55ff2b638203057",
+      "usage": "why_accordion",
+      "usedOn": [
+        "products/mens-aw26-race-kit-vest-socks",
+        "products/summer-bundle-2x-sap25-bottle",
+        "products/summer-bundle-40g-x2",
+        "products/summer-bundle-sap25-sap40",
+        "products/womens-aw26-race-kit-vest-socks"
+      ],
+      "status": "needs-conversion",
+      "sourceKind": "mp4",
+      "source": "cdn.shopify.com/videos/c/o/v/7b3e3c7cadaf4e82a55ff2b638203057.mp4",
+      "hlsPlaylistWithoutSegments": false,
+      "target": "src/assets/videos/products/_shared/why-accordion-4.webm",
+      "posterTarget": "src/assets/images/posters/products/_shared/why-accordion-4.webp"
+    },
+    {
+      "id": "0bb454d8ac634a5288407b8e2378b0ea",
+      "usage": "why_accordion",
+      "usedOn": [
+        "products/mens-aw26-race-kit-vest-socks",
+        "products/summer-bundle-2x-sap25-bottle",
+        "products/summer-bundle-40g-x2",
+        "products/summer-bundle-sap25-sap40",
+        "products/womens-aw26-race-kit-vest-socks"
+      ],
+      "status": "needs-conversion",
+      "sourceKind": "mp4",
+      "source": "cdn.shopify.com/videos/c/o/v/0bb454d8ac634a5288407b8e2378b0ea.mp4",
+      "hlsPlaylistWithoutSegments": false,
+      "target": "src/assets/videos/products/_shared/why-accordion-5.webm",
+      "posterTarget": "src/assets/images/posters/products/_shared/why-accordion-5.webp"
+    },
+    {
+      "id": "0f08b4f499d84bf98276c34d551854eb",
+      "usage": "block bundle vertical video carousel",
+      "usedOn": [
+        "products/block-bundle-2x-sap25-bottle"
+      ],
+      "status": "missing-source",
+      "sourceKind": "missing",
+      "source": null,
+      "hlsPlaylistWithoutSegments": false,
+      "target": "src/assets/videos/products/block-bundle-2x-sap25-bottle/carousel-1.webm",
+      "posterTarget": "src/assets/images/posters/products/block-bundle-2x-sap25-bottle/carousel-1.webp"
+    },
+    {
+      "id": "a6eb7c8448064351833427d36c44cc3f",
+      "usage": "block bundle vertical video carousel",
+      "usedOn": [
+        "products/block-bundle-2x-sap25-bottle"
+      ],
+      "status": "missing-source",
+      "sourceKind": "missing",
+      "source": null,
+      "hlsPlaylistWithoutSegments": false,
+      "target": "src/assets/videos/products/block-bundle-2x-sap25-bottle/carousel-2.webm",
+      "posterTarget": "src/assets/images/posters/products/block-bundle-2x-sap25-bottle/carousel-2.webp"
+    },
+    {
+      "id": "f8a47ea3c3534b2ebe498085ffbc0afd",
+      "usage": "block bundle vertical video carousel",
+      "usedOn": [
+        "products/block-bundle-2x-sap25-bottle"
+      ],
+      "status": "missing-source",
+      "sourceKind": "missing",
+      "source": null,
+      "hlsPlaylistWithoutSegments": false,
+      "target": "src/assets/videos/products/block-bundle-2x-sap25-bottle/carousel-3.webm",
+      "posterTarget": "src/assets/images/posters/products/block-bundle-2x-sap25-bottle/carousel-3.webp"
+    },
+    {
+      "id": "08516903ec43400a8bb8612c8f3d2c1a",
+      "usage": "block bundle vertical video carousel",
+      "usedOn": [
+        "products/block-bundle-2x-sap25-bottle"
+      ],
+      "status": "missing-source",
+      "sourceKind": "missing",
+      "source": null,
+      "hlsPlaylistWithoutSegments": false,
+      "target": "src/assets/videos/products/block-bundle-2x-sap25-bottle/carousel-4.webm",
+      "posterTarget": "src/assets/images/posters/products/block-bundle-2x-sap25-bottle/carousel-4.webp"
+    },
+    {
+      "id": "9255de495081439d92656276e8170d24",
+      "usage": "block bundle vertical video carousel",
+      "usedOn": [
+        "products/block-bundle-2x-sap25-bottle"
+      ],
+      "status": "missing-source",
+      "sourceKind": "missing",
+      "source": null,
+      "hlsPlaylistWithoutSegments": false,
+      "target": "src/assets/videos/products/block-bundle-2x-sap25-bottle/carousel-5.webm",
+      "posterTarget": "src/assets/images/posters/products/block-bundle-2x-sap25-bottle/carousel-5.webp"
+    },
+    {
+      "id": "5c8848ef30ea4bbf921d8d391b01ca36",
+      "usage": "/pages/why-wildcharge story",
+      "usedOn": [
+        "pages/why-wildcharge"
+      ],
+      "status": "needs-conversion",
+      "sourceKind": "mp4",
+      "source": "cdn.shopify.com/videos/c/o/v/5c8848ef30ea4bbf921d8d391b01ca36.mp4",
+      "hlsPlaylistWithoutSegments": false,
+      "target": "src/assets/videos/pages/why-wildcharge/story-1.webm",
+      "posterTarget": "src/assets/images/posters/pages/why-wildcharge/story-1.webp"
+    },
+    {
+      "id": "5b8245a3b99344e4ad68c78d31e67e9d",
+      "usage": "/pages/why-wildcharge story",
+      "usedOn": [
+        "pages/why-wildcharge"
+      ],
+      "status": "needs-conversion",
+      "sourceKind": "mp4",
+      "source": "cdn.shopify.com/videos/c/o/v/5b8245a3b99344e4ad68c78d31e67e9d.mp4",
+      "hlsPlaylistWithoutSegments": false,
+      "target": "src/assets/videos/pages/why-wildcharge/story-2.webm",
+      "posterTarget": "src/assets/images/posters/pages/why-wildcharge/story-2.webp"
+    },
+    {
+      "id": "94a7422c4dee4a8bb080279bd75911a9",
+      "usage": "/pages/why-wildcharge story",
+      "usedOn": [
+        "pages/why-wildcharge"
+      ],
+      "status": "needs-conversion",
+      "sourceKind": "mp4",
+      "source": "cdn.shopify.com/videos/c/o/v/94a7422c4dee4a8bb080279bd75911a9.mp4",
+      "hlsPlaylistWithoutSegments": false,
+      "target": "src/assets/videos/pages/why-wildcharge/story-3.webm",
+      "posterTarget": "src/assets/images/posters/pages/why-wildcharge/story-3.webp"
+    },
+    {
+      "id": "bf2c0ac90ef74197bafbbf85d9961f89",
+      "usage": "/pages/magic-of-maple",
+      "usedOn": [
+        "pages/magic-of-maple"
+      ],
+      "status": "missing-source",
+      "sourceKind": "missing",
+      "source": null,
+      "hlsPlaylistWithoutSegments": true,
+      "target": "src/assets/videos/pages/magic-of-maple/maple-1.webm",
+      "posterTarget": "src/assets/images/posters/pages/magic-of-maple/maple-1.webp"
+    },
+    {
+      "id": "be355134b9094beeb9e4d07a15877f28",
+      "usage": "/pages/magic-of-maple",
+      "usedOn": [
+        "pages/magic-of-maple"
+      ],
+      "status": "missing-source",
+      "sourceKind": "missing",
+      "source": null,
+      "hlsPlaylistWithoutSegments": true,
+      "target": "src/assets/videos/pages/magic-of-maple/maple-2.webm",
+      "posterTarget": "src/assets/images/posters/pages/magic-of-maple/maple-2.webp"
+    },
+    {
+      "id": "4c201cda51334f0ca7b079ab2d3a8666",
+      "usage": "/pages/magic-of-maple",
+      "usedOn": [
+        "pages/magic-of-maple"
+      ],
+      "status": "missing-source",
+      "sourceKind": "missing",
+      "source": null,
+      "hlsPlaylistWithoutSegments": true,
+      "target": "src/assets/videos/pages/magic-of-maple/maple-3.webm",
+      "posterTarget": "src/assets/images/posters/pages/magic-of-maple/maple-3.webp"
+    },
+    {
+      "id": "9745c712323142069e8b42e598de1bda",
+      "usage": "/pages/magic-of-maple",
+      "usedOn": [
+        "pages/magic-of-maple"
+      ],
+      "status": "missing-source",
+      "sourceKind": "missing",
+      "source": null,
+      "hlsPlaylistWithoutSegments": true,
+      "target": "src/assets/videos/pages/magic-of-maple/maple-4.webm",
+      "posterTarget": "src/assets/images/posters/pages/magic-of-maple/maple-4.webp"
+    },
+    {
+      "id": "feac5d8be8474f46aa24a4f817517710",
+      "usage": "/blogs/blog article cards",
+      "usedOn": [
+        "blogs/blog"
+      ],
+      "status": "missing-source",
+      "sourceKind": "missing",
+      "source": null,
+      "hlsPlaylistWithoutSegments": true,
+      "target": "src/assets/videos/blog/index/card-1.webm",
+      "posterTarget": "src/assets/images/posters/blog/index/card-1.webp"
+    },
+    {
+      "id": "4c36819776944394824cdf879db5a1ed",
+      "usage": "/blogs/blog article cards",
+      "usedOn": [
+        "blogs/blog"
+      ],
+      "status": "missing-source",
+      "sourceKind": "missing",
+      "source": null,
+      "hlsPlaylistWithoutSegments": true,
+      "target": "src/assets/videos/blog/index/card-2.webm",
+      "posterTarget": "src/assets/images/posters/blog/index/card-2.webp"
+    },
+    {
+      "id": "8465ed40b25e41d895ed6ed8bca7a20f",
+      "usage": "/blogs/blog article cards",
+      "usedOn": [
+        "blogs/blog"
+      ],
+      "status": "missing-source",
+      "sourceKind": "missing",
+      "source": null,
+      "hlsPlaylistWithoutSegments": true,
+      "target": "src/assets/videos/blog/index/card-3.webm",
+      "posterTarget": "src/assets/images/posters/blog/index/card-3.webp"
+    },
+    {
+      "id": "f6cd2a510bfd427e9844ade07ea791cf",
+      "usage": "/blogs/blog article cards",
+      "usedOn": [
+        "blogs/blog"
+      ],
+      "status": "missing-source",
+      "sourceKind": "missing",
+      "source": null,
+      "hlsPlaylistWithoutSegments": true,
+      "target": "src/assets/videos/blog/index/card-4.webm",
+      "posterTarget": "src/assets/images/posters/blog/index/card-4.webp"
+    }
+  ],
+  "missingImages": [
+    {
+      "product": "b3g1-bundle",
+      "originalUrl": "//sapgoodenergy.com/cdn/shop/files/product-b3g1-bundle.png",
+      "target": "src/assets/images/products/b3g1-bundle/product-b3g1-bundle.webp"
+    },
+    {
+      "product": "case-with-10-sap",
+      "originalUrl": "//sapgoodenergy.com/cdn/shop/files/SAP_SUMMER_BUNDLE_2.jpg",
+      "target": "src/assets/images/products/case-with-10-sap/sap-summer-bundle-2.webp"
+    },
+    {
+      "product": "case-with-10-sap",
+      "originalUrl": "//sapgoodenergy.com/cdn/shop/files/shop-product-fuel-gallery-02.png",
+      "target": "src/assets/images/products/case-with-10-sap/shop-product-fuel-gallery-02.webp"
+    },
+    {
+      "product": "case-with-10-sap",
+      "originalUrl": "//sapgoodenergy.com/cdn/shop/files/R0006002_1.png",
+      "target": "src/assets/images/products/case-with-10-sap/r0006002-1.webp"
+    },
+    {
+      "product": "case-with-10-sap",
+      "originalUrl": "//sapgoodenergy.com/cdn/shop/files/2608.jpg",
+      "target": "src/assets/images/products/case-with-10-sap/2608.webp"
+    },
+    {
+      "product": "case-with-10-sap",
+      "originalUrl": "//sapgoodenergy.com/cdn/shop/files/5_c5cce3fb-3bdb-4844-99a6-3e4b2e4359b8.png",
+      "target": "src/assets/images/products/case-with-10-sap/5-c5cce3fb-3bdb-4844-99a6-3e4b2e4359b8.webp"
+    },
+    {
+      "product": "cycling-bottles",
+      "originalUrl": "//sapgoodenergy.com/cdn/shop/files/SAPbideonwhite1.png",
+      "target": "src/assets/images/products/cycling-bottles/sapbideonwhite1.webp"
+    },
+    {
+      "product": "cycling-bottles",
+      "originalUrl": "//sapgoodenergy.com/cdn/shop/files/750SAPlogo1.png",
+      "target": "src/assets/images/products/cycling-bottles/750saplogo1.webp"
+    },
+    {
+      "product": "cycling-bottles",
+      "originalUrl": "//sapgoodenergy.com/cdn/shop/files/SAPwhitebottle1.png",
+      "target": "src/assets/images/products/cycling-bottles/sapwhitebottle1.webp"
+    },
+    {
+      "product": "cycling-bottles",
+      "originalUrl": "//sapgoodenergy.com/cdn/shop/files/750sapwoerlks1.png",
+      "target": "src/assets/images/products/cycling-bottles/750sapwoerlks1.webp"
+    },
+    {
+      "product": "mens-aw26-race-kit-vest-socks",
+      "originalUrl": "//sapgoodenergy.com/cdn/shop/files/0G7A51621.png",
+      "target": "src/assets/images/products/mens-aw26-race-kit-vest-socks/0g7a51621.webp"
+    },
+    {
+      "product": "mens-aw26-race-kit-vest-socks",
+      "originalUrl": "//sapgoodenergy.com/cdn/shop/files/0G7A57401.png",
+      "target": "src/assets/images/products/mens-aw26-race-kit-vest-socks/0g7a57401.webp"
+    },
+    {
+      "product": "mens-aw26-race-kit-vest-socks",
+      "originalUrl": "//sapgoodenergy.com/cdn/shop/files/0G7A54791.png",
+      "target": "src/assets/images/products/mens-aw26-race-kit-vest-socks/0g7a54791.webp"
+    },
+    {
+      "product": "mens-aw26-race-kit-vest-socks",
+      "originalUrl": "//sapgoodenergy.com/cdn/shop/files/0G7A54161.png",
+      "target": "src/assets/images/products/mens-aw26-race-kit-vest-socks/0g7a54161.webp"
+    },
+    {
+      "product": "mens-aw26-race-kit-vest-socks",
+      "originalUrl": "//sapgoodenergy.com/cdn/shop/files/0G7A58511.png",
+      "target": "src/assets/images/products/mens-aw26-race-kit-vest-socks/0g7a58511.webp"
+    },
+    {
+      "product": "mens-aw26-race-kit-vest-socks",
+      "originalUrl": "//sapgoodenergy.com/cdn/shop/files/0G7A50771.png",
+      "target": "src/assets/images/products/mens-aw26-race-kit-vest-socks/0g7a50771.webp"
+    },
+    {
+      "product": "mens-aw26-race-kit-vest-socks",
+      "originalUrl": "//sapgoodenergy.com/cdn/shop/files/0G7A5073_1_1.png",
+      "target": "src/assets/images/products/mens-aw26-race-kit-vest-socks/0g7a5073-1-1.webp"
+    },
+    {
+      "product": "mens-aw26-race-kit-vest-socks",
+      "originalUrl": "//sapgoodenergy.com/cdn/shop/files/0G7A53571.png",
+      "target": "src/assets/images/products/mens-aw26-race-kit-vest-socks/0g7a53571.webp"
+    },
+    {
+      "product": "mens-aw26-race-kit-vest-socks",
+      "originalUrl": "//sapgoodenergy.com/cdn/shop/files/0G7A56621.png",
+      "target": "src/assets/images/products/mens-aw26-race-kit-vest-socks/0g7a56621.webp"
+    },
+    {
+      "product": "mens-aw26-race-kit-vest-socks",
+      "originalUrl": "//sapgoodenergy.com/cdn/shop/files/0G7A57581.png",
+      "target": "src/assets/images/products/mens-aw26-race-kit-vest-socks/0g7a57581.webp"
+    },
+    {
+      "product": "mens-aw26-race-kit-vest-socks",
+      "originalUrl": "//sapgoodenergy.com/cdn/shop/files/0G7A57291.png",
+      "target": "src/assets/images/products/mens-aw26-race-kit-vest-socks/0g7a57291.webp"
+    },
+    {
+      "product": "mens-aw26-race-kit-vest-socks",
+      "originalUrl": "//sapgoodenergy.com/cdn/shop/files/0G7A57061.png",
+      "target": "src/assets/images/products/mens-aw26-race-kit-vest-socks/0g7a57061.webp"
+    },
+    {
+      "product": "summer-bundle-40g-x2",
+      "originalUrl": "//sapgoodenergy.com/cdn/shop/files/SAP2721_3.png",
+      "target": "src/assets/images/products/summer-bundle-40g-x2/sap2721-3.webp"
+    },
+    {
+      "product": "summer-bundle-40g-x2",
+      "originalUrl": "//sapgoodenergy.com/cdn/shop/files/WhatsApp_Image_2026-06-30_at_09.49.25.jpg",
+      "target": "src/assets/images/products/summer-bundle-40g-x2/whatsapp-image-2026-06-30-at-09-49-25.webp"
+    },
+    {
+      "product": "summer-bundle-40g-x2",
+      "originalUrl": "//sapgoodenergy.com/cdn/shop/files/SAP_SUMMER_BUNDLE_1.png",
+      "target": "src/assets/images/products/summer-bundle-40g-x2/sap-summer-bundle-1.webp"
+    },
+    {
+      "product": "summer-bundle-40g-x2",
+      "originalUrl": "//sapgoodenergy.com/cdn/shop/files/SAP_SUMMER_BUNDLE_8.jpg",
+      "target": "src/assets/images/products/summer-bundle-40g-x2/sap-summer-bundle-8.webp"
+    },
+    {
+      "product": "summer-bundle-40g-x2",
+      "originalUrl": "//sapgoodenergy.com/cdn/shop/files/SAP_SUMMER_BUNDLE_2.jpg",
+      "target": "src/assets/images/products/summer-bundle-40g-x2/sap-summer-bundle-2.webp"
+    },
+    {
+      "product": "summer-bundle-40g-x2",
+      "originalUrl": "//sapgoodenergy.com/cdn/shop/files/SAP_SUMMER_BUNDLE_3.jpg",
+      "target": "src/assets/images/products/summer-bundle-40g-x2/sap-summer-bundle-3.webp"
+    },
+    {
+      "product": "summer-bundle-40g-x2",
+      "originalUrl": "//sapgoodenergy.com/cdn/shop/files/SAP_SUMMER_BUNDLE_4.jpg",
+      "target": "src/assets/images/products/summer-bundle-40g-x2/sap-summer-bundle-4.webp"
+    },
+    {
+      "product": "summer-bundle-40g-x2",
+      "originalUrl": "//sapgoodenergy.com/cdn/shop/files/SAP_SUMMER_BUNDLE_6.jpg",
+      "target": "src/assets/images/products/summer-bundle-40g-x2/sap-summer-bundle-6.webp"
+    },
+    {
+      "product": "summer-bundle-40g-x2",
+      "originalUrl": "//sapgoodenergy.com/cdn/shop/files/SAP_SUMMER_BUNDLE_9.jpg",
+      "target": "src/assets/images/products/summer-bundle-40g-x2/sap-summer-bundle-9.webp"
+    },
+    {
+      "product": "summer-bundle-sap25-sap40",
+      "originalUrl": "//sapgoodenergy.com/cdn/shop/files/SAP2721_3.png",
+      "target": "src/assets/images/products/summer-bundle-sap25-sap40/sap2721-3.webp"
+    },
+    {
+      "product": "summer-bundle-sap25-sap40",
+      "originalUrl": "//sapgoodenergy.com/cdn/shop/files/WhatsApp_Image_2026-06-30_at_09.49.25.jpg",
+      "target": "src/assets/images/products/summer-bundle-sap25-sap40/whatsapp-image-2026-06-30-at-09-49-25.webp"
+    },
+    {
+      "product": "summer-bundle-sap25-sap40",
+      "originalUrl": "//sapgoodenergy.com/cdn/shop/files/SAP_SUMMER_BUNDLE_1_3004e3c2-97c8-465d-bf50-4b511de779e9.png",
+      "target": "src/assets/images/products/summer-bundle-sap25-sap40/sap-summer-bundle-1-3004e3c2-97c8-465d-bf50-4b511de779e9.webp"
+    },
+    {
+      "product": "summer-bundle-sap25-sap40",
+      "originalUrl": "//sapgoodenergy.com/cdn/shop/files/SAP_SUMMER_BUNDLE_2_cc119687-621d-466e-9ccd-a7ef1f24da56.jpg",
+      "target": "src/assets/images/products/summer-bundle-sap25-sap40/sap-summer-bundle-2-cc119687-621d-466e-9ccd-a7ef1f24da56.webp"
+    },
+    {
+      "product": "summer-bundle-sap25-sap40",
+      "originalUrl": "//sapgoodenergy.com/cdn/shop/files/SAP_SUMMER_BUNDLE_4_5928340b-d47c-4b03-9d23-c63ee1d43a9b.jpg",
+      "target": "src/assets/images/products/summer-bundle-sap25-sap40/sap-summer-bundle-4-5928340b-d47c-4b03-9d23-c63ee1d43a9b.webp"
+    },
+    {
+      "product": "summer-bundle-sap25-sap40",
+      "originalUrl": "//sapgoodenergy.com/cdn/shop/files/SAP_SUMMER_BUNDLE_5_3d3f292a-deca-4138-939b-bb53126435e9.jpg",
+      "target": "src/assets/images/products/summer-bundle-sap25-sap40/sap-summer-bundle-5-3d3f292a-deca-4138-939b-bb53126435e9.webp"
+    },
+    {
+      "product": "summer-bundle-sap25-sap40",
+      "originalUrl": "//sapgoodenergy.com/cdn/shop/files/SAP_SUMMER_BUNDLE_8_c28742d8-a5f9-4647-b3f3-7b43b6da893e.jpg",
+      "target": "src/assets/images/products/summer-bundle-sap25-sap40/sap-summer-bundle-8-c28742d8-a5f9-4647-b3f3-7b43b6da893e.webp"
+    },
+    {
+      "product": "summer-bundle-sap25-sap40",
+      "originalUrl": "//sapgoodenergy.com/cdn/shop/files/SAP_SUMMER_BUNDLE_9_0073dab0-072a-46da-ba9b-95f1d5c9c273.jpg",
+      "target": "src/assets/images/products/summer-bundle-sap25-sap40/sap-summer-bundle-9-0073dab0-072a-46da-ba9b-95f1d5c9c273.webp"
+    },
+    {
+      "product": "womens-aw26-race-kit-vest-socks",
+      "originalUrl": "//sapgoodenergy.com/cdn/shop/files/0G7A51621.png",
+      "target": "src/assets/images/products/womens-aw26-race-kit-vest-socks/0g7a51621.webp"
+    },
+    {
+      "product": "womens-aw26-race-kit-vest-socks",
+      "originalUrl": "//sapgoodenergy.com/cdn/shop/files/0G7A57401.png",
+      "target": "src/assets/images/products/womens-aw26-race-kit-vest-socks/0g7a57401.webp"
+    },
+    {
+      "product": "womens-aw26-race-kit-vest-socks",
+      "originalUrl": "//sapgoodenergy.com/cdn/shop/files/0G7A54161.png",
+      "target": "src/assets/images/products/womens-aw26-race-kit-vest-socks/0g7a54161.webp"
+    },
+    {
+      "product": "womens-aw26-race-kit-vest-socks",
+      "originalUrl": "//sapgoodenergy.com/cdn/shop/files/0G7A5073_1_1.png",
+      "target": "src/assets/images/products/womens-aw26-race-kit-vest-socks/0g7a5073-1-1.webp"
+    },
+    {
+      "product": "womens-aw26-race-kit-vest-socks",
+      "originalUrl": "//sapgoodenergy.com/cdn/shop/files/0G7A50771.png",
+      "target": "src/assets/images/products/womens-aw26-race-kit-vest-socks/0g7a50771.webp"
+    },
+    {
+      "product": "womens-aw26-race-kit-vest-socks",
+      "originalUrl": "//sapgoodenergy.com/cdn/shop/files/0G7A57751.png",
+      "target": "src/assets/images/products/womens-aw26-race-kit-vest-socks/0g7a57751.webp"
+    },
+    {
+      "product": "womens-aw26-race-kit-vest-socks",
+      "originalUrl": "//sapgoodenergy.com/cdn/shop/files/0G7A58511.png",
+      "target": "src/assets/images/products/womens-aw26-race-kit-vest-socks/0g7a58511.webp"
+    },
+    {
+      "product": "womens-aw26-race-kit-vest-socks",
+      "originalUrl": "//sapgoodenergy.com/cdn/shop/files/0G7A57951.png",
+      "target": "src/assets/images/products/womens-aw26-race-kit-vest-socks/0g7a57951.webp"
+    },
+    {
+      "product": "womens-aw26-race-kit-vest-socks",
+      "originalUrl": "//sapgoodenergy.com/cdn/shop/files/0G7A57581.png",
+      "target": "src/assets/images/products/womens-aw26-race-kit-vest-socks/0g7a57581.webp"
+    }
+  ]
+}

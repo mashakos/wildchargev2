@@ -1,0 +1,29 @@
+---
+// Mirror: sections/hero (wordmark + `hero-react` carousel). Used on the home and Why SAP pages.
+import Wordmark from '../../port/Wordmark.astro';
+import HeroCarousel from '../../islands/HeroCarousel';
+import { resolveAssetsDeep } from '../../../lib/port/assets';
+import type { SectionProps } from '../../../lib/port/types';
+
+const { section } = Astro.props as SectionProps<{
+  autoplay: string;
+  autoplayImage: string;
+  slides: Record<string, unknown>[];
+  wordmarkLink?: boolean;
+  heading?: string;
+}>;
+const slides = (await resolveAssetsDeep(section.slides, 1920)) as never[];
+---
+<Wordmark link={section.wordmarkLink ? '/' : null} />
+{section.heading && <h1 class="visually-hidden">{section.heading}</h1>}
+<section id="hero-react" class="hero-react full-width">
+  <div data-island="hero" style="min-height: calc(100svh - var(--wordmark-height, 8.3vw) - 26px);">
+    <HeroCarousel
+      client:load
+      slides={slides}
+      autoplay={Number(section.autoplay) || 12}
+      autoplayImage={Number(section.autoplayImage) || 3}
+      heightStyle="height: calc(100svh - var(--wordmark-height,8.3vw) - 26px);"
+    />
+  </div>
+</section>

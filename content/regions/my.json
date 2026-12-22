@@ -1,0 +1,11 @@
+{
+  "code": "MY",
+  "name": "Malaysia",
+  "currency": "MYR",
+  "symbol": "RM",
+  "locale": "en-MY",
+  "fxFromGBP": 5.95,
+  "fxSource": "dummy",
+  "isDefault": false,
+  "enabled": true
+}

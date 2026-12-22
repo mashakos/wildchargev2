@@ -1,0 +1,1134 @@
+{
+  "page": "product--b3g1-bundle",
+  "route": "/products/b3g1-bundle",
+  "source": "products/b3g1-bundle.html",
+  "sections": [
+    {
+      "_template": "wordmark-hero",
+      "id": "hero_react_b3g1",
+      "_wrapper": {
+        "tag": "section",
+        "id": "shopify-section-template--30072291099011__hero_react_b3g1",
+        "class": "shopify-section"
+      },
+      "wordmarkLink": true
+    },
+    {
+      "_template": "shop-product",
+      "id": "shop_product_b3g1",
+      "_wrapper": {
+        "tag": "div",
+        "id": "shopify-section-template--30072291099011__shop_product_b3g1",
+        "class": "shopify-section"
+      },
+      "sectionClass": "shop-b3g1",
+      "heading": "B3G1 Bundle",
+      "mobileTitle": [
+        "NOT A GEL – IT'S SAP.",
+        "NATURE'S PERFECT",
+        "ENDURANCE FUEL."
+      ],
+      "leftTitle": [
+        "NOT A GEL – IT'S SAP.",
+        "NATURE'S PERFECT",
+        "ENDURANCE FUEL."
+      ],
+      "visual": {
+        "kind": "image",
+        "src": "/src/assets/images/shared/product-b3g1-bundle-card.webp",
+        "alt": "B3G1 Bundle"
+      },
+      "mobileVisual": {
+        "kind": "image",
+        "src": "/src/assets/images/shared/product-b3g1-bundle-card.webp",
+        "alt": "B3G1 Bundle"
+      },
+      "main": [
+        {
+          "t": "spacer"
+        },
+        {
+          "t": "b3g1",
+          "header": [
+            {
+              "t": "heading",
+              "text": "BUY 3 GET 1 BUNDLE",
+              "className": "shop-product__title shop-b3g1__heading"
+            },
+            {
+              "t": "divider"
+            },
+            {
+              "t": "description",
+              "richtext": true,
+              "text": "MIX & MATCH. BUY ANY 3 SAP PRODUCTS and GET 1 FREE. Customize. Stock up. Save.",
+              "infoRows": []
+            },
+            {
+              "t": "divider"
+            }
+          ],
+          "pickLabel": "PICK 4",
+          "slots": 4,
+          "priceLabel": "BUNDLE PRICE",
+          "addText": "GET BUNDLE",
+          "cards": [
+            {
+              "label": "SAP 25",
+              "sublabel": "CASE OF 10",
+              "image": "/src/assets/images/shared/product-sap25.webp",
+              "productHandle": "case-with-10-sap"
+            },
+            {
+              "label": "SAP 40",
+              "sublabel": "CASE OF 10",
+              "image": "/src/assets/images/shared/product-sap40.webp",
+              "productHandle": "sap40-case-of-10"
+            },
+            {
+              "label": "SAP MIX",
+              "sublabel": "",
+              "image": "/src/assets/images/shared/product-sap-mix.webp",
+              "productHandle": "sap-drink-mix"
+            }
+          ],
+          "freeSlot": 4,
+          "paidCount": 3,
+          "bundlePercent": null
+        }
+      ],
+      "accordion": [
+        {
+          "title": "WHY WILDCHARGE",
+          "className": "shop-product__details",
+          "contentClass": "details-content",
+          "open": false,
+          "blocks": [
+            {
+              "type": "ul",
+              "items": [
+                "1:1 carb ratio - allows for optimal uptake",
+                "Actually easy to digest - 2 real food ingredients your gut knows how to use",
+                "Steady energy - maple is lower glycemic than gels and honey, offering quick but steady energy longer",
+                "Natural sodium - Himalayan salt to help with hydration and limit cramps",
+                "Minerals & antioxidants - to help perform and recover"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "INGREDIENTS & NUTRITION",
+          "className": "shop-product__details",
+          "contentClass": "details-content details-content--table",
+          "open": false,
+          "blocks": [
+            {
+              "type": "note",
+              "text": "2 INGREDIENTS"
+            },
+            {
+              "type": "note",
+              "text": "- ORGANIC CLASS A CANADIAN MAPLE"
+            },
+            {
+              "type": "note",
+              "text": "- HIMALAYAN SALT"
+            },
+            {
+              "type": "spacer"
+            },
+            {
+              "type": "note",
+              "text": "**SAP25 Nutrition**"
+            },
+            {
+              "type": "note",
+              "text": "PER SERVING (37.6G)"
+            },
+            {
+              "type": "row",
+              "label": "ENERGY (KJ)",
+              "value": "419"
+            },
+            {
+              "type": "row",
+              "label": "ENERGY (KCAL)",
+              "value": "100"
+            },
+            {
+              "type": "row",
+              "label": "FAT (G)",
+              "value": "0"
+            },
+            {
+              "type": "row",
+              "label": "OF WHICH SATURATES (G)",
+              "value": "0"
+            },
+            {
+              "type": "row",
+              "label": "CARBOHYDRATES (G)",
+              "value": "25"
+            },
+            {
+              "type": "row",
+              "label": "OF WHICH SUGARS (G)",
+              "value": "25"
+            },
+            {
+              "type": "row",
+              "label": "PROTEIN (G)",
+              "value": "0"
+            },
+            {
+              "type": "row",
+              "label": "SALT (G)",
+              "value": "0.38"
+            },
+            {
+              "type": "row",
+              "label": "SODIUM (MG)",
+              "value": "152"
+            },
+            {
+              "type": "spacer"
+            },
+            {
+              "type": "note",
+              "text": "AVERAGE MINERALS PER SACHET"
+            },
+            {
+              "type": "row",
+              "label": "CALCIUM (MG)",
+              "value": "29.21"
+            },
+            {
+              "type": "row",
+              "label": "MANGANESE (MG)",
+              "value": "0.76"
+            },
+            {
+              "type": "row",
+              "label": "MAGNESIUM (MG)",
+              "value": "7.52"
+            },
+            {
+              "type": "row",
+              "label": "POTASSIUM (MG)",
+              "value": "89.44"
+            },
+            {
+              "type": "row",
+              "label": "COPPER (MG)",
+              "value": "0.07"
+            },
+            {
+              "type": "row",
+              "label": "ZINC (MG)",
+              "value": "0.16"
+            },
+            {
+              "type": "spacer"
+            },
+            {
+              "type": "note",
+              "text": "**SAP40 Nutrition**"
+            },
+            {
+              "type": "note",
+              "text": "PER SERVING (60G)"
+            },
+            {
+              "type": "row",
+              "label": "ENERGY (KJ)",
+              "value": "669"
+            },
+            {
+              "type": "row",
+              "label": "ENERGY (KCAL)",
+              "value": "160"
+            },
+            {
+              "type": "row",
+              "label": "FAT (G)",
+              "value": "0"
+            },
+            {
+              "type": "row",
+              "label": "OF WHICH SATURATES (G)",
+              "value": "0"
+            },
+            {
+              "type": "row",
+              "label": "CARBOHYDRATES (G)",
+              "value": "40"
+            },
+            {
+              "type": "row",
+              "label": "OF WHICH SUGARS (G)",
+              "value": "39"
+            },
+            {
+              "type": "row",
+              "label": "PROTEIN (G)",
+              "value": "0"
+            },
+            {
+              "type": "row",
+              "label": "SALT (G)",
+              "value": "0.5"
+            },
+            {
+              "type": "row",
+              "label": "SODIUM (MG)",
+              "value": "200"
+            },
+            {
+              "type": "spacer"
+            },
+            {
+              "type": "note",
+              "text": "AVERAGE MINERALS PER SACHET"
+            },
+            {
+              "type": "row",
+              "label": "CALCIUM (MG)",
+              "value": "46.71"
+            },
+            {
+              "type": "row",
+              "label": "MANGANESE (MG)",
+              "value": "1.22"
+            },
+            {
+              "type": "row",
+              "label": "MAGNESIUM (MG)",
+              "value": "12"
+            },
+            {
+              "type": "row",
+              "label": "POTASSIUM (MG)",
+              "value": "143"
+            },
+            {
+              "type": "row",
+              "label": "COPPER (MG)",
+              "value": "0.112"
+            },
+            {
+              "type": "row",
+              "label": "ZINC (MG)",
+              "value": "0.256"
+            }
+          ]
+        },
+        {
+          "title": "SHIPPING",
+          "className": "shop-product__details",
+          "contentClass": "details-content",
+          "open": false,
+          "blocks": [
+            {
+              "type": "p",
+              "lines": [
+                "UK",
+                "- FREE SHIPPING ON ORDERS OVER 40.00",
+                "- 48H AND 24H TRACKED",
+                "INTERNATIONAL",
+                "- SHIPPING VARIES BY COUNTRY",
+                "- LOCAL AND EXPRESS AVAILABLE",
+                "- 3–7 DAYS TRACKED",
+                "- DUTIES PAID AT CHECKOUT"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "FAQ",
+          "className": "shop-product__details",
+          "contentClass": "details-content",
+          "open": false,
+          "blocks": [
+            {
+              "type": "link",
+              "href": "/pages/faq",
+              "label": "FAQ PAGE"
+            }
+          ]
+        }
+      ],
+      "stickyMode": "always",
+      "hasReviewsModal": false
+    },
+    {
+      "_template": "image-slider",
+      "id": "image_slider_b3g1",
+      "_wrapper": {
+        "tag": "section",
+        "id": "shopify-section-template--30072291099011__image_slider_b3g1",
+        "class": "shopify-section"
+      },
+      "name": "Image Slider",
+      "slides": [
+        {
+          "image": "/src/assets/images/products/_shared/shop-product-fuel-gallery-05.webp",
+          "quote": "",
+          "attribution": ""
+        },
+        {
+          "image": "/src/assets/images/shared/sap-summer-bundle-6.webp",
+          "quote": "",
+          "attribution": ""
+        },
+        {
+          "image": "/src/assets/images/products/_shared/shop-product-fuel-gallery-03.webp",
+          "quote": "",
+          "attribution": ""
+        },
+        {
+          "image": "/src/assets/images/products/_shared/3.webp",
+          "quote": "",
+          "attribution": ""
+        },
+        {
+          "image": "/src/assets/images/shared/shop-product-fuel-gallery-01.webp",
+          "quote": "",
+          "attribution": ""
+        },
+        {
+          "image": "/src/assets/images/products/_shared/1.webp",
+          "quote": "",
+          "attribution": ""
+        },
+        {
+          "image": "/src/assets/images/shared/sap-summer-bundle-3.webp",
+          "quote": "",
+          "attribution": ""
+        },
+        {
+          "image": "/src/assets/images/shared/dsc09666-1.webp",
+          "quote": "",
+          "attribution": ""
+        },
+        {
+          "image": "/src/assets/images/shared/shop-product-fuel-gallery-04.webp",
+          "quote": "",
+          "attribution": ""
+        },
+        {
+          "image": "/src/assets/images/products/_shared/4.webp",
+          "quote": "",
+          "attribution": ""
+        }
+      ]
+    },
+    {
+      "_template": "product-cards",
+      "id": "product_cards_b3g1",
+      "_wrapper": {
+        "tag": "section",
+        "id": "shopify-section-template--30072291099011__product_cards_b3g1",
+        "class": "shopify-section"
+      },
+      "heading": "SAP FAMILY.\nDIFFERENT USE CASES.\nALWAYS GOOD ENERGY",
+      "cards": [
+        {
+          "title": "SAP 25",
+          "image": "/src/assets/images/shared/product-card-sap25.webp",
+          "alt": "SAP 25",
+          "description": "The workhorse fuel you look forward to everytime",
+          "facts": "25G Carb \n152MG Sodium \n2 Ingredients",
+          "buttonLabel": "SHOP SAP 25",
+          "buttonLabelShort": "Shop",
+          "url": "/products/case-with-10-sap"
+        },
+        {
+          "title": "SAP 40",
+          "image": "/src/assets/images/shared/product-card-sap40.webp",
+          "alt": "SAP 40",
+          "description": "Same SAP just with more carbs for longer sessions",
+          "facts": "40G Carb \n200MG Sodium \n2 Ingredients",
+          "buttonLabel": "SHOP SAP 40",
+          "buttonLabelShort": "Shop",
+          "url": "/products/sap40-case-of-10"
+        },
+        {
+          "title": "SAP MIX",
+          "image": "/src/assets/images/shared/product-card-sap-mix.webp",
+          "alt": "SAP MIX",
+          "description": "SAP in POWDER FORM for liquid CARBS and EXTRA Electrolytes",
+          "facts": "40G Carb \n500MG Sodium \n3 Ingredients",
+          "buttonLabel": "SHOP SAP MIX",
+          "buttonLabelShort": "Shop",
+          "url": "/products/sap-drink-mix"
+        }
+      ],
+      "showButtons": "false"
+    },
+    {
+      "_template": "scroll-highlights",
+      "id": "why_sap_b3g1",
+      "_wrapper": {
+        "tag": "section",
+        "id": "shopify-section-template--30072291099011__why_sap_b3g1",
+        "class": "shopify-section"
+      },
+      "displayHeading": "WHY WILDCHARGE",
+      "items": [
+        {
+          "heading": "Easy to digest",
+          "body": "SAP is fuel your body actually recognizes. 2 ingredients vs. the 6-15+ in gels. No maltodextrin, fructose powder, or gelling agents. SAP is real food with a natural sugar profile your gut knows how to handle, even when everything else is working hard.",
+          "image": "/src/assets/images/shared/why-sap-image.webp",
+          "alt": ""
+        },
+        {
+          "heading": "1:1 carb ratio",
+          "body": "SAP is naturally a near 1:1 glucose to fructose ratio. This matters because your body has two separate carb absorption pathways, one for each. A 1:1 ratio means both pathways run at capacity, you're not overloading the fructose side, and you avoid the GI distress that comes with too much free fructose.",
+          "image": "/src/assets/images/shared/review-slide-3.webp",
+          "alt": ""
+        },
+        {
+          "heading": "100% natural",
+          "body": "SAP is real food. No additives, preservatives, thickeners, artificial sweeteners or colours that can individually irritate the gut or leave you feeling gross.",
+          "image": "/src/assets/images/shared/why-we-built-sap-03.webp",
+          "alt": ""
+        },
+        {
+          "heading": "Low glycemic",
+          "body": "SAP has a glycemic index of ~54. That's well below gels (90-100) and lower than honey (around 61). A lower GI means a more controlled glucose release, less of a blood sugar spike, and less crash. It also means SAP empties from the stomach efficiently without the GI distress that comes with high-sugar, high-GI fuel.",
+          "image": "/src/assets/images/shared/r0006076.webp",
+          "alt": ""
+        },
+        {
+          "heading": "Sodium",
+          "body": "Natural sodium from Himalayan salt. Sodium is essential for fluid retention, maintaining electrolyte balance, and supporting performance across long efforts. It keeps your cells hydrated and helps you hold onto the water you're drinking.",
+          "image": "/src/assets/images/shared/himalayan.webp",
+          "alt": ""
+        },
+        {
+          "heading": "Minerals & antioxidants",
+          "body": "You might not have guessed it, but SAP naturally contains magnesium, potassium, calcium, and dozens of other minerals and antioxidants. In fact, SAP offers more minerals than some branded 'electrolyte' gels. One SAP25 alone provides 40% of your daily manganese, a mineral your body needs to convert carbohydrates into usable energy at the cellular level.",
+          "image": "/src/assets/images/shared/sap-summer-bundle-6.webp",
+          "alt": ""
+        }
+      ]
+    },
+    {
+      "_template": "compare-simple",
+      "id": "compare_simple_b3g1",
+      "_wrapper": {
+        "tag": "section",
+        "id": "shopify-section-template--30072291099011__compare_simple_b3g1",
+        "class": "shopify-section"
+      },
+      "heading": "Most\ngels have 6–15\ningredients.",
+      "headingAccent": "We have 2.",
+      "body": "Most energy gels rely on processed ingredients, gelling agents, preservatives. They're hard to digest and cause spikes and crashes. We stripped it back to what works: Organic Maple Syrup and Himalayan salt. That's it.",
+      "sapTitle": "SAP",
+      "sapImage": "/src/assets/images/shared/table-2-sap.webp",
+      "gelTitle": "GELS",
+      "gelImage": "/src/assets/images/shared/table-3-gel.webp",
+      "rows": [
+        {
+          "label": "NO. INGREDIENTS",
+          "sapValue": "2",
+          "gelValue": "6–15+"
+        },
+        {
+          "label": "INGREDIENTS",
+          "sapValue": "ORGANIC MAPLE +\nHIMALAYAN SALT",
+          "gelValue": "HIGHLY PROCESSED\nGELLING AGENTS, PRESERVATIVES, FLAVOURS & COLOURS"
+        },
+        {
+          "label": "DIGESTIBILITY",
+          "sapValue": "EASY TO DIGEST",
+          "gelValue": "DEPENDS ON TOLERANCE\nTO INGREDIENTS"
+        },
+        {
+          "label": "CARB RATIO",
+          "sapValue": "1:1",
+          "gelValue": "CAN BE 0.8:1 TO 2:1"
+        },
+        {
+          "label": "ENERGY DELIVERY",
+          "sapValue": "QUICK BUT STEADY",
+          "gelValue": "CAN SPIKE AND CRASH"
+        },
+        {
+          "label": "ELECTROLYTES",
+          "sapValue": "YES",
+          "gelValue": "SOMETIMES"
+        },
+        {
+          "label": "TASTE & TEXTURE",
+          "sapValue": "NATURAL",
+          "gelValue": "ARTIFICIAL"
+        }
+      ]
+    },
+    {
+      "_template": "sap-mix-compare",
+      "id": "sap_mix_compare_b3g1",
+      "_wrapper": {
+        "tag": "section",
+        "id": "shopify-section-template--30072291099011__sap_mix_compare_b3g1",
+        "class": "shopify-section"
+      }
+    },
+    {
+      "_template": "electrolytes",
+      "id": "electrolytes_b3g1",
+      "_wrapper": {
+        "tag": "section",
+        "id": "shopify-section-template--30072291099011__electrolytes_b3g1",
+        "class": "shopify-section"
+      }
+    },
+    {
+      "_template": "video-text",
+      "id": "video_text_b3g1",
+      "_wrapper": {
+        "tag": "section",
+        "id": "shopify-section-template--30072291099011__video_text_b3g1",
+        "class": "shopify-section"
+      },
+      "video": "/src/assets/videos/shared/hero-loop.webm",
+      "poster": "/src/assets/images/posters/shared/hero-loop.webp",
+      "label": "SAP FAMILY",
+      "heading": "Different use cases.\nSame mission."
+    },
+    {
+      "_template": "field-tested",
+      "id": "review_section_b3g1",
+      "_wrapper": {
+        "tag": "section",
+        "id": "shopify-section-template--30072291099011__review_section_b3g1",
+        "class": "shopify-section"
+      },
+      "sectionId": "template--30072291099011__review_section_b3g1",
+      "eyebrow": "",
+      "heading": "From runners.\nFor everyone.",
+      "source": "ON JUNIP",
+      "readAllLabel": "READ ALL REVIEWS",
+      "useJunip": "true",
+      "reviewFilter": "five_star",
+      "onlyVerified": "true",
+      "shopifyProductId": "15349050868099",
+      "reviews": [],
+      "slides": [
+        {
+          "type": "image",
+          "image": "/src/assets/images/shared/cherelle-clarke.webp",
+          "quote": "\"every mile starts with SAP\"",
+          "attribution": "Cherelle Clarke\n@cherelle_clarke\nRunner",
+          "alt": ""
+        },
+        {
+          "type": "image",
+          "image": "/src/assets/images/shared/george-grassly.webp",
+          "quote": "”SAP helps me fuel on the days I don’t want to fuel”",
+          "attribution": "George Grassly \n@george.grassly\nRunner, 2:12 Marathon",
+          "alt": ""
+        },
+        {
+          "type": "image",
+          "image": "/src/assets/images/shared/martha.webp",
+          "quote": "”SAP is the only fuel I’ll ever use!!”",
+          "attribution": "Martha Walsh \n@marthaawalsh",
+          "alt": ""
+        },
+        {
+          "type": "image",
+          "image": "/src/assets/images/shared/henry-goodfellow.webp",
+          "quote": "“SAP over anything”",
+          "attribution": "Henry Goodfellow\n@henrygdfllw\nCyclist & Triathlon",
+          "alt": ""
+        },
+        {
+          "type": "image",
+          "image": "/src/assets/images/shared/inca-p.webp",
+          "quote": "\"the only fuel that actually works for me throughout my training”",
+          "attribution": "Inca Padfield\n@incapadfield\nRunner, 2:42 debut marathon",
+          "alt": ""
+        },
+        {
+          "type": "image",
+          "image": "/src/assets/images/shared/jay-blu-option-1.webp",
+          "quote": "\"SAP isn’t just nutrition it’s a lifestyle\"",
+          "attribution": "Jay Blu \n@jayblutri_\nRunner, Sub 3",
+          "alt": ""
+        },
+        {
+          "type": "image",
+          "image": "/src/assets/images/shared/ben-rouse.webp",
+          "quote": "\"Fuel I actually crave\"",
+          "attribution": "Ben Rouse\n@benrousee\nRunner, 1:11 half",
+          "alt": ""
+        },
+        {
+          "type": "image",
+          "image": "/src/assets/images/shared/freeman.webp",
+          "quote": "“SAP is my go to. Gels should be easy to consume and give you the energy you need. SAP does that and some”",
+          "attribution": "Freeman Williams \n@freemedou_\nRunner, 15:56 5k",
+          "alt": ""
+        },
+        {
+          "type": "image",
+          "image": "/src/assets/images/shared/georgia-burdock.webp",
+          "quote": "\"Sap because good fuel doesn’t need a long ingredient list\"",
+          "attribution": "Georgia Burdock \n@georgiaburdock\nRunner",
+          "alt": ""
+        },
+        {
+          "type": "image",
+          "image": "/src/assets/images/shared/sean-willimas.webp",
+          "quote": "\"I love how versatile SAP is - whether it’s a crit, tri, or 4 hour gravel race\"",
+          "attribution": "Sean Williams\n@seanwilliams_____\nCyclist & Triathlete",
+          "alt": ""
+        },
+        {
+          "type": "image",
+          "image": "/src/assets/images/shared/majken-2.webp",
+          "quote": "\"I thought feeling good during a marathon wasn’t an option, until i tried SAP\"",
+          "attribution": "Majken Skärvad\n@majkenskarvad\nRunner",
+          "alt": ""
+        },
+        {
+          "type": "image",
+          "image": "/src/assets/images/shared/caleb.webp",
+          "quote": "“SAP comes in. You can’t TAP out”",
+          "attribution": "Caleb Mpoy \n@caleb.mpoyy\nRunner",
+          "alt": ""
+        },
+        {
+          "type": "image",
+          "image": "/src/assets/images/shared/saschas.webp",
+          "quote": "“Big miles demand good fuel, and sap kept me feeling strong & my gut steady across my last two six hour marathons”",
+          "attribution": "Sasha Dior \n@tigersash\nrunner",
+          "alt": ""
+        },
+        {
+          "type": "image",
+          "image": "/src/assets/images/shared/william.webp",
+          "quote": "“Only used SAP and it was the first ultra race where I never cramped”",
+          "attribution": "William Hagalid\n@william.hagalid\nUltra Runner, 2nd Place UltraX wales",
+          "alt": ""
+        }
+      ]
+    },
+    {
+      "_template": "blurred",
+      "id": "blurred_b3g1",
+      "_wrapper": {
+        "tag": "section",
+        "id": "shopify-section-template--30072291099011__blurred_b3g1",
+        "class": "shopify-section"
+      },
+      "imageUrl": "/src/assets/images/posters/products/_shared/blurred_b3g1.webp"
+    },
+    {
+      "_template": "how-to-use",
+      "id": "how_to_use_b3g1",
+      "_wrapper": {
+        "tag": "section",
+        "id": "shopify-section-template--30072291099011__how_to_use_b3g1",
+        "class": "shopify-section"
+      },
+      "title": "HOW TO ENJOY",
+      "steps": [
+        {
+          "label": "PRE",
+          "image": "/src/assets/images/products/b3g1-bundle/howto-1.webp",
+          "caption": "TAKE 0-20 MIN\nBEFORE TRAINING OR RACE"
+        },
+        {
+          "label": "DURING",
+          "image": "/src/assets/images/products/b3g1-bundle/dsc09666.webp",
+          "caption": "TAKE EVERY 20-30 MIN\nDURING TRAINING DEPENDING ON INTENSITY"
+        },
+        {
+          "label": "POST",
+          "image": "/src/assets/images/products/b3g1-bundle/r0006420.webp",
+          "caption": "ENJOY AS IS\nOR DRIZZLE ON YOUR FOOD"
+        }
+      ]
+    },
+    {
+      "_template": "faq-section",
+      "id": "faq_section_b3g1",
+      "_wrapper": {
+        "tag": "section",
+        "id": "shopify-section-template--30072291099011__faq_section_b3g1",
+        "class": "shopify-section"
+      },
+      "heading": "FAQ",
+      "questions": [
+        {
+          "_id": 1,
+          "question": "What is the ingredient list?",
+          "answer": {
+            "type": "root",
+            "children": [
+              {
+                "type": "paragraph",
+                "children": [
+                  {
+                    "type": "text",
+                    "value": "Organic class A maple from Canada.\nHimalayan Pink salt."
+                  }
+                ]
+              }
+            ]
+          },
+          "center": false
+        },
+        {
+          "_id": 2,
+          "question": "Why Maple?",
+          "answer": {
+            "type": "root",
+            "children": [
+              {
+                "type": "paragraph",
+                "children": [
+                  {
+                    "type": "text",
+                    "value": "We looked at all the real-food options and maple checked every box for endurance fuel:"
+                  }
+                ]
+              },
+              {
+                "type": "list",
+                "listType": "unordered",
+                "children": [
+                  {
+                    "type": "list-item",
+                    "children": [
+                      {
+                        "type": "text",
+                        "value": "Digestibility - easy to digest by everyone"
+                      }
+                    ]
+                  },
+                  {
+                    "type": "list-item",
+                    "children": [
+                      {
+                        "type": "text",
+                        "value": "Carb ratio - balanced (1:1)"
+                      }
+                    ]
+                  },
+                  {
+                    "type": "list-item",
+                    "children": [
+                      {
+                        "type": "text",
+                        "value": "Consistency - liquid, smooth, and fibre-free"
+                      }
+                    ]
+                  },
+                  {
+                    "type": "list-item",
+                    "children": [
+                      {
+                        "type": "text",
+                        "value": "Energy curve - quick energy with a sustained release "
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "type": "paragraph",
+                "children": [
+                  {
+                    "type": "text",
+                    "value": "Maple also contains a range of naturally occurring electrolytes, minerals and antioxidants. "
+                  }
+                ]
+              }
+            ]
+          },
+          "center": false
+        },
+        {
+          "_id": 3,
+          "question": "Why did we start \nSAP?",
+          "answer": {
+            "type": "root",
+            "children": [
+              {
+                "type": "paragraph",
+                "children": [
+                  {
+                    "type": "text",
+                    "value": "We were tired of forcing down artificial gels. We wanted a natural but high-performance option so we could fuel our training and feel good doing it."
+                  }
+                ]
+              }
+            ]
+          },
+          "center": false
+        },
+        {
+          "_id": 4,
+          "question": "What are the \nnutrition facts?",
+          "answer": {
+            "type": "root",
+            "children": [
+              {
+                "type": "paragraph",
+                "children": [
+                  {
+                    "type": "text",
+                    "value": "Per SAP25 / SAP 40, there is:\n\n100 / 160 calories\n25g / 40g of carbs\n0g of fat\n0g of protein\n0g of fibre\n152mg / 200mg of sodium\nA variety of other minerals and antioxidants in smaller amounts"
+                  }
+                ]
+              }
+            ]
+          },
+          "center": false
+        },
+        {
+          "_id": 5,
+          "question": "Can I use something \nI would put on \npancakes as fuel?\n",
+          "answer": {
+            "type": "root",
+            "children": [
+              {
+                "type": "paragraph",
+                "children": [
+                  {
+                    "type": "text",
+                    "value": "Yes — real maple syrup is pure, natural fuel. It’s packed with easily absorbed carbohydrates that deliver quick and steady energy, making it perfect for endurance training and not just pancakes."
+                  }
+                ]
+              }
+            ]
+          },
+          "center": false
+        },
+        {
+          "_id": 6,
+          "question": "What is the difference between SAP and artificial gels?",
+          "answer": {
+            "type": "root",
+            "children": [
+              {
+                "type": "paragraph",
+                "children": [
+                  {
+                    "type": "text",
+                    "value": "Both gels and SAP aim to provide quick, easy to digest energy."
+                  }
+                ]
+              },
+              {
+                "type": "paragraph",
+                "children": [
+                  {
+                    "type": "text",
+                    "value": ""
+                  }
+                ]
+              },
+              {
+                "type": "list",
+                "listType": "unordered",
+                "children": [
+                  {
+                    "type": "list-item",
+                    "children": [
+                      {
+                        "type": "text",
+                        "value": "Gels use carbs made in a lab (maltodextrin + fructose) to provide you with energy. Water, gelling agents, thickeners, preservatives, digestive helpers, flavours… are then added to create a ‘gel’ that is suppose to be easy-to-digest."
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "type": "paragraph",
+                "children": [
+                  {
+                    "type": "text",
+                    "value": ""
+                  }
+                ]
+              },
+              {
+                "type": "list",
+                "listType": "unordered",
+                "children": [
+                  {
+                    "type": "list-item",
+                    "children": [
+                      {
+                        "type": "text",
+                        "value": "SAP uses real food (Maple and himalayan salt) to provide you with quick energy that is naturally easy to digest and needs nothing more to get the same benefits."
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          "center": false
+        },
+        {
+          "_id": 7,
+          "question": "How do \nI use SAP?",
+          "answer": {
+            "type": "root",
+            "children": [
+              {
+                "type": "paragraph",
+                "children": [
+                  {
+                    "type": "text",
+                    "value": "SAP is versatile "
+                  }
+                ]
+              },
+              {
+                "type": "paragraph",
+                "children": [
+                  {
+                    "type": "text",
+                    "value": "Before workouts:",
+                    "bold": true
+                  },
+                  {
+                    "type": "text",
+                    "value": " for quick energy in the morning or before your after session.\n"
+                  },
+                  {
+                    "type": "text",
+                    "value": "During workouts:",
+                    "bold": true
+                  },
+                  {
+                    "type": "text",
+                    "value": " every 15-30 minutes depending on intensity. \n"
+                  },
+                  {
+                    "type": "text",
+                    "value": "After workouts:",
+                    "bold": true
+                  },
+                  {
+                    "type": "text",
+                    "value": " to refuel and kickstart recovery.\n"
+                  },
+                  {
+                    "type": "text",
+                    "value": "Solo: ",
+                    "bold": true
+                  },
+                  {
+                    "type": "text",
+                    "value": "enjoy SAP as is. \n"
+                  },
+                  {
+                    "type": "text",
+                    "value": "On food: ",
+                    "bold": true
+                  },
+                  {
+                    "type": "text",
+                    "value": "drizzle SAP on your pre workout fuel like toast and post workout sweet treats.  \n"
+                  },
+                  {
+                    "type": "text",
+                    "value": "In coffee:",
+                    "bold": true
+                  },
+                  {
+                    "type": "text",
+                    "value": " rocket fuel. "
+                  }
+                ]
+              }
+            ]
+          },
+          "center": false
+        },
+        {
+          "_id": 8,
+          "question": "Where can I find information about shipping & delivery, returns, refunds and cancellations?",
+          "answer": {
+            "type": "root",
+            "children": [
+              {
+                "type": "paragraph",
+                "children": [
+                  {
+                    "type": "text",
+                    "value": "Visit our helpcentre "
+                  },
+                  {
+                    "url": "https://sapgoodenergy-vbtil2uv3u0.gorgias.help/",
+                    "target": "_blank",
+                    "type": "link",
+                    "children": [
+                      {
+                        "type": "text",
+                        "value": "HERE"
+                      }
+                    ]
+                  },
+                  {
+                    "type": "text",
+                    "value": ""
+                  }
+                ]
+              }
+            ]
+          },
+          "center": false
+        },
+        {
+          "_id": 9,
+          "question": "What are the benefits of being a subscriber?",
+          "answer": {
+            "type": "root",
+            "children": [
+              {
+                "type": "paragraph",
+                "children": [
+                  {
+                    "type": "text",
+                    "value": "Being a subscriber is a smart move... you will receive a sweet discount, be rewarded with free SAP merch and get free UK shipping."
+                  }
+                ]
+              }
+            ]
+          },
+          "center": false
+        },
+        {
+          "_id": 10,
+          "question": "Where is SAP stocked?",
+          "answer": {
+            "type": "root",
+            "children": [
+              {
+                "type": "paragraph",
+                "children": [
+                  {
+                    "type": "text",
+                    "value": "London: RunLimited, Knees Up, Progress Running, Battersea Track, Clubhouse, Caffeine Department, OVEROVER\n\nDundee: MANA\n\nEdinburgh: Interval Running\n\nAustralia: Pace Athletics, Aid Station\n\nSouth Africa: OSCS Clubhouse\n\nOnline: Healf"
+                  }
+                ]
+              }
+            ]
+          },
+          "center": false
+        }
+      ],
+      "linkText": "SEE ALL QUESTIONS",
+      "linkUrl": "/pages/faq"
+    }
+  ]
+}

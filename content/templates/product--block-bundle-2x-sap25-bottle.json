@@ -1,0 +1,667 @@
+{
+  "page": "product--block-bundle-2x-sap25-bottle",
+  "route": "/products/block-bundle-2x-sap25-bottle",
+  "source": "products/block-bundle-2x-sap25-bottle.html",
+  "sections": [
+    {
+      "_template": "wordmark-hero",
+      "id": "hero_react_ejbBUC",
+      "_wrapper": {
+        "tag": "section",
+        "id": "shopify-section-template--30031510602115__hero_react_ejbBUC",
+        "class": "shopify-section"
+      },
+      "wordmarkLink": true
+    },
+    {
+      "_template": "main-product",
+      "id": "main",
+      "_wrapper": {
+        "tag": "div",
+        "id": "shopify-section-template--30031510602115__main",
+        "class": "shopify-section"
+      }
+    },
+    {
+      "_template": "field-tested",
+      "id": "field_tested_4BXVdr",
+      "_wrapper": {
+        "tag": "section",
+        "id": "shopify-section-template--30031510602115__field_tested_4BXVdr",
+        "class": "shopify-section"
+      },
+      "sectionId": "template--30031510602115__field_tested_4BXVdr",
+      "eyebrow": "",
+      "heading": "",
+      "source": "ON JUNIP",
+      "readAllLabel": "READ ALL REVIEWS",
+      "useJunip": "true",
+      "reviewFilter": "five_star",
+      "onlyVerified": "true",
+      "shopifyProductId": "15349050868099",
+      "reviews": [
+        {
+          "title": "Best on the market!!!",
+          "text": "\"I've never got on with standard gels — hard to take and full of things I'd rather avoid. SAP was a game changer on marathon day. Natural, easy to use, sustained energy to the finish. Didn't hit the wall once. 10/10.\"",
+          "author": "Rosie P",
+          "verifiedLabel": "VERIFIED"
+        },
+        {
+          "title": "GAME CHANGER",
+          "text": "\"I've never got on with standard gels — hard to take and full of things I'd rather avoid. SAP was a game changer on marathon day. Natural, easy to use, sustained energy to the finish. Didn't hit the wall once. 10/10.\"",
+          "author": "Rosie P",
+          "verifiedLabel": "VERIFIED"
+        },
+        {
+          "title": "Honestly the best",
+          "text": "\"I've never got on with standard gels — hard to take and full of things I'd rather avoid. SAP was a game changer on marathon day. Natural, easy to use, sustained energy to the finish. Didn't hit the wall once. 10/10.\"",
+          "author": "Rosie P",
+          "verifiedLabel": "VERIFIED"
+        },
+        {
+          "title": "Crème de la crème",
+          "text": "\"I've never got on with standard gels — hard to take and full of things I'd rather avoid. SAP was a game changer on marathon day. Natural, easy to use, sustained energy to the finish. Didn't hit the wall once. 10/10.\"",
+          "author": "Rosie P",
+          "verifiedLabel": "VERIFIED"
+        },
+        {
+          "title": "Finally a gel that doesn't make me feel sick",
+          "text": "\"Used it for my marathon and felt great the whole way. No stomach issues, no crash — just smooth energy from start to finish.\"",
+          "author": "Rosie P",
+          "verifiedLabel": "VERIFIED"
+        },
+        {
+          "title": "Best on the market!!!",
+          "text": "\"I've never got on with standard gels — hard to take and full of things I'd rather avoid. SAP was a game changer on marathon day. Natural, easy to use, sustained energy to the finish. Didn't hit the wall once. 10/10.\"",
+          "author": "Rosie P",
+          "verifiedLabel": "VERIFIED"
+        }
+      ],
+      "slides": []
+    },
+    {
+      "_template": "image-slider",
+      "id": "image_slider_yUfwkA",
+      "_wrapper": {
+        "tag": "section",
+        "id": "shopify-section-template--30031510602115__image_slider_yUfwkA",
+        "class": "shopify-section"
+      },
+      "name": "Image Slider",
+      "slides": [
+        {
+          "type": "image",
+          "image": "/src/assets/images/shared/cherelle-clarke.webp",
+          "quote": "\"every mile starts with SAP\"",
+          "attribution": "Cherelle Clarke\n@cherelle_clarke\nRunner",
+          "alt": ""
+        },
+        {
+          "type": "image",
+          "image": "/src/assets/images/shared/george-grassly.webp",
+          "quote": "”SAP helps me fuel on the days I don’t want to fuel”",
+          "attribution": "George Grassly \n@george.grassly\nRunner, 2:12 Marathon",
+          "alt": ""
+        },
+        {
+          "type": "image",
+          "image": "/src/assets/images/shared/martha.webp",
+          "quote": "”SAP is the only fuel I’ll ever use!!”",
+          "attribution": "Martha Walsh \n@marthaawalsh",
+          "alt": ""
+        },
+        {
+          "type": "image",
+          "image": "/src/assets/images/shared/henry-goodfellow.webp",
+          "quote": "“SAP over anything”",
+          "attribution": "Henry Goodfellow\n@henrygdfllw\nCyclist & Triathlon",
+          "alt": ""
+        },
+        {
+          "type": "image",
+          "image": "/src/assets/images/shared/inca-p.webp",
+          "quote": "\"the only fuel that actually works for me throughout my training”",
+          "attribution": "Inca Padfield\n@incapadfield\nRunner, 2:42 debut marathon",
+          "alt": ""
+        },
+        {
+          "type": "image",
+          "image": "/src/assets/images/shared/jay-blu-option-1.webp",
+          "quote": "\"SAP isn’t just nutrition it’s a lifestyle\"",
+          "attribution": "Jay Blu \n@jayblutri_\nRunner, Sub 3",
+          "alt": ""
+        },
+        {
+          "type": "image",
+          "image": "/src/assets/images/shared/ben-rouse.webp",
+          "quote": "\"Fuel I actually crave\"",
+          "attribution": "Ben Rouse\n@benrousee\nRunner, 1:11 half",
+          "alt": ""
+        },
+        {
+          "type": "image",
+          "image": "/src/assets/images/shared/freeman.webp",
+          "quote": "“SAP is my go to. Gels should be easy to consume and give you the energy you need. SAP does that and some”",
+          "attribution": "Freeman Williams \n@freemedou_\nRunner, 15:56 5k",
+          "alt": ""
+        },
+        {
+          "type": "image",
+          "image": "/src/assets/images/shared/georgia-burdock.webp",
+          "quote": "\"Sap because good fuel doesn’t need a long ingredient list\"",
+          "attribution": "Georgia Burdock \n@georgiaburdock\nRunner",
+          "alt": ""
+        },
+        {
+          "type": "image",
+          "image": "/src/assets/images/shared/sean-willimas.webp",
+          "quote": "\"I love how versatile SAP is - whether it’s a crit, tri, or 4 hour gravel race\"",
+          "attribution": "Sean Williams\n@seanwilliams_____\nCyclist & Triathlete",
+          "alt": ""
+        },
+        {
+          "type": "image",
+          "image": "/src/assets/images/shared/majken-2.webp",
+          "quote": "\"I thought feeling good during a marathon wasn’t an option, until i tried SAP\"",
+          "attribution": "Majken Skärvad\n@majkenskarvad\nRunner",
+          "alt": ""
+        },
+        {
+          "type": "image",
+          "image": "/src/assets/images/shared/caleb.webp",
+          "quote": "“SAP comes in. You can’t TAP out”",
+          "attribution": "Caleb Mpoy \n@caleb.mpoyy\nRunner",
+          "alt": ""
+        },
+        {
+          "type": "image",
+          "image": "/src/assets/images/shared/saschas.webp",
+          "quote": "“Big miles demand good fuel, and sap kept me feeling strong & my gut steady across my last two six hour marathons”",
+          "attribution": "Sasha Dior \n@tigersash\nrunner",
+          "alt": ""
+        },
+        {
+          "type": "image",
+          "image": "/src/assets/images/shared/william.webp",
+          "quote": "“Only used SAP and it was the first ultra race where I never cramped”",
+          "attribution": "William Hagalid\n@william.hagalid\nUltra Runner, 2nd Place UltraX wales",
+          "alt": ""
+        }
+      ]
+    },
+    {
+      "_template": "the-case",
+      "id": "the_case_RjPBhk",
+      "_wrapper": {
+        "tag": "section",
+        "id": "shopify-section-template--30031510602115__the_case_RjPBhk",
+        "class": "shopify-section"
+      },
+      "eyebrow": "",
+      "heading": "Everything you need. \nNothing you don’t.",
+      "subheadline": "Gels: 6-15+ processed ingredients.",
+      "subheadlineAccent": "SAP: 2 real ones.",
+      "body": "",
+      "sapColumnTitle": "SAP",
+      "typicalColumnTitle": "TYPICAL GEL",
+      "rows": [
+        {
+          "label": "INGREDIENTS",
+          "sapValue": "2",
+          "typicalValue": "6–15+"
+        },
+        {
+          "label": "CARB RATIO",
+          "sapValue": "1:1 FOR OPTIMAL UPTAKE",
+          "typicalValue": "VARIABLE"
+        },
+        {
+          "label": "TASTE & CONSISTENCY",
+          "sapValue": "REAL FOOD \nSMOOTH",
+          "typicalValue": "ARTIFICAL \nLINGERING"
+        },
+        {
+          "label": "INGREDIENTS",
+          "sapValue": "2 NATURAL INGREDIENTS",
+          "typicalValue": "6–15+ PROCESSED INGREDIENTS"
+        },
+        {
+          "label": "ELECTROLYTES",
+          "sapValue": "YES\nSODIUM, MAGNESIUM, POTASSIUM,\nCALCIUM, MAGANESE",
+          "typicalValue": "SOMETIMES"
+        },
+        {
+          "label": "DIET FRIENDLY",
+          "sapValue": "VEGAN, IBS, CHRONS, FODMAP",
+          "typicalValue": "SOMETIMES"
+        }
+      ]
+    },
+    {
+      "_template": "the-recipe",
+      "id": "the_recipe_Yjndzk",
+      "_wrapper": {
+        "tag": "section",
+        "id": "shopify-section-template--30031510602115__the_recipe_Yjndzk",
+        "class": "shopify-section"
+      },
+      "title": "Goodbye Gels.\nHello SAP.",
+      "mediaType": "video",
+      "imageUrl": "/src/assets/images/shared/why-we-built-sap-02.webp",
+      "videoUrl": "/src/assets/videos/products/block-bundle-2x-sap25-bottle/the-recipe.webm",
+      "mediaTextColor": "white",
+      "cards": [
+        {
+          "title": "ORGANIC CLASS A\nCANADIAN MAPLE",
+          "description": "",
+          "benefits": [
+            "1:1 carb ratio",
+            "Lower glycemic index - steady without the crash",
+            "Actually very easy to digest",
+            "SMOOTH CONSISTENCY AND NEUTRAL TASTE",
+            "Rich in MINERALS AND ANTIOXIDANTS",
+            "The Maple used is selected for taste and consistency to be used over long efforts"
+          ]
+        },
+        {
+          "title": "HIMALAYAN\nSALT",
+          "description": "",
+          "benefits": [
+            "Natural sodium to replace what you sweat out",
+            "prevent cramps during long efforts",
+            "Supports hydration and fluid balance",
+            "152mg or 200mg per SAP"
+          ]
+        }
+      ]
+    },
+    {
+      "_template": "why-we-built-sap",
+      "id": "why_we_built_sap_DC9fX4",
+      "_wrapper": {
+        "tag": "section",
+        "id": "shopify-section-template--30031510602115__why_we_built_sap_DC9fX4",
+        "class": "shopify-section"
+      },
+      "sectionLabel": "",
+      "headlineLine1": "FROM RUNNERS,",
+      "headlineLine2": "FOR RUNNERS",
+      "chapters": [
+        {
+          "chapterLabel": "",
+          "title": "THE PROBLEM",
+          "body": "SAP STARTED BECAUSE WE HAD A PROBLEM: WE LOVE TO TRAIN AND KNOW HOW IMPORTANT FUELLING IS... BUT WE WERE TIRED OF FORCING DOWN GELS especially in our daily training",
+          "image": "/src/assets/images/shared/story-2-trash.webp",
+          "imageSrcset": null,
+          "imagePosition": "left",
+          "imageRadius": 18
+        },
+        {
+          "chapterLabel": "",
+          "title": "THE TEST",
+          "body": "We TRIED natural fuel sources - bananaes, honey, dates. They weren't gross, but left us feeling messy, inconvenient and heavy.\nUntil we tested maple. \n\nWe did 90g carbs/hr across multiple sessions and felt amazing during and after.",
+          "image": "/src/assets/images/shared/why-we-built-sap-02.webp",
+          "imageSrcset": null,
+          "imagePosition": "right",
+          "imageRadius": 18
+        },
+        {
+          "chapterLabel": "",
+          "title": "THE BREAKTHROUGH",
+          "body": "Two ingredients. Organic Class A Canadian maple syrup for steady, easy-to-digest energy. Himalayan salt for natural electrolytes and to prevent cramps. A 1:1 carb ratio that elite gel brands try to replicate in a lab. We got it from a tree.",
+          "image": "/src/assets/images/shared/why-we-built-sap-03.webp",
+          "imageSrcset": null,
+          "imagePosition": "left",
+          "imageRadius": 29
+        },
+        {
+          "chapterLabel": "",
+          "title": "THE GOOD ENERGY",
+          "body": "SAP launched in 2025 and the feedback has been amazing. We love to hear how SAP users find it easier to fuel their sessions and races. Instead of forcing down gels, they actually look forward to it.",
+          "image": "/src/assets/images/products/block-bundle-2x-sap25-bottle/why-we-built-sap-04.webp",
+          "imageSrcset": null,
+          "imagePosition": "right",
+          "imageRadius": 18
+        },
+        {
+          "chapterLabel": "",
+          "title": "THE MISSION",
+          "body": "We want to give endurance athletes fuel that they can feel good using everyday and on race day. For us that means real-food ingredients that give you everything you need and nothing you don't.",
+          "image": "/src/assets/images/products/block-bundle-2x-sap25-bottle/why-we-built-sap-05.webp",
+          "imageSrcset": null,
+          "imagePosition": "left",
+          "imageRadius": 29
+        }
+      ]
+    },
+    {
+      "_template": "faq-section",
+      "id": "faq_section_mjVYRL",
+      "_wrapper": {
+        "tag": "section",
+        "id": "shopify-section-template--30031510602115__faq_section_mjVYRL",
+        "class": "shopify-section"
+      },
+      "heading": "FAQ",
+      "questions": [
+        {
+          "_id": 1,
+          "question": "What is the \ndifference between\nSAP and Gels?",
+          "answer": {
+            "type": "root",
+            "children": [
+              {
+                "type": "paragraph",
+                "children": [
+                  {
+                    "type": "text",
+                    "value": "Both gels and SAP aim to provide quick, easy to digest energy."
+                  }
+                ]
+              },
+              {
+                "type": "list",
+                "listType": "unordered",
+                "children": [
+                  {
+                    "type": "list-item",
+                    "children": [
+                      {
+                        "type": "text",
+                        "value": "Gels use artificial carbs (maltodextrin + fructose powder) to provide you with energy. Water, gelling agents, thickeners, preservatives, digestive helpers, flavours and other ingredients are then added to create a ‘gel’.\n"
+                      }
+                    ]
+                  },
+                  {
+                    "type": "list-item",
+                    "children": [
+                      {
+                        "type": "text",
+                        "value": "SAP uses real food (Maple and Himalayan salt) to provide you with quick energy that is naturally easy to digest and does not need extra ingredients to get the benefits."
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          "center": false
+        },
+        {
+          "_id": 2,
+          "question": "How many SAPs \nshould I use during\nmy workout?",
+          "answer": {
+            "type": "root",
+            "children": [
+              {
+                "type": "paragraph",
+                "children": [
+                  {
+                    "type": "text",
+                    "value": "It depends on how hard you are going and your target carbs / hour. As a general rule of thumb, if you are using SAP25s: "
+                  }
+                ]
+              },
+              {
+                "listType": "unordered",
+                "type": "list",
+                "children": [
+                  {
+                    "type": "list-item",
+                    "children": [
+                      {
+                        "type": "text",
+                        "value": "Races or intense sessions",
+                        "bold": true
+                      },
+                      {
+                        "type": "text",
+                        "value": ": 3 or more SAPs per hour (75–90g carbs)"
+                      }
+                    ]
+                  },
+                  {
+                    "type": "list-item",
+                    "children": [
+                      {
+                        "type": "text",
+                        "value": "Moderate training:",
+                        "bold": true
+                      },
+                      {
+                        "type": "text",
+                        "value": " about 1 every 30 minutes (~50g carbs/hour)"
+                      }
+                    ]
+                  },
+                  {
+                    "type": "list-item",
+                    "children": [
+                      {
+                        "type": "text",
+                        "value": "Easier efforts",
+                        "bold": true
+                      },
+                      {
+                        "type": "text",
+                        "value": ": 1 every 30–60 minutes (25–50g carbs/hour)"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "type": "paragraph",
+                "children": [
+                  {
+                    "type": "text",
+                    "value": "For example, on an easy long run that lasts 75-90 one should aim for 2-3 SAPs throughout the session. This can be split up however feels good. "
+                  }
+                ]
+              },
+              {
+                "type": "paragraph",
+                "children": [
+                  {
+                    "type": "text",
+                    "value": "Upgrade to SAP40 for more carbs to fuel longer and more intense workouts."
+                  }
+                ]
+              }
+            ]
+          },
+          "center": false
+        },
+        {
+          "_id": 3,
+          "question": "Why did we start \nSAP?",
+          "answer": {
+            "type": "root",
+            "children": [
+              {
+                "type": "paragraph",
+                "children": [
+                  {
+                    "type": "text",
+                    "value": "We were tired of forcing down artificial gels. We wanted a natural but high-performance option so we could fuel our training and feel good doing it."
+                  }
+                ]
+              }
+            ]
+          },
+          "center": false
+        },
+        {
+          "_id": 4,
+          "question": "How should\nI use SAP?",
+          "answer": {
+            "type": "root",
+            "children": [
+              {
+                "type": "paragraph",
+                "children": [
+                  {
+                    "type": "text",
+                    "value": "However you want! SAP is versatile. here are some tips:"
+                  }
+                ]
+              },
+              {
+                "type": "list",
+                "listType": "unordered",
+                "children": [
+                  {
+                    "type": "list-item",
+                    "children": [
+                      {
+                        "type": "text",
+                        "value": "Before workout - for quick and easy energy in the morning, in coffee or on food, or after work and before your evening session"
+                      }
+                    ]
+                  },
+                  {
+                    "type": "list-item",
+                    "children": [
+                      {
+                        "type": "text",
+                        "value": "During workouts - see below"
+                      }
+                    ]
+                  },
+                  {
+                    "type": "list-item",
+                    "children": [
+                      {
+                        "type": "text",
+                        "value": "After workouts - enjoy on pastries and kickstart recovery"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          "center": false
+        },
+        {
+          "_id": 5,
+          "question": "Why did you\nadd salt?",
+          "answer": {
+            "type": "root",
+            "children": [
+              {
+                "type": "paragraph",
+                "children": [
+                  {
+                    "type": "text",
+                    "value": "Salt provides sodium. Sodium is crucial for balancing hydration, keeping your muscles working, and stoping cramps. During exercise you loose sodium through sweat. We have added it to support your performance. "
+                  }
+                ]
+              }
+            ]
+          },
+          "center": false
+        },
+        {
+          "_id": 6,
+          "question": "How do \nI use SAP?",
+          "answer": {
+            "type": "root",
+            "children": [
+              {
+                "type": "paragraph",
+                "children": [
+                  {
+                    "type": "text",
+                    "value": "SAP is versatile "
+                  }
+                ]
+              },
+              {
+                "type": "paragraph",
+                "children": [
+                  {
+                    "type": "text",
+                    "value": "Before workouts:",
+                    "bold": true
+                  },
+                  {
+                    "type": "text",
+                    "value": " for quick energy in the morning or before your after session.\n"
+                  },
+                  {
+                    "type": "text",
+                    "value": "During workouts:",
+                    "bold": true
+                  },
+                  {
+                    "type": "text",
+                    "value": " every 15-30 minutes depending on intensity. \n"
+                  },
+                  {
+                    "type": "text",
+                    "value": "After workouts:",
+                    "bold": true
+                  },
+                  {
+                    "type": "text",
+                    "value": " to refuel and kickstart recovery.\n"
+                  },
+                  {
+                    "type": "text",
+                    "value": "Solo: ",
+                    "bold": true
+                  },
+                  {
+                    "type": "text",
+                    "value": "enjoy SAP as is. \n"
+                  },
+                  {
+                    "type": "text",
+                    "value": "On food: ",
+                    "bold": true
+                  },
+                  {
+                    "type": "text",
+                    "value": "drizzle SAP on your pre workout fuel like toast and post workout sweet treats.  \n"
+                  },
+                  {
+                    "type": "text",
+                    "value": "In coffee:",
+                    "bold": true
+                  },
+                  {
+                    "type": "text",
+                    "value": " rocket fuel. "
+                  }
+                ]
+              }
+            ]
+          },
+          "center": false
+        },
+        {
+          "_id": 7,
+          "question": "What are the \nnutrition facts?",
+          "answer": {
+            "type": "root",
+            "children": [
+              {
+                "type": "paragraph",
+                "children": [
+                  {
+                    "type": "text",
+                    "value": "Per SAP25 / SAP 40, there is:\n\n100 / 160 calories\n25g / 40g of carbs\n0g of fat\n0g of protein\n0g of fibre\n152mg / 200mg of sodium\nA variety of other minerals and antioxidants in smaller amounts"
+                  }
+                ]
+              }
+            ]
+          },
+          "center": false
+        }
+      ],
+      "linkText": "SEE ALL QUESTIONS",
+      "linkUrl": "/pages/faq"
+    }
+  ]
+}

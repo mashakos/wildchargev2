@@ -1,0 +1,11 @@
+{
+  "code": "HR",
+  "name": "Croatia",
+  "currency": "EUR",
+  "symbol": "€",
+  "locale": "en-HR",
+  "fxFromGBP": 1.17,
+  "fxSource": "dummy",
+  "isDefault": false,
+  "enabled": true
+}

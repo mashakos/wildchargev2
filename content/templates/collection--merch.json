@@ -1,0 +1,81 @@
+{
+  "page": "collection--merch",
+  "route": "/collections/merch",
+  "source": "collections/merch.html",
+  "sections": [
+    {
+      "_template": "wordmark-hero",
+      "id": "hero_react_collection",
+      "_wrapper": {
+        "tag": "section",
+        "id": "shopify-section-template--26995643613571__hero_react_collection",
+        "class": "shopify-section"
+      },
+      "wordmarkLink": true
+    },
+    {
+      "_template": "collection-page",
+      "id": "main",
+      "_wrapper": {
+        "tag": "div",
+        "id": "shopify-section-template--26995643613571__main",
+        "class": "shopify-section"
+      },
+      "heading": "MERCH",
+      "menuLabel": "Shop collections",
+      "menu": [
+        {
+          "label": "Fuel",
+          "href": "/collections/fuel",
+          "active": false
+        },
+        {
+          "label": "Merch",
+          "href": null,
+          "active": true
+        }
+      ],
+      "cards": [
+        {
+          "handle": "womens-aw26-race-kit-vest-socks",
+          "isBundle": false,
+          "image": "/src/assets/images/shared/0g7a55251.webp",
+          "imageAlt": "",
+          "tag": "",
+          "title": "WOMENS AW26 RACE KIT - VEST & SOCKS",
+          "details": "",
+          "priceUnit": "",
+          "unitCount": 1,
+          "priceStyle": "footer",
+          "imageStyle": "object-fit: cover; width: 100%; height: 100%;"
+        },
+        {
+          "handle": "mens-aw26-race-kit-vest-socks",
+          "isBundle": false,
+          "image": "/src/assets/images/shared/0g7a57231.webp",
+          "imageAlt": "",
+          "tag": "",
+          "title": "MENS AW26 RACE KIT - VEST & SOCKS",
+          "details": "",
+          "priceUnit": "",
+          "unitCount": 1,
+          "priceStyle": "footer",
+          "imageStyle": "object-fit: cover; width: 100%; height: 100%;"
+        },
+        {
+          "handle": "cycling-bottles",
+          "isBundle": false,
+          "image": "/src/assets/images/shared/sapbideontransparent1.webp",
+          "imageAlt": "",
+          "tag": "",
+          "title": "CYCLING BOTTLES",
+          "details": "",
+          "priceUnit": "",
+          "unitCount": 1,
+          "priceStyle": "footer",
+          "imageStyle": "object-fit: cover; width: 100%; height: 100%;"
+        }
+      ]
+    }
+  ]
+}

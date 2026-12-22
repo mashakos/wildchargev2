@@ -1,0 +1,11 @@
+{
+  "code": "TR",
+  "name": "Türkiye",
+  "currency": "GBP",
+  "symbol": "£",
+  "locale": "en-TR",
+  "fxFromGBP": 1,
+  "fxSource": "dummy",
+  "isDefault": false,
+  "enabled": true
+}

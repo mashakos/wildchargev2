@@ -1,0 +1,37 @@
+---
+// Ported 1:1 from the mirror (b3g1-bundle.html [id="shopify-section-how_to_use_b3g1"]). Markup/classes are the mirror's; text and media come from the section props.
+import PImg from '../../port/PImg.astro';
+import type { SectionProps } from '../../../lib/port/types';
+type Props = SectionProps<any>;
+const { section } = Astro.props as Props;
+---
+<section id={`how-to-use-${section.id}`} class="how-to-use">
+ <div data-island="how-to-use">
+  <section id="how" class="py-[120px] font-sans">
+   <div class="mx-auto max-w-[1182px] px-4"><h2
+       class="mb-[72px] md:mb-[100px] text-center text-[28px] leading-[28px] md:text-[30px] md:leading-[31px] text-[#C0C0C0] uppercase tracking-[-1.2px]">{section.title}</h2>
+    <div class="hidden md:grid grid-cols-3 gap-6">{section.steps.map((item: any, i: number) => (
+        <div>
+         <div class="text-center text-[17px] text-[#C0C0C0] tracking-[-0.8px] uppercase mb-3">{item.label}</div>
+         <div class="relative aspect-446/595 w-full rounded-[18px] overflow-hidden">
+          <PImg src={item.image} alt={item.label} class="absolute inset-0 w-full h-full object-cover"/>
+          <div class="absolute bottom-[38px] inset-x-0 text-center"><p
+              class="font-brand uppercase text-[16px] leading-[18px] text-sap-white px-3 whitespace-pre-line">{item.caption}</p>
+          </div>
+         </div>
+        </div>))}</div>
+    <div
+        class="md:hidden -mx-4 px-[42px] flex gap-4 overflow-x-auto no-scrollbar snap-x snap-mandatory pb-2">{section.steps.map((item: any, i: number) => (
+        <div class="relative min-w-[90%] snap-center">
+         <div class="text-center text-[17px] text-[#C0C0C0] tracking-[-0.8px] uppercase mb-2">{item.label}</div>
+         <div class="relative aspect-446/595 w-full rounded-[18px] overflow-hidden">
+          <PImg src={item.image} alt={item.label} class="absolute inset-0 w-full h-full object-cover"/>
+          <div class="absolute bottom-[38px] inset-x-0 text-center"><p
+              class="font-brand uppercase text-[13px] sm:text-[16px] leading-[13px] sm:leading-[18px] text-sap-white px-[30px] whitespace-pre-line">{item.caption}</p>
+          </div>
+         </div>
+        </div>))}</div>
+   </div>
+  </section>
+ </div>
+</section>

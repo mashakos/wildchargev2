@@ -1,0 +1,11 @@
+{
+  "code": "RO",
+  "name": "Romania",
+  "currency": "RON",
+  "symbol": "Lei",
+  "locale": "en-RO",
+  "fxFromGBP": 5.82,
+  "fxSource": "dummy",
+  "isDefault": false,
+  "enabled": true
+}

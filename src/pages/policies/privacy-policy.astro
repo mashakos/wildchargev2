@@ -1,0 +1,21 @@
+---
+// Privacy policy: markdown from content/policies/privacy-policy.md inside the theme's `.shopify-policy__*` wrapper.
+import { getEntry, render } from 'astro:content';
+import BaseLayout from '../../layouts/BaseLayout.astro';
+
+const entry = (await getEntry('policies', 'privacy-policy'))!;
+const { Content } = await render(entry);
+---
+
+<BaseLayout title={entry.data.seo.title} description={entry.data.seo.description} template="page">
+  <div class="shopify-policy__container">
+    <div class="shopify-policy__title">
+      <h1>{entry.data.title}</h1>
+    </div>
+    <div class="shopify-policy__body">
+      <div class="rte">
+        <div><Content /></div>
+      </div>
+    </div>
+  </div>
+</BaseLayout>

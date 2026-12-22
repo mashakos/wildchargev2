@@ -1,0 +1,29 @@
+---
+// Page templates (why-wildcharge, magic-of-maple, faq, restock, data-sharing-opt-out): content/templates/page--<slug>.json.
+import type { GetStaticPaths } from 'astro';
+import { getCollection } from 'astro:content';
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import SectionRenderer from '../../components/sections/SectionRenderer.astro';
+import type { SectionData } from '../../lib/port/types';
+
+const TITLES: Record<string, { title: string; description: string }> = {
+  'why-sap': { title: 'Why SAP', description: 'Why SAP: two ingredients, natural maple energy, built by runners who hated gels.' },
+  'magic-of-maple': { title: 'Magic of Maple', description: 'The science behind maple syrup as endurance fuel: glycaemic index, minerals and digestion.' },
+  faq: { title: 'FAQ', description: 'Answers about SAP ingredients, use, shipping and orders.' },
+  restock: { title: 'Restock', description: 'Join the SAP restock list and be first to know when we are back.' },
+  'data-sharing-opt-out': { title: 'Your Privacy Choices', description: 'Manage how your data is shared.' },
+};
+
+export const getStaticPaths = (async () => {
+  const templates = (await getCollection('templates')).filter((t) => t.id.startsWith('page--'));
+  return templates.map((t) => ({ params: { slug: t.id.replace('page--', '') }, props: { key: t.id, sections: t.data.sections as SectionData[] } }));
+}) satisfies GetStaticPaths;
+
+const { key, sections } = Astro.props;
+const slug = Astro.params.slug!;
+const meta = TITLES[slug] ?? { title: slug, description: '' };
+---
+
+<BaseLayout title={meta.title} description={meta.description} template="page" noindex={slug === 'data-sharing-opt-out'}>
+  <SectionRenderer sections={sections} page={{ key, route: `/pages/${slug}`, kind: 'page' }} />
+</BaseLayout>

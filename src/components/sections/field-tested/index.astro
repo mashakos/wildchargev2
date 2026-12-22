@@ -1,0 +1,190 @@
+---
+// Mirror: island `field-tested` ("From runners. For everyone."): an infinite drag/scroll-snap testimonial slider, the
+// Junip rating summary row and the "Customer reviews" overlay.
+// Junip is not loaded: the rating row comes from the extracted aggregate (content/reviews/*.json, static HTML),
+// review cards render only if bodies exist in the data (the crawl captured none), and the overlay is a vanilla modal.
+// TODO(junip): re-enable the live widget (<span class="junip-product-review">) when a Junip store is connected.
+import { getEntry } from 'astro:content';
+import PImg from '../../port/PImg.astro';
+import PVideo from '../../port/PVideo.astro';
+import type { SectionProps } from '../../../lib/port/types';
+
+interface Slide { type: 'image' | 'video'; image?: string; video?: string; poster?: string; quote?: string; attribution?: string; alt?: string }
+interface Review { title?: string; text?: string; author?: string; verifiedLabel?: string; rating?: number }
+const { section: s } = Astro.props as SectionProps<{
+  sectionId: string; eyebrow?: string; heading?: string; source?: string; readAllLabel?: string; review?: string; reviews: Review[]; slides: Slide[];
+}>;
+const summary = s.review ? (await getEntry('reviews', s.review))?.data : undefined;
+const sectionId = s.sectionId.replace(/template--\d+__/, '');
+const hasSlides = s.slides.length > 0;
+const reviews = s.reviews.filter((r) => r.title || r.text || r.author).slice(0, 6);
+const slides = [...s.slides, ...s.slides, ...s.slides]; // 3 copies: the slider loops by jumping between copies
+const name = s.heading || 'Reviews';
+const star = 'M 7 0.8 L 8.82 5.05 L 13.43 5.42 L 9.92 8.41 L 10.99 12.91 L 7 10.56 L 3.01 12.91 L 4.08 8.41 L 0.57 5.42 L 5.18 5.05 Z';
+const rating = summary ? String(summary.ratingValue) : '';
+const count = summary ? `${summary.ratingCount} REVIEWS` : '';
+---
+<section id={`field-tested-${sectionId}`} class="field-tested">
+  <div data-island="field-tested" data-section-id={sectionId}>
+    <section class="w-full overflow-x-clip bg-white">
+      <div class="mx-auto flex w-full min-w-0 max-w-[1440px] flex-col px-4 py-16 md:px-[35px] md:py-24 lg:min-h-[891px]">
+        <header class="grid gap-6 lg:justify-between lg:gap-x-4 lg:grid-cols-[max-content_minmax(0,577px)_max-content] gap-6 lg:gap-0">
+          {s.eyebrow && <p class="font-brand text-[14px] leading-[17px] uppercase text-sap-muted-grey">{s.eyebrow}</p>}
+          <div class="min-w-0 text-center lg:col-start-2 lg:row-start-1 [&>h2+p]:mt-[20px] md:[&>h2+p]:mt-[40px] ">
+            {s.heading && (
+              <h2 class:list={['mx-auto max-w-[577px] whitespace-pre-line font-sans uppercase', hasSlides ? 'text-[32px] leading-[31px] tracking-[-1.6px] text-[#C0C0C0] lg:text-[50px] lg:leading-[48px] lg:tracking-[-2.5px]' : 'text-[38px] leading-[36px] tracking-[-1.9px] text-sap-heading-grey lg:text-[41.836px] lg:leading-[37.406px] lg:tracking-[-2.0918px]']}>{s.heading}</h2>
+            )}
+          </div>
+        </header>
+
+        {hasSlides && (
+          <div class="relative left-1/2 mt-8 w-screen -translate-x-1/2 lg:mt-[52px]">
+            <section class="overflow-hidden">
+              <div class="mx-auto">
+                <div class="-mx-4 px-[42px] md:mx-0 md:px-0 flex gap-4 md:gap-[24px] overflow-x-auto no-scrollbar snap-x snap-mandatory md:snap-none pb-2 select-none cursor-grab" data-ft-slider data-count={s.slides.length}>
+                  {slides.map((slide, i) => (
+                    <div class="relative snap-center min-w-[90%] md:min-w-0 md:w-[370px] lg:max-w-[370px] lg:basis-[calc((100%-48px)/3)] shrink-0">
+                      <div class="relative aspect-446/595 w-full rounded-[18px] overflow-hidden">
+                        {slide.type === 'video' && slide.video
+                          ? <PVideo src={slide.video} poster={slide.poster} autoplay={false} class="absolute inset-0 w-full h-full object-cover select-none pointer-events-none" preload="metadata" data-ft-video />
+                          : slide.image && <PImg src={slide.image} alt={slide.alt?.trim() || `${name} ${(i % s.slides.length) + 1}`} class="absolute inset-0 w-full h-full object-cover select-none" draggable="false" />}
+                        {slide.quote && (
+                          <div class="pointer-events-none absolute inset-0 flex items-center justify-center px-6 md:px-8">
+                            <p class="max-w-[220px] sm:max-w-[250px] md:max-w-[279px] text-center font-sans text-[22px] leading-[22px] md:text-[28px] md:leading-[27px] tracking-[-1.1px] md:tracking-[-1.4px] uppercase text-sap-white whitespace-pre-line">{slide.quote}</p>
+                          </div>
+                        )}
+                        {slide.attribution && (
+                          <div class="pointer-events-none absolute bottom-5 left-5 md:bottom-6 md:left-[29px] max-w-[171px]">
+                            <p class="font-brand text-[12px] leading-[14px] md:text-[14px] md:leading-[16px] uppercase text-sap-white whitespace-pre-line">{slide.attribution}</p>
+                          </div>
+                        )}
+                      </div>
+                    </div>
+                  ))}
+                </div>
+              </div>
+            </section>
+          </div>
+        )}
+
+        {summary && (
+          <div class="mt-12 flex justify-center lg:mt-[78px]">
+            <button type="button" class="field-tested__reviews-link" aria-label="View reviews" data-ft-open={sectionId}>
+              <div class="grid w-full max-w-[430px] grid-cols-[50px_118px_1fr] items-center gap-x-[14px] font-brand text-[19.6px] leading-[34px] uppercase text-sap-orange">
+                <p>{rating}</p>
+                <svg class="h-[19.04px] w-[117.598px]" viewBox="0 0 84 14" aria-hidden="true" focusable="false">
+                  {[0, 1, 2, 3, 4].map((k) => <path d={star} fill="#FF4C00" transform={`translate(${k * 17} 0)`} />)}
+                </svg>
+                <p class="whitespace-nowrap">{count}{s.source && <span class="text-sap-orange/50"> {s.source}</span>}</p>
+              </div>
+            </button>
+          </div>
+        )}
+
+        {reviews.length > 0 && (
+          <div class="mx-auto mt-12 w-full min-w-0 max-w-[1250px] lg:mt-[65px]">
+            <div class="grid w-full grid-cols-1 gap-[26px] md:grid-cols-2 lg:grid-cols-3 lg:gap-x-[33px]">
+              {reviews.map((r) => (
+                <article class="flex h-[266px] w-full min-w-0 flex-col overflow-hidden rounded-[15.26px] bg-sap-cream px-[27px] pt-[29px] pb-[23px]">
+                  <svg class="h-[13.6px] w-[83.998px]" viewBox="0 0 84 14" aria-hidden="true" focusable="false">
+                    {[0, 1, 2, 3, 4].map((k) => <path d={star} fill={k < Math.round(r.rating ?? 5) ? '#FF4C00' : '#FF4C0040'} transform={`translate(${k * 17} 0)`} />)}
+                  </svg>
+                  {r.title && <h3 class="mt-[18px] line-clamp-2 min-w-0 break-words font-sans text-[29px] leading-[30px] tracking-[-1.45px] text-[#7a7a7a]">{r.title}</h3>}
+                  {r.text && <p class="mt-[18px] line-clamp-5 min-w-0 flex-1 break-words whitespace-pre-line font-brand text-[14px] leading-[16px] uppercase text-[#9B9B9B]">{r.text}</p>}
+                  {(r.author || r.verifiedLabel) && (
+                    <footer class="mt-auto flex min-w-0 flex-wrap items-center justify-between gap-x-4 gap-y-1 pt-2 font-brand text-[14px] leading-[16px] uppercase">
+                      {r.author && <p class="min-w-0 flex-1 truncate text-[#9B9B9B]">{r.author}</p>}
+                      {r.verifiedLabel && <p class="flex shrink-0 items-center gap-[7px] text-sap-orange"><span>{r.verifiedLabel}</span></p>}
+                    </footer>
+                  )}
+                </article>
+              ))}
+            </div>
+            {s.readAllLabel && (
+              <div class="mt-12 flex justify-center lg:mt-[65px]">
+                <button type="button" class="field-tested__reviews-link font-brand text-[16px] leading-[20px] uppercase text-sap-grey" data-ft-open={sectionId}>{s.readAllLabel}</button>
+              </div>
+            )}
+          </div>
+        )}
+      </div>
+    </section>
+  </div>
+
+  <div class="reviews-modal" id={`field-tested-reviews-modal-${sectionId}`} role="dialog" aria-modal="true" aria-label="Customer reviews" aria-hidden="true" data-ft-modal={sectionId}>
+    <div class="reviews-modal__backdrop" data-ft-close></div>
+    <div class="reviews-modal__container">
+      <button type="button" class="reviews-modal__close" aria-label="Close reviews" data-ft-close>
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M18 6L6 18M6 6L18 18" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"></path></svg>
+      </button>
+      <div class="reviews-modal__content">
+        <h3 class="font-sans text-[29px] leading-[30px] tracking-[-1.45px] text-[#7a7a7a]">Customer reviews</h3>
+        {summary && <p class="mt-4 font-brand text-[14px] leading-[17px] uppercase text-sap-orange">{rating} / 5 · {count} {s.source}</p>}
+        {/* TODO(junip): the live Junip review list mounts here. No review bodies were captured in the offline crawl. */}
+      </div>
+    </div>
+  </div>
+</section>
+<script>
+  // Slider: pointer-drag + infinite loop (jump between the 3 copies). Modal: open / close / Esc.
+  document.querySelectorAll<HTMLElement>('[data-ft-slider]').forEach((el) => {
+    const n = Number(el.dataset.count);
+    if (!n) return;
+    const slides = [...el.children] as HTMLElement[];
+    let start = 0, period = 0, dragging = false, x0 = 0, s0 = 0, snap = '';
+    const centre = (i: number) => Math.max(0, slides[i].offsetLeft + slides[i].offsetWidth / 2 - el.clientWidth / 2);
+    const jump = (left: number) => {
+      const prev = el.style.scrollSnapType;
+      el.style.scrollSnapType = 'none';
+      el.scrollLeft = left;
+      requestAnimationFrame(() => (el.style.scrollSnapType = prev));
+    };
+    const layout = () => { start = centre(n); period = centre(2 * n) - start; jump(start); };
+    layout();
+    window.addEventListener('resize', layout, { passive: true });
+    let ticking = false;
+    el.addEventListener('scroll', () => {
+      if (ticking || !period) return;
+      ticking = true;
+      requestAnimationFrame(() => {
+        const l = el.scrollLeft;
+        if (l <= start - 2) { jump(l + period); if (dragging) s0 += period; }
+        else if (l >= start + period - 2) { jump(l - period); if (dragging) s0 -= period; }
+        ticking = false;
+      });
+    });
+    el.addEventListener('pointerdown', (e) => {
+      if (e.button !== 0 || e.pointerType !== 'mouse') return;
+      dragging = true; x0 = e.clientX; s0 = el.scrollLeft; snap = el.style.scrollSnapType;
+      el.style.scrollSnapType = 'none'; el.classList.replace('cursor-grab', 'cursor-grabbing'); el.setPointerCapture(e.pointerId);
+    });
+    el.addEventListener('pointermove', (e) => { if (dragging) el.scrollLeft = s0 - (e.clientX - x0); });
+    const end = (e: PointerEvent) => {
+      if (!dragging) return;
+      dragging = false; el.style.scrollSnapType = snap; el.classList.replace('cursor-grabbing', 'cursor-grab');
+      el.releasePointerCapture?.(e.pointerId);
+    };
+    el.addEventListener('pointerup', end); el.addEventListener('pointercancel', end); el.addEventListener('pointerleave', end);
+    el.addEventListener('dragstart', (e) => e.preventDefault());
+    // videos (if any) play only while mostly visible
+    const vids = el.querySelectorAll<HTMLVideoElement>('video[data-ft-video]');
+    if (vids.length) {
+      const io = new IntersectionObserver((es) => es.forEach((en) => { const v = en.target as HTMLVideoElement; if (en.isIntersecting && en.intersectionRatio >= 0.35) void v.play().catch(() => {}); else v.pause(); }), { threshold: [0, 0.35, 0.6] });
+      vids.forEach((v) => io.observe(v));
+    }
+  });
+
+  const setModal = (id: string, open: boolean) => {
+    const m = document.querySelector<HTMLElement>(`[data-ft-modal="${id}"]`);
+    if (!m) return;
+    m.classList.toggle('is-open', open);
+    m.setAttribute('aria-hidden', String(!open));
+    document.documentElement.style.overflow = open ? 'hidden' : '';
+    if (open) m.querySelector<HTMLElement>('.reviews-modal__close')?.focus();
+  };
+  document.querySelectorAll<HTMLElement>('[data-ft-open]').forEach((b) => b.addEventListener('click', () => setModal(b.dataset.ftOpen!, true)));
+  document.querySelectorAll<HTMLElement>('[data-ft-modal]').forEach((m) => {
+    m.querySelectorAll('[data-ft-close]').forEach((c) => c.addEventListener('click', () => setModal(m.dataset.ftModal!, false)));
+    document.addEventListener('keydown', (e) => e.key === 'Escape' && m.classList.contains('is-open') && setModal(m.dataset.ftModal!, false));
+  });
+</script>

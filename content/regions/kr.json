@@ -1,0 +1,11 @@
+{
+  "code": "KR",
+  "name": "South Korea",
+  "currency": "KRW",
+  "symbol": "₩",
+  "locale": "en-KR",
+  "fxFromGBP": 1750,
+  "fxSource": "dummy",
+  "isDefault": false,
+  "enabled": true
+}

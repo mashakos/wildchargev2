@@ -1,0 +1,36 @@
+---
+// Ported <img>: keeps the mirror's exact class/style/attributes, swaps the source for an
+// astro:assets WebP srcset. Not-yet-converted files render the placeholder (data-missing-asset).
+import { imageSet } from '../../lib/port/assets';
+
+interface Props {
+  src: string | null | undefined;
+  alt?: string;
+  class?: string;
+  style?: string;
+  sizes?: string;
+  widths?: number[];
+  loading?: 'lazy' | 'eager';
+  fetchpriority?: 'high' | 'low' | 'auto';
+  width?: number | string;
+  height?: number | string;
+  [key: string]: unknown;
+}
+const { src, alt = '', class: className, style, sizes = '100vw', widths, loading = 'lazy', fetchpriority, width, height, ...rest } = Astro.props;
+const set = await imageSet(src, widths);
+---
+<img
+  src={set.src}
+  srcset={set.srcset}
+  sizes={set.srcset ? sizes : undefined}
+  alt={alt}
+  class={className}
+  style={style}
+  loading={loading}
+  decoding="async"
+  fetchpriority={fetchpriority}
+  width={width ?? set.width}
+  height={height ?? set.height}
+  data-missing-asset={set.missing ? (set.path ?? 'none') : undefined}
+  {...rest}
+/>

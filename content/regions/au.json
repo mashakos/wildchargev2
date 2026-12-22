@@ -1,0 +1,11 @@
+{
+  "code": "AU",
+  "name": "Australia",
+  "currency": "AUD",
+  "symbol": "$",
+  "locale": "en-AU",
+  "fxFromGBP": 1.95,
+  "fxSource": "dummy",
+  "isDefault": false,
+  "enabled": true
+}

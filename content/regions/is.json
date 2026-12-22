@@ -1,0 +1,11 @@
+{
+  "code": "IS",
+  "name": "Iceland",
+  "currency": "ISK",
+  "symbol": "kr",
+  "locale": "en-IS",
+  "fxFromGBP": 175,
+  "fxSource": "dummy",
+  "isDefault": false,
+  "enabled": true
+}

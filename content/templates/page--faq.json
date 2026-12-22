@@ -1,0 +1,898 @@
+{
+  "page": "page--faq",
+  "route": "/pages/faq",
+  "source": "pages/faq.html",
+  "sections": [
+    {
+      "_template": "wordmark-hero",
+      "id": "hero_faq",
+      "_wrapper": {
+        "tag": "section",
+        "id": "shopify-section-template--27116411945347__hero_faq",
+        "class": "shopify-section"
+      },
+      "wordmarkLink": true,
+      "heading": "FAQ"
+    },
+    {
+      "_template": "faq",
+      "id": "main",
+      "_wrapper": {
+        "tag": "section",
+        "id": "shopify-section-template--27116411945347__main",
+        "class": "shopify-section"
+      },
+      "questions": [
+        {
+          "_id": 1,
+          "question": "What is the ingredient list?",
+          "answer": {
+            "type": "root",
+            "children": [
+              {
+                "type": "paragraph",
+                "children": [
+                  {
+                    "type": "text",
+                    "value": "Organic class A maple from Canada.\nHimalayan Pink salt."
+                  }
+                ]
+              }
+            ]
+          },
+          "center": false
+        },
+        {
+          "_id": 2,
+          "question": "Why Maple?",
+          "answer": {
+            "type": "root",
+            "children": [
+              {
+                "type": "paragraph",
+                "children": [
+                  {
+                    "type": "text",
+                    "value": "We looked at all the real-food options and maple checked every box for endurance fuel:"
+                  }
+                ]
+              },
+              {
+                "type": "list",
+                "listType": "unordered",
+                "children": [
+                  {
+                    "type": "list-item",
+                    "children": [
+                      {
+                        "type": "text",
+                        "value": "Digestibility - easy to digest by everyone"
+                      }
+                    ]
+                  },
+                  {
+                    "type": "list-item",
+                    "children": [
+                      {
+                        "type": "text",
+                        "value": "Carb ratio - balanced (1:1)"
+                      }
+                    ]
+                  },
+                  {
+                    "type": "list-item",
+                    "children": [
+                      {
+                        "type": "text",
+                        "value": "Consistency - liquid, smooth, and fibre-free"
+                      }
+                    ]
+                  },
+                  {
+                    "type": "list-item",
+                    "children": [
+                      {
+                        "type": "text",
+                        "value": "Energy curve - quick energy with a sustained release "
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "type": "paragraph",
+                "children": [
+                  {
+                    "type": "text",
+                    "value": "Maple also contains a range of naturally occurring electrolytes, minerals and antioxidants. "
+                  }
+                ]
+              }
+            ]
+          },
+          "center": false
+        },
+        {
+          "_id": 3,
+          "question": "Why did we start \nSAP?",
+          "answer": {
+            "type": "root",
+            "children": [
+              {
+                "type": "paragraph",
+                "children": [
+                  {
+                    "type": "text",
+                    "value": "We were tired of forcing down artificial gels. We wanted a natural but high-performance option so we could fuel our training and feel good doing it."
+                  }
+                ]
+              }
+            ]
+          },
+          "center": false
+        },
+        {
+          "_id": 4,
+          "question": "What are the \nnutrition facts?",
+          "answer": {
+            "type": "root",
+            "children": [
+              {
+                "type": "paragraph",
+                "children": [
+                  {
+                    "type": "text",
+                    "value": "Per SAP25 / SAP 40, there is:\n\n100 / 160 calories\n25g / 40g of carbs\n0g of fat\n0g of protein\n0g of fibre\n152mg / 200mg of sodium\nA variety of other minerals and antioxidants in smaller amounts"
+                  }
+                ]
+              }
+            ]
+          },
+          "center": false
+        },
+        {
+          "_id": 5,
+          "question": "Can I use something \nI would put on \npancakes as fuel?\n",
+          "answer": {
+            "type": "root",
+            "children": [
+              {
+                "type": "paragraph",
+                "children": [
+                  {
+                    "type": "text",
+                    "value": "Yes — real maple syrup is pure, natural fuel. It’s packed with easily absorbed carbohydrates that deliver quick and steady energy, making it perfect for endurance training and not just pancakes."
+                  }
+                ]
+              }
+            ]
+          },
+          "center": false
+        },
+        {
+          "_id": 6,
+          "question": "What is the difference between SAP and artificial gels?",
+          "answer": {
+            "type": "root",
+            "children": [
+              {
+                "type": "paragraph",
+                "children": [
+                  {
+                    "type": "text",
+                    "value": "Both gels and SAP aim to provide quick, easy to digest energy."
+                  }
+                ]
+              },
+              {
+                "type": "paragraph",
+                "children": [
+                  {
+                    "type": "text",
+                    "value": ""
+                  }
+                ]
+              },
+              {
+                "type": "list",
+                "listType": "unordered",
+                "children": [
+                  {
+                    "type": "list-item",
+                    "children": [
+                      {
+                        "type": "text",
+                        "value": "Gels use carbs made in a lab (maltodextrin + fructose) to provide you with energy. Water, gelling agents, thickeners, preservatives, digestive helpers, flavours… are then added to create a ‘gel’ that is suppose to be easy-to-digest."
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "type": "paragraph",
+                "children": [
+                  {
+                    "type": "text",
+                    "value": ""
+                  }
+                ]
+              },
+              {
+                "type": "list",
+                "listType": "unordered",
+                "children": [
+                  {
+                    "type": "list-item",
+                    "children": [
+                      {
+                        "type": "text",
+                        "value": "SAP uses real food (Maple and himalayan salt) to provide you with quick energy that is naturally easy to digest and needs nothing more to get the same benefits."
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          "center": false
+        },
+        {
+          "_id": 7,
+          "question": "How do \nI use SAP?",
+          "answer": {
+            "type": "root",
+            "children": [
+              {
+                "type": "paragraph",
+                "children": [
+                  {
+                    "type": "text",
+                    "value": "SAP is versatile "
+                  }
+                ]
+              },
+              {
+                "type": "paragraph",
+                "children": [
+                  {
+                    "type": "text",
+                    "value": "Before workouts:",
+                    "bold": true
+                  },
+                  {
+                    "type": "text",
+                    "value": " for quick energy in the morning or before your after session.\n"
+                  },
+                  {
+                    "type": "text",
+                    "value": "During workouts:",
+                    "bold": true
+                  },
+                  {
+                    "type": "text",
+                    "value": " every 15-30 minutes depending on intensity. \n"
+                  },
+                  {
+                    "type": "text",
+                    "value": "After workouts:",
+                    "bold": true
+                  },
+                  {
+                    "type": "text",
+                    "value": " to refuel and kickstart recovery.\n"
+                  },
+                  {
+                    "type": "text",
+                    "value": "Solo: ",
+                    "bold": true
+                  },
+                  {
+                    "type": "text",
+                    "value": "enjoy SAP as is. \n"
+                  },
+                  {
+                    "type": "text",
+                    "value": "On food: ",
+                    "bold": true
+                  },
+                  {
+                    "type": "text",
+                    "value": "drizzle SAP on your pre workout fuel like toast and post workout sweet treats.  \n"
+                  },
+                  {
+                    "type": "text",
+                    "value": "In coffee:",
+                    "bold": true
+                  },
+                  {
+                    "type": "text",
+                    "value": " rocket fuel. "
+                  }
+                ]
+              }
+            ]
+          },
+          "center": false
+        },
+        {
+          "_id": 8,
+          "question": "Where can I find information about shipping & delivery, returns, refunds and cancellations?",
+          "answer": {
+            "type": "root",
+            "children": [
+              {
+                "type": "paragraph",
+                "children": [
+                  {
+                    "type": "text",
+                    "value": "Visit our helpcentre "
+                  },
+                  {
+                    "url": "https://sapgoodenergy-vbtil2uv3u0.gorgias.help/",
+                    "target": "_blank",
+                    "type": "link",
+                    "children": [
+                      {
+                        "type": "text",
+                        "value": "HERE"
+                      }
+                    ]
+                  },
+                  {
+                    "type": "text",
+                    "value": ""
+                  }
+                ]
+              }
+            ]
+          },
+          "center": false
+        },
+        {
+          "_id": 9,
+          "question": "What are the benefits of being a subscriber?",
+          "answer": {
+            "type": "root",
+            "children": [
+              {
+                "type": "paragraph",
+                "children": [
+                  {
+                    "type": "text",
+                    "value": "Being a subscriber is a smart move... you will receive a sweet discount, be rewarded with free SAP merch and get free UK shipping."
+                  }
+                ]
+              }
+            ]
+          },
+          "center": false
+        },
+        {
+          "_id": 10,
+          "question": "Where is SAP stocked?",
+          "answer": {
+            "type": "root",
+            "children": [
+              {
+                "type": "paragraph",
+                "children": [
+                  {
+                    "type": "text",
+                    "value": "London: RunLimited, Knees Up, Progress Running, Battersea Track, Clubhouse, Caffeine Department, OVEROVER\n\nDundee: MANA\n\nEdinburgh: Interval Running\n\nAustralia: Pace Athletics, Aid Station\n\nSouth Africa: OSCS Clubhouse\n\nOnline: Healf"
+                  }
+                ]
+              }
+            ]
+          },
+          "center": false
+        },
+        {
+          "_id": 11,
+          "question": "What products do you offer?",
+          "answer": {
+            "type": "root",
+            "children": [
+              {
+                "type": "paragraph",
+                "children": [
+                  {
+                    "type": "text",
+                    "value": "We have 2 sizes of SAP on offer - SAP40 and SAP25, offering 40g or 25g of carbs per serving. "
+                  }
+                ]
+              }
+            ]
+          },
+          "center": false
+        },
+        {
+          "_id": 12,
+          "question": "How can I get in touch with SAP?",
+          "answer": {
+            "type": "root",
+            "children": [
+              {
+                "type": "paragraph",
+                "children": [
+                  {
+                    "type": "text",
+                    "value": "Contact us by completing this "
+                  },
+                  {
+                    "url": "https://contact.gorgias.help/forms/qub731dw",
+                    "target": "_blank",
+                    "type": "link",
+                    "children": [
+                      {
+                        "type": "text",
+                        "value": "form"
+                      }
+                    ]
+                  },
+                  {
+                    "type": "text",
+                    "value": " and we&#39;ll get back to you asap!\n\n"
+                  }
+                ]
+              }
+            ]
+          },
+          "center": false
+        },
+        {
+          "_id": 13,
+          "question": "How can I manage my subscription?",
+          "answer": {
+            "type": "root",
+            "children": [
+              {
+                "type": "paragraph",
+                "children": [
+                  {
+                    "type": "text",
+                    "value": "You can make changes to your subscription whenever you need. Click "
+                  },
+                  {
+                    "url": "/a/account/subscriptions",
+                    "title": "subscription management",
+                    "type": "link",
+                    "children": [
+                      {
+                        "type": "text",
+                        "value": "here"
+                      }
+                    ]
+                  },
+                  {
+                    "type": "text",
+                    "value": " to get started!"
+                  }
+                ]
+              }
+            ]
+          },
+          "center": false
+        },
+        {
+          "_id": 14,
+          "question": "What is the\nflavour of SAP?",
+          "answer": {
+            "type": "root",
+            "children": [
+              {
+                "type": "paragraph",
+                "children": [
+                  {
+                    "type": "text",
+                    "value": "A smooth and neutral maple flavour that is not overpowering. \n\nThere are no flavours added to SAP. SAP’s flavour comes from it’s 2 ingredients; organic class A maple and Himalayan salt. SAP is sweet, but the natural kind of sweetness that doesn’t leave you with a weird aftertaste. "
+                  }
+                ]
+              }
+            ]
+          },
+          "center": false
+        },
+        {
+          "_id": 15,
+          "question": "Is SAP \ngluten free?",
+          "answer": {
+            "type": "root",
+            "children": [
+              {
+                "type": "paragraph",
+                "children": [
+                  {
+                    "type": "text",
+                    "value": "Yes. \n\n*there are no gluten-containing ingredients and it is mixed and packaged in a facility that doesn’t touch gluten. However, SAP is not gluten tested so we cannot guarantee."
+                  }
+                ]
+              }
+            ]
+          },
+          "center": false
+        },
+        {
+          "_id": 16,
+          "question": "SAP is 1:1 carb ratio. \nWhy is it not 0.8:1 \nlike some gels?",
+          "answer": {
+            "type": "root",
+            "children": [
+              {
+                "type": "paragraph",
+                "children": [
+                  {
+                    "type": "text",
+                    "value": "Maple naturally breaks down to a ~1:1 glucose-to-fructose ratio — and we don’t think that’s something to “fix.” The 0.8:1 ratio (a bit more glucose) is designed for athletes pushing very high carb intakes — around 90g+ per hour — where slightly less fructose may ease digestion.\n\nMaple’s 1:1 ratio actually allows the highest theoretical carb uptake, but in real-world use, both perform almost the same.\n\nIf you’re fuelling under 90g carbs/hour, the difference is only a few percent. Use what digests well and works for you."
+                  }
+                ]
+              }
+            ]
+          },
+          "center": false
+        },
+        {
+          "_id": 17,
+          "question": "Can I use both\nSAP and Gels?",
+          "answer": {
+            "type": "root",
+            "children": [
+              {
+                "type": "paragraph",
+                "children": [
+                  {
+                    "type": "text",
+                    "value": "Yes. Whether you are training or racing - alternating fuel sources can be a good strategy. Do what feels good and works for you. "
+                  }
+                ]
+              }
+            ]
+          },
+          "center": false
+        },
+        {
+          "_id": 18,
+          "question": "What should I use?\nSAP or Gels?",
+          "answer": {
+            "type": "root",
+            "children": [
+              {
+                "type": "paragraph",
+                "children": [
+                  {
+                    "type": "text",
+                    "value": "Use what works best for you. The goal is to fuel properly. Choose what you enjoy using — not force down — because that’s what helps you stay consistent and perform your best."
+                  }
+                ]
+              }
+            ]
+          },
+          "center": false
+        },
+        {
+          "_id": 19,
+          "question": "Why not honey?",
+          "answer": {
+            "type": "root",
+            "children": [
+              {
+                "type": "paragraph",
+                "children": [
+                  {
+                    "type": "text",
+                    "value": "We love honey, do not get us wrong. It is just that maple is superior as endurance fuel due to the digestibility, consistency, and carb ratio. Honey is on the FODMAP scale, thicker, and higher in free fructose. "
+                  }
+                ]
+              }
+            ]
+          },
+          "center": false
+        },
+        {
+          "_id": 20,
+          "question": "How many SAPs \nshould I use during\nmy workout?",
+          "answer": {
+            "type": "root",
+            "children": [
+              {
+                "type": "paragraph",
+                "children": [
+                  {
+                    "type": "text",
+                    "value": "It depends on how hard you are going and your target carbs / hour. As a general rule of thumb, if you are using SAP25s: "
+                  }
+                ]
+              },
+              {
+                "listType": "unordered",
+                "type": "list",
+                "children": [
+                  {
+                    "type": "list-item",
+                    "children": [
+                      {
+                        "type": "text",
+                        "value": "Races or intense sessions",
+                        "bold": true
+                      },
+                      {
+                        "type": "text",
+                        "value": ": 3 or more SAPs per hour (75–90g carbs)"
+                      }
+                    ]
+                  },
+                  {
+                    "type": "list-item",
+                    "children": [
+                      {
+                        "type": "text",
+                        "value": "Moderate training:",
+                        "bold": true
+                      },
+                      {
+                        "type": "text",
+                        "value": " about 1 every 30 minutes (~50g carbs/hour)"
+                      }
+                    ]
+                  },
+                  {
+                    "type": "list-item",
+                    "children": [
+                      {
+                        "type": "text",
+                        "value": "Easier efforts",
+                        "bold": true
+                      },
+                      {
+                        "type": "text",
+                        "value": ": 1 every 30–60 minutes (25–50g carbs/hour)"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "type": "paragraph",
+                "children": [
+                  {
+                    "type": "text",
+                    "value": "For example, on an easy long run that lasts 75-90 one should aim for 2-3 SAPs throughout the session. This can be split up however feels good. "
+                  }
+                ]
+              },
+              {
+                "type": "paragraph",
+                "children": [
+                  {
+                    "type": "text",
+                    "value": "Upgrade to SAP40 for more carbs to fuel longer and more intense workouts."
+                  }
+                ]
+              }
+            ]
+          },
+          "center": false
+        },
+        {
+          "_id": 21,
+          "question": "What is the \ndifference between\nSAP and Gels?",
+          "answer": {
+            "type": "root",
+            "children": [
+              {
+                "type": "paragraph",
+                "children": [
+                  {
+                    "type": "text",
+                    "value": "Both gels and SAP aim to provide quick, easy to digest energy."
+                  }
+                ]
+              },
+              {
+                "type": "list",
+                "listType": "unordered",
+                "children": [
+                  {
+                    "type": "list-item",
+                    "children": [
+                      {
+                        "type": "text",
+                        "value": "Gels use artificial carbs (maltodextrin + fructose powder) to provide you with energy. Water, gelling agents, thickeners, preservatives, digestive helpers, flavours and other ingredients are then added to create a ‘gel’.\n"
+                      }
+                    ]
+                  },
+                  {
+                    "type": "list-item",
+                    "children": [
+                      {
+                        "type": "text",
+                        "value": "SAP uses real food (Maple and Himalayan salt) to provide you with quick energy that is naturally easy to digest and does not need extra ingredients to get the benefits."
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          "center": false
+        },
+        {
+          "_id": 22,
+          "question": "What is your \nphilosophy and \nmission?",
+          "answer": {
+            "type": "root",
+            "children": [
+              {
+                "type": "paragraph",
+                "children": [
+                  {
+                    "type": "text",
+                    "value": "Use real food and the least amount of ingredients to deliver the best performance so that athletes from all backgrounds can do more of what brings them good energy."
+                  }
+                ]
+              }
+            ]
+          },
+          "center": false
+        },
+        {
+          "_id": 23,
+          "question": "Why 152mg \nof sodium in a SAP25?",
+          "answer": {
+            "type": "root",
+            "children": [
+              {
+                "type": "paragraph",
+                "children": [
+                  {
+                    "type": "text",
+                    "value": "Enough to help without being too much. Everyone looses sodium at different rates. At 3 SAP25s per hour it offers 456mg. Additional sodium can be supplemented if needed. SAP40 offers 200mg instead."
+                  }
+                ]
+              }
+            ]
+          },
+          "center": false
+        },
+        {
+          "_id": 24,
+          "question": "Why did you\nadd salt?",
+          "answer": {
+            "type": "root",
+            "children": [
+              {
+                "type": "paragraph",
+                "children": [
+                  {
+                    "type": "text",
+                    "value": "Salt provides sodium. Sodium is crucial for balancing hydration, keeping your muscles working, and stoping cramps. During exercise you loose sodium through sweat. We have added it to support your performance. "
+                  }
+                ]
+              }
+            ]
+          },
+          "center": false
+        },
+        {
+          "_id": 25,
+          "question": "I need help. \nWho do I message?",
+          "answer": {
+            "type": "root",
+            "children": [
+              {
+                "type": "paragraph",
+                "children": [
+                  {
+                    "type": "text",
+                    "value": "Contact us via this "
+                  },
+                  {
+                    "url": "https://contact.gorgias.help/forms/qub731dw",
+                    "target": "_blank",
+                    "type": "link",
+                    "children": [
+                      {
+                        "type": "text",
+                        "value": "form"
+                      }
+                    ]
+                  },
+                  {
+                    "type": "text",
+                    "value": " or visit our "
+                  },
+                  {
+                    "url": "https://sapgoodenergy-vbtil2uv3u0.gorgias.help/",
+                    "target": "_blank",
+                    "type": "link",
+                    "children": [
+                      {
+                        "type": "text",
+                        "value": "help centre"
+                      }
+                    ]
+                  },
+                  {
+                    "type": "text",
+                    "value": ""
+                  }
+                ]
+              }
+            ]
+          },
+          "center": false
+        },
+        {
+          "_id": 26,
+          "question": "How should\nI use SAP?",
+          "answer": {
+            "type": "root",
+            "children": [
+              {
+                "type": "paragraph",
+                "children": [
+                  {
+                    "type": "text",
+                    "value": "However you want! SAP is versatile. here are some tips:"
+                  }
+                ]
+              },
+              {
+                "type": "list",
+                "listType": "unordered",
+                "children": [
+                  {
+                    "type": "list-item",
+                    "children": [
+                      {
+                        "type": "text",
+                        "value": "Before workout - for quick and easy energy in the morning, in coffee or on food, or after work and before your evening session"
+                      }
+                    ]
+                  },
+                  {
+                    "type": "list-item",
+                    "children": [
+                      {
+                        "type": "text",
+                        "value": "During workouts - see below"
+                      }
+                    ]
+                  },
+                  {
+                    "type": "list-item",
+                    "children": [
+                      {
+                        "type": "text",
+                        "value": "After workouts - enjoy on pastries and kickstart recovery"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          "center": false
+        },
+        {
+          "_id": 27,
+          "question": "Is SAP vegan?",
+          "answer": {
+            "type": "root",
+            "children": [
+              {
+                "type": "paragraph",
+                "children": [
+                  {
+                    "type": "text",
+                    "value": "YES"
+                  }
+                ]
+              }
+            ]
+          },
+          "center": true
+        }
+      ]
+    }
+  ]
+}
