@@ -98,6 +98,10 @@ export default function HeroCarousel({ slides, autoplay, autoplayImage, heightSt
   const [mobile, setMobile] = useState(false);
   const videos = useRef<(HTMLVideoElement | null)[]>([]);
 
+  // slides that have been shown; only these get a video URL
+  const loaded = useRef(new Set<number>());
+  loaded.current.add(active);
+
   useEffect(() => {
     const mq = window.matchMedia('(max-width: 767px)');
     const on = () => setMobile(mq.matches);
@@ -155,21 +159,23 @@ export default function HeroCarousel({ slides, autoplay, autoplayImage, heightSt
                 {m.type === 'vimeo' ? (
                   <VimeoSlide url={m.url} poster={m.poster} active={i === active} />
                 ) : m.type === 'video' ? (
-                  <video
-                    ref={(el) => { videos.current[i] = el; }}
-                    class="absolute inset-0 w-full h-full object-cover  pointer-events-none"
-                    poster={m.poster || undefined}
-                    muted
-                    playsInline
-                    loop={!s.advanceOnVideoEnd}
-                    preload="auto"
-                    onEnded={s.advanceOnVideoEnd ? next : undefined}
-                    data-missing-asset={m.url ? undefined : 'video'}
-                  >
-                    {m.url && <source src={m.url} type="video/webm" />}
-                  </video>
+                    <video
+                        ref={(el) => {
+                          videos.current[i] = el;
+                        }}
+                        className="absolute inset-0 w-full h-full object-cover  pointer-events-none"
+                        src={loaded.current.has(i) ? m.url || undefined : undefined}
+                        poster={m.poster || undefined}
+                        muted
+                        playsInline
+                        loop={!s.advanceOnVideoEnd}
+                        preload="none"
+                        onEnded={s.advanceOnVideoEnd ? next : undefined}
+                        data-missing-asset={m.url ? undefined : 'video'}
+                    />
                 ) : (
-                  <img class="absolute inset-0 w-full h-full object-cover " src={m.poster || m.url} alt="" fetchpriority={i === 0 ? 'high' : undefined} />
+                    <img class="absolute inset-0 w-full h-full object-cover " src={m.poster || m.url} alt=""
+                         fetchpriority={i === 0 ? 'high' : undefined}/>
                 )}
               </div>
             </div>
