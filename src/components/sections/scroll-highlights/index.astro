@@ -60,6 +60,10 @@ const activeFrame = frames[0];
     .scroll-highlights { --sh-pad: max(24px, calc(40svh - 273px)); }
     [data-sh-outer] { margin-top: calc(-1 * var(--sh-pad)); }
   }
+  /* Short phones: shrink the pinned image so the tallest highlight still fits below it. */
+  @media (max-width: 639px) {
+    [data-sh-image] > div { width: clamp(140px, calc(100svh - 360px), 100%); margin-inline: auto; }
+  }
   @media (min-width: 768px) { .sh-top { padding-top: 5rem; } .sh-grid { padding-bottom: 5rem; } }
 </style>
 <script>
@@ -110,13 +114,6 @@ const activeFrame = frames[0];
       list.style.transform = `translateY(${pos}px)`;
     };
 
-    const centre = (f: number) => {
-      const i = Math.min(items.length - 2, Math.floor(f)), t = f - i;
-      const at = (k: number) => tops[k]; // item top meets the image top, so progress 0 = untranslated list
-      // return at(i) + (at(i + 1) - at(i)) * t;
-      // no need for offset, commented out offset logic above.
-      return at(i);
-    };
     const setActive = (i: number) => {
       if (i === active) return;
       active = i;
@@ -134,12 +131,20 @@ const activeFrame = frames[0];
       });
     };
     measure();
-    window.addEventListener('resize', measure, { passive: true });
+    // Phones fire `resize` when the address bar shows or hides mid-scroll; re-measuring then makes the list jump.
+    let width = window.innerWidth;
+    window.addEventListener('resize', () => {
+      if (!wide() && window.innerWidth === width) return;
+      width = window.innerWidth;
+      measure();
+    }, { passive: true });
     scroll(
         (progress: number) => {
           const f = Math.max(0, Math.min(1, progress)) * (items.length - 1);
-          setActive(Math.round(f));
-          const y = Math.round(anchor - centre(f));
+          const i = Math.round(f);
+          setActive(i);
+          // position and highlight use the same item, so the last one also reaches the anchor
+          const y = Math.round(anchor - tops[i]);
           if (y !== lastY) {
             lastY = y;
             target = y;

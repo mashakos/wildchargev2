@@ -28,7 +28,7 @@ const sectionDirs = readdirSync(p('src/components/sections'), { withFileTypes: t
 
 // ------------------------------------------------------------------ 1. structure
 const REQUIRED = [
-  'package.json', 'astro.config.mjs', 'cloudflare.config.ts', 'tsconfig.json', '.env.example', 'README.md',
+  'package.json', 'astro.config.mjs', 'cloudflare.config.ts', 'tsconfig.json', '.env', 'README.md',
   // CSS architecture
   'src/styles/app.css', 'src/styles/tokens.css', 'src/styles/fonts.css', 'src/styles/base.css', 'src/styles/sections.css',
   'src/styles/islands.css', 'src/styles/pages.css', 'src/styles/local.css', 'scripts/port/css.mjs',
@@ -114,8 +114,8 @@ const checks = [
     () => /computeCart/.test(read('src/stores/cart.ts')) && /data-island="cart-drawer"/.test(read('src/components/islands/CartDrawer.tsx')),
     ['src/lib/cart/engine.ts', 'src/stores/cart.ts', 'src/components/islands/CartDrawer.tsx']],
   ['4.1 Shopify / external APIs commented out with TODO markers; dummy placeholders; no live tokens',
-    () => grepCount(/TODO\(shopify\)/g) >= 5 && /__REPLACE_ME__/.test(read('.env.example')) && !/shpat_/.test(jsText(codeFiles)) && grepCount(/x-shopify-storefront-access-token/gi, codeFiles.filter((f) => !f.includes('/commerce/shopify/'))) === 0,
-    ['src/lib/commerce/shopify/*', '.env.example']],
+    () => grepCount(/TODO\(shopify\)/g) >= 5 && /__REPLACE_ME__/.test(read('.env')) && !/shpat_/.test(jsText(codeFiles)) && grepCount(/x-shopify-storefront-access-token/gi, codeFiles.filter((f) => !f.includes('/commerce/shopify/'))) === 0,
+    ['src/lib/commerce/shopify/*', '.env']],
   ['4.2 No tracking pixels / third-party scripts / third-party service hosts in built output',
     () => !hasExternalScript && !thirdParty.test(walk(ASSETS).filter((f) => /\.(html|js|css|json|xml|txt)$/.test(f) && !f.includes('/policies/')).map(read).join('\n').replace(/<a [^>]*>/g, '').replace(/https:\/\/(?:player\.)?vimeo\.com\/(?:video\/)?(?:\d+|\$\{[^}]*\})[^"'\s<\\`]*/g, '') /* allow-listed on request: Vimeo video embeds (Why SAP hero, home video, blog hero) */), // legal copy + outbound text links are not integrations
     ['docs/REMOVED_INTEGRATIONS.md', 'src/layouts/BaseLayout.astro']],

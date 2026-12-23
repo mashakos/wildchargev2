@@ -20,7 +20,7 @@ const textColor = s.textColor === 'white' ? 'text-white' : 'text-[#C0C0C0]';
             <>
               {s.imageUrl && <PImg src={s.imageUrl} alt="" class="absolute inset-0 w-full h-full object-cover" />}
               <div class="absolute inset-0 flex items-center justify-center overflow-hidden pointer-events-none [container-type:size]">
-                <iframe class="w-[max(100cqw,calc(100cqh*16/9))] h-[max(100cqh,calc(100cqw*9/16))] min-w-full min-h-full shrink-0 pointer-events-none" src={`https://player.vimeo.com/video/${vimeoId}?autoplay=1&muted=1&loop=1&background=1&playsinline=1&autopause=0&preload=auto`} allow="autoplay; fullscreen; picture-in-picture" allowfullscreen style="border:0" title="Our story" loading="lazy"></iframe>
+                <iframe class="w-[max(100cqw,calc(100cqh*16/9))] h-[max(100cqh,calc(100cqw*9/16))] min-w-full min-h-full shrink-0 pointer-events-none" src={`https://player.vimeo.com/video/${vimeoId}?autoplay=1&muted=1&loop=1&background=1&playsinline=1&autopause=0&preload=none`} allow="autoplay; fullscreen; picture-in-picture" allowfullscreen style="border:0" title="Our story" loading="lazy"></iframe>
               </div>
             </>
           )

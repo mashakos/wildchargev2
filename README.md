@@ -8,7 +8,7 @@ static-first with **Preact** islands and **nanostores**, deployed to **Cloudflar
 
 ```bash
 npm install
-cp .env.example .env            # optional; all values are placeholders
+cp .env .env            # optional; all values are placeholders
 npm run dev                     # http://localhost:4321 (runs build-data first)
 ```
 

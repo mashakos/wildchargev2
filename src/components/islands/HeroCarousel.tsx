@@ -66,7 +66,7 @@ function VimeoSlide({ url, poster, active }: { url: string; poster: string; acti
     setReady(true);
     for (const value of ['ready', 'play', 'playing', 'timeupdate', 'playProgress']) post({ method: 'addEventListener', value });
   };
-  const qs = `autoplay=1&muted=1&loop=1&background=1&playsinline=1&title=0&byline=0&portrait=0&controls=0&transparent=0&autopause=0&dnt=1&preload=auto&api=1&player_id=${pid}`;
+  const qs = `autoplay=1&muted=1&loop=1&background=1&playsinline=1&title=0&byline=0&portrait=0&controls=0&transparent=0&autopause=0&dnt=1&preload=none&api=1&player_id=${pid}`;
   return (
     <div class="absolute inset-0 flex items-center justify-center overflow-hidden [container-type:size] pointer-events-none">
       <iframe

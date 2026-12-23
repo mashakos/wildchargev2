@@ -3,8 +3,8 @@ dist/
 .astro/
 .wrangler/
 .env
-.env.*
-!.env.example
+.env
+!.env
 .dev.vars*
 *.log
 .DS_Store

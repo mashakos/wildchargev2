@@ -1,29 +1,63 @@
 ---
 // Mirror: sections/sap_nav. Active state is resolved at build time ("( SAP )" bracket style);
 // the scroll-follow offset is a tiny `motion` scroll script; the cart count is a Preact island.
+// Below 640px the links move into a burger-toggled overlay; the cart stays in the top bar.
 import { getEntry } from 'astro:content';
 import NavCartButton from '../islands/NavCartButton';
 const chrome = (await getEntry('chrome', 'chrome'))!.data;
-const path = Astro.url.pathname.replace(/\/$/, '') || '/';
-const activeId = path.startsWith('/collections')
-  ? 'shop'
-  : (chrome.nav.find((n) => (n.href.replace(/\/$/, '') || '/') === path)?.id ?? null);
+const normalize = (p: string) => p.replace(/\/$/, '') || '/';
+const path = normalize(Astro.url.pathname);
+const activeId =
+    chrome.nav.find((n) => {
+      const target = normalize(n.href);
+      return target === '/' ? path === '/' : path === target || path.startsWith(`${target}/`);
+    })?.id ?? null;
+// const chrome = (await getEntry('chrome', 'chrome'))!.data;
+// const path = Astro.url.pathname.replace(/\/$/, '') || '/';
+// const activeId = path.startsWith('/collections')
+//     ? 'shop'
+//     : (chrome.nav.find((n) => (n.href.replace(/\/$/, '') || '/') === path)?.id ?? null);
 ---
 <div id="shopify-section-sap_nav" class="shopify-section shopify-section-group-sap-nav-group">
   <nav class="sap-nav" id="sap-nav">
     <ul class="sap-nav__list">
       {
         chrome.nav.map((n) => (
-          <li class="sap-nav__item">
-            <a href={n.href} class:list={['sap-nav__link', { 'sap-nav__link--active': activeId === n.id }]} data-nav-link={n.id}>
-              <span class="sap-nav__text">{activeId === n.id ? `( ${n.label} )` : n.label}</span>
-            </a>
-          </li>
+            <li class="sap-nav__item sap-nav__item--link">
+              <a href={n.href} class:list={['sap-nav__link', { 'sap-nav__link--active': activeId === n.id }]} data-nav-link={n.id}>
+                <span class="sap-nav__text">{activeId === n.id ? `( ${n.label} )` : n.label }</span>
+              </a>
+            </li>
         ))
       }
-      <li class="sap-nav__item">
-        <div class="sap-nav__end"><NavCartButton client:load /></div>
+      <li class="sap-nav__item sap-nav__item--end">
+        <div class="sap-nav__end">
+          <NavCartButton client:load />
+          {/* sap-nav__link is here so the icon picks up the nav's text colour */}
+          <button type="button" class="sap-nav__link sap-nav__toggle" aria-label="Menu" aria-expanded="false" aria-controls="sap-menu">
+            <svg class="sap-nav__icon sap-nav__icon--menu" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+              <path d="M3 8h18M3 16h18" />
+            </svg>
+            <svg class="sap-nav__icon sap-nav__icon--close" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+              <path d="M5 5l14 14M19 5L5 19" />
+            </svg>
+          </button>
+        </div>
       </li>
+    </ul>
+  </nav>
+  {/* Outside .sap-nav on purpose: its scroll transform would trap a position:fixed child. */}
+  <nav class="sap-menu" id="sap-menu" aria-label="Mobile">
+    <ul class="sap-menu__list">
+      {
+        chrome.nav.map((n, i) => (
+            <li class="sap-menu__item">
+              <a href={n.href} class:list={['sap-nav__link', 'sap-nav__menu__link', 'sap-menu__link', { 'sap-nav__link--active': activeId === n.id }]} style={`--sap-menu-index:${i}`} aria-current={activeId === n.id ? 'page' : undefined} data-nav-link={n.id}>
+                <span class="sap-nav__text">{activeId === n.id ? `( ${n.label} )` : n.label}</span>
+              </a>
+            </li>
+        ))
+      }
     </ul>
   </nav>
 </div>
@@ -45,3 +79,243 @@ const activeId = path.startsWith('/collections')
     update(window.scrollY);
   }
 </script>
+<script>
+  // Mobile menu: open/close state, scroll lock, focus and dismissal.
+  const root = document.getElementById('shopify-section-sap_nav');
+  const toggle = root?.querySelector<HTMLButtonElement>('.sap-nav__toggle');
+  const menu = document.getElementById('sap-menu');
+  if (root && toggle && menu) {
+    const html = document.documentElement;
+    const mobileQuery = window.matchMedia('(max-width: 639.98px)');
+    let inerted: HTMLElement[] = [];
+    let layerTimer = 0;
+    const isOpen = () => toggle.getAttribute('aria-expanded') === 'true';
+
+    // Make everything except the nav section unreachable while the overlay is up.
+    const inertOutside = () => {
+      for (let el: HTMLElement = root; el !== document.body && el.parentElement; el = el.parentElement) {
+        for (const sibling of Array.from(el.parentElement.children)) {
+          if (sibling !== el && sibling instanceof HTMLElement && !sibling.inert) {
+            sibling.inert = true;
+            inerted.push(sibling);
+          }
+        }
+      }
+    };
+
+    const open = () => {
+      clearTimeout(layerTimer);
+      // Use the page's own background colour unless --sap-menu-bg is set.
+      const bg = [document.body, html]
+          .map((el) => getComputedStyle(el).backgroundColor)
+          .find((c) => c !== 'transparent' && c !== 'rgba(0, 0, 0, 0)');
+      if (bg) menu.style.setProperty('--sap-menu-page-bg', bg);
+      toggle.setAttribute('aria-expanded', 'true');
+      html.classList.add('sap-menu-open', 'sap-menu-layered');
+      inertOutside();
+      menu.querySelector<HTMLElement>('a')?.focus({ preventScroll: true });
+    };
+
+    const close = ({ restoreFocus = true } = {}) => {
+      if (!isOpen()) return;
+      toggle.setAttribute('aria-expanded', 'false');
+      html.classList.remove('sap-menu-open');
+      inerted.forEach((el) => (el.inert = false));
+      inerted = [];
+      if (restoreFocus) toggle.focus({ preventScroll: true });
+      // Keep the top bar above the overlay until it has slid away.
+      layerTimer = window.setTimeout(() => html.classList.remove('sap-menu-layered'), 600);
+    };
+
+    toggle.addEventListener('click', () => (isOpen() ? close() : open()));
+    // Cart (or anything else in the top bar) closes the menu and keeps its own focus handling.
+    root.querySelector('.sap-nav__end')?.addEventListener(
+        'click',
+        (event) => {
+          if (!toggle.contains(event.target as Node)) close({ restoreFocus: false });
+        },
+        true,
+    );
+    menu.addEventListener('click', (event) => {
+      if ((event.target as Element).closest('a')) close();
+    });
+    document.addEventListener('keydown', (event) => {
+      if (event.key === 'Escape' && isOpen()) close();
+    });
+    mobileQuery.addEventListener('change', (event) => {
+      if (!event.matches) close({ restoreFocus: false });
+    });
+    // Don't restore an open menu from the back/forward cache.
+    window.addEventListener('pagehide', () => close({ restoreFocus: false }));
+  }
+</script>
+
+<style is:global>
+  .sap-nav__toggle,
+  .sap-menu {
+    display: none;
+  }
+
+  @media (max-width: 639.98px) {
+    #sap-nav .sap-nav__list {
+      display: flex;
+      align-items: center;
+      justify-content: flex-end;
+    }
+    #sap-nav .sap-nav__item--link {
+      display: none;
+    }
+    #sap-nav .sap-nav__item--end {
+      margin-inline-start: auto;
+    }
+    #sap-nav .sap-nav__end {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+    html.sap-menu-layered #sap-nav {
+      z-index: 999;
+    }
+    html.sap-menu-open,
+    html.sap-menu-open body {
+      overflow: hidden;
+    }
+
+    #sap-nav .sap-nav__toggle {
+      display: grid;
+      place-items: center;
+      width: 44px;
+      height: 44px;
+      margin: 0;
+      padding: 0;
+      border: 0;
+      background: none;
+      cursor: pointer;
+    }
+    .sap-nav__icon {
+      grid-area: 1 / 1;
+      width: 24px;
+      height: 24px;
+      fill: none;
+      stroke: currentColor;
+      stroke-width: 1.5;
+    }
+    .sap-nav__icon--close,
+    .sap-nav__toggle[aria-expanded='true'] .sap-nav__icon--menu {
+      opacity: 0;
+    }
+    .sap-nav__toggle[aria-expanded='true'] .sap-nav__icon--close {
+      opacity: 1;
+    }
+
+    .sap-menu {
+      --sap-menu-ease: cubic-bezier(0.4, 0, 0.2, 1);
+      --sap-menu-surface: var(--sap-menu-bg, var(--sap-menu-page-bg, #fff));
+      position: fixed;
+      inset: 0;
+      z-index: 998;
+      display: flex;
+      overflow-y: auto;
+      overscroll-behavior: contain;
+      background: color-mix(in srgb, var(--sap-menu-surface) 70%, transparent);
+      -webkit-backdrop-filter: blur(24px) saturate(120%);
+      backdrop-filter: blur(24px) saturate(120%);
+      visibility: hidden;
+      transform: translate3d(0, -100%, 0);
+    }
+    html.sap-menu-open .sap-menu {
+      visibility: visible;
+      transform: none;
+    }
+    .sap-menu__list {
+      width: 100%;
+      margin: auto; /* centres, and still scrolls on short screens */
+      padding: 72px 0 32px;
+      list-style: none;
+      text-align: center;
+    }
+    .sap-menu .sap-menu__link {
+      position: relative;
+      display: block;
+      padding: 24px;
+      opacity: 0;
+    }
+    .sap-menu__link::after {
+      content: '';
+      position: absolute;
+      top: calc(50% + 0.9em);
+      right: 64px;
+      left: 64px;
+      height: 4px;
+      background: var(--sap-menu-accent, currentColor);
+      transform: scaleX(0);
+      transform-origin: right;
+    }
+    .sap-menu__link:hover::after,
+    .sap-menu__link:active::after,
+    .sap-menu__link:focus-visible::after {
+      transform: scaleX(1);
+      transform-origin: left;
+    }
+    html.sap-menu-open .sap-menu .sap-menu__link {
+      opacity: 1;
+    }
+  }
+
+  /* Timing from the reference: 300 / 400 / 600ms, links staggered by 50ms. */
+  @media (max-width: 639.98px) and (prefers-reduced-motion: no-preference) {
+    .sap-nav__icon {
+      transition:
+          opacity 400ms var(--sap-icon-ease, cubic-bezier(0.4, 0, 0.2, 1)) 0.1s,
+          transform 400ms var(--sap-icon-ease, cubic-bezier(0.4, 0, 0.2, 1)) 0.1s;
+    }
+    .sap-nav__icon--close,
+    .sap-nav__toggle[aria-expanded='true'] .sap-nav__icon--menu {
+      transition-delay: 0s;
+    }
+    .sap-nav__icon--close {
+      transform: rotate(-45deg);
+    }
+    .sap-nav__toggle[aria-expanded='true'] .sap-nav__icon--menu {
+      transform: rotate(45deg);
+    }
+    .sap-nav__toggle[aria-expanded='true'] .sap-nav__icon--close {
+      transform: none;
+      transition-delay: 0.1s;
+    }
+    .sap-menu {
+      transition:
+          transform 600ms var(--sap-menu-ease),
+          visibility 0s linear 600ms;
+    }
+    html.sap-menu-open .sap-menu {
+      transition-delay: 0s;
+    }
+    .sap-menu .sap-menu__link {
+      transform: translate3d(0, -32px, 0);
+      transition:
+          transform 300ms var(--sap-menu-ease),
+          opacity 300ms var(--sap-menu-ease);
+      transition-delay: calc(300ms + var(--sap-menu-index) * 50ms);
+    }
+    html.sap-menu-open .sap-menu .sap-menu__link {
+      transform: none;
+    }
+    .sap-menu__link::after {
+      transition: transform 400ms var(--sap-menu-ease);
+    }
+  }
+
+  .sap-nav__menu__link {
+    font-size: 30px;
+    line-height: 2;
+    color: #fff;
+    mix-blend-mode: difference;
+    will-change: transform;
+  }
+  #sap-nav .sap-nav__toggle svg path {
+    stroke: white;
+    fill: none;
+  }
+
+</style>
