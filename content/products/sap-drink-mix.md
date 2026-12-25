@@ -3,12 +3,12 @@ title: "SAP MIX Natural Maple Sports Drink Mix: 40g Dual Carb, 500mg Sodium | 15
 handle: "sap-drink-mix"
 status: "active"
 productType: "fuel"
-vendor: "SAPGOODENERGY"
+vendor: "WILDCHARGE"
 collections:
   - "content/collections/fuel.json"
 tags: []
 seo:
-  title: "SAP MIX - Natural Performance Drink Mix – SAPGOODENERGY"
+  title: "SAP MIX - Natural Performance Drink Mix – WILDCHARGE"
   description: "A natural carb and electrolyte drink mix from Grade A maple powder, Himalayan salt and citrus. 40g of 1:1 dual carbs and 500mg sodium per scoop. 15 servings."
 options: []
 variants:

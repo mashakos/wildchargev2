@@ -1,0 +1,30 @@
+{
+  "title": "Buy 3 get 1 free",
+  "description": "Any four of these, bought one time: the cheapest is free.",
+  "active": true,
+  "source": "manual",
+  "items": [
+    {
+      "product": "content/products/case-with-10-sap.md",
+      "variantId": "56306842894723",
+      "quantity": 1
+    },
+    {
+      "product": "content/products/sap40-case-of-10.md",
+      "variantId": "57482638819715",
+      "quantity": 1
+    },
+    {
+      "product": "content/products/sap-drink-mix.md",
+      "variantId": "62432511820163",
+      "quantity": 1
+    }
+  ],
+  "discount": {
+    "type": "cheapest-free",
+    "value": 4
+  },
+  "showOn": [
+    "content/products/b3g1-bundle.md"
+  ]
+}

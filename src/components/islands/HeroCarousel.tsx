@@ -165,7 +165,7 @@ export default function HeroCarousel({ slides, autoplay, autoplayImage, heightSt
                         }}
                         className="absolute inset-0 w-full h-full object-cover  pointer-events-none"
                         src={loaded.current.has(i) ? m.url || undefined : undefined}
-                        poster={m.poster || undefined}
+                        poster={loaded.current.has(i) ? m.poster || undefined : undefined}
                         muted
                         playsInline
                         loop={!s.advanceOnVideoEnd}

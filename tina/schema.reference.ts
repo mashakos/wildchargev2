@@ -253,7 +253,7 @@ export const collections: Collection[] = [
         type: 'object',
         name: 'discount',
         fields: [
-          { type: 'string', name: 'type', options: ['percentage', 'fixed'] },
+          { type: 'string', name: 'type', options: ['percentage', 'fixed', 'cheapest-free'] },
           { type: 'number', name: 'value' },
         ],
       },

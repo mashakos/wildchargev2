@@ -7,7 +7,7 @@ tagLabel: Story
 date: 2026-02-09
 dateLabel: 09 FEB, 2026
 seo:
-  title: Winter Energy – SAPGOODENERGY
+  title: Winter Energy – WILDCHARGE
   description: Finding rhythm and good energy while training in the winter
 showHeroTitle: false
 hiddenHeading: Winter Energy

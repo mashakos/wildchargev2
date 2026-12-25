@@ -24,12 +24,12 @@
       "sectionClass": "shop-product-fuel",
       "heading": "SAP40 High Carb Maple Syrup Energy Gel: 40g Dual Carb, 200mg Sodium | Pack of 10 | Gluten Free",
       "mobileTitle": [
-        "NOT A GEL – IT'S SAP.",
+        "TWO GRAMS A STICK.",
         "NATURE'S PERFECT",
         "ENDURANCE FUEL."
       ],
       "leftTitle": [
-        "NOT A GEL – IT'S SAP.",
+        "TWO GRAMS A STICK.",
         "NATURE'S PERFECT",
         "ENDURANCE FUEL."
       ],
@@ -54,13 +54,13 @@
           "className": "shop-product__title-switcher",
           "pills": [
             {
-              "label": "SAP 25",
+              "label": "FUEL",
               "href": "/products/case-with-10-sap",
               "current": false,
               "className": "shop-product__title-pill shop-product__title-pill--alt"
             },
             {
-              "label": "SAP 40",
+              "label": "FUEL+",
               "href": null,
               "current": true,
               "className": "shop-product__title-pill shop-product__title-pill--current"
@@ -72,7 +72,7 @@
           "items": [
             {
               "t": "caseCount",
-              "text": "10 SAP / CASE"
+              "text": "10 FUEL+ / CASE"
             },
             {
               "t": "divider"
@@ -80,11 +80,10 @@
             {
               "t": "description",
               "richtext": true,
-              "text": "SAP is a real food alternative to gels. It's FUEL you'll feel good Taking every session. Enjoy on Easy days and trust on race day.",
+              "text": "Two grams of whole resin, sealed in a stick. No jar, no spoon, no guess.",
               "infoRows": [
-                "2x10 40G SAP:",
-                "ORGANIC CLASS A MAPLE + HIMALAYAN SALT",
-                "40 CARBS ( 1 : 1 Carb Ratio )"
+                "Whole resin, no extract",
+                "9g of pomegranate, caffeine free."
               ]
             },
             {
@@ -98,38 +97,12 @@
         {
           "t": "form",
           "mode": "case",
-          "caseButtons": [
-            {
-              "label": "10 SAP",
-              "badge": null,
-              "qty": 1,
-              "servings": 10,
-              "unitLabel": "SAP",
-              "discountPercent": 0
-            },
-            {
-              "label": "20 SAP",
-              "badge": "MOST POPULAR",
-              "qty": 2,
-              "servings": 20,
-              "unitLabel": "SAP",
-              "discountPercent": 0
-            },
-            {
-              "label": "30 SAP",
-              "badge": null,
-              "qty": 3,
-              "servings": 30,
-              "unitLabel": "SAP",
-              "discountPercent": 0
-            }
-          ],
+          "caseButtons": [],
           "optionLabels": [
             "ONE TIME",
             "SUBSCRIBE"
           ],
           "benefits": [
-            "FREE SAP BOTTLE ON 3RD",
             "ADD OR CHANGE PRODUCTS",
             "PAUSE OR CANCEL WHENEVER"
           ],
@@ -157,7 +130,9 @@
             {
               "type": "p",
               "lines": [
-                "SAP40 is a high carb natural energy gel made from just Canadian Grade A maple syrup and Himalayan salt. Each gel gives you 40g of dual-source carbohydrate in a 1:1 glucose to fructose ratio, plus 200mg of sodium. Same two ingredients as SAP25, more fuel per gel. Comes in a pack of 10."
+                "Two grams of whole resin, sealed in a stick. No jar, no spoon, no guess.",
+                "Whole resin, never an extract or a powder, carried in 9 g of pomegranate so it is genuinely",
+                "pleasant to take neat. Naturally caffeine free. Ten sticks, one batch, one certificate."
               ]
             },
             {
@@ -234,11 +209,9 @@
             {
               "type": "ul",
               "items": [
-                "1:1 carb ratio - allows for optimal uptake",
-                "Actually easy to digest - 2 real food ingredients your gut knows how to use",
-                "Steady energy - maple is lower glycemic than gels and honey, offering quick but steady energy longer",
-                "Natural sodium - Himalayan salt to help with hydration and limit cramps",
-                "Minerals & antioxidants - to help perform and recover"
+                "Harvested by us - We collect from our own seeps at 2,150 m. Nothing is bought from a broker, so every gram has a place and a date attached to it.",
+                "Whole resin - Never an extract, never a powder, never spray-dried onto a carrier. What comes out of the rock is what goes into the stick.",
+                "Tested before filling - Every batch goes to an accredited laboratory, and the certificate is published against its number before the box reaches you."
               ]
             }
           ]
@@ -251,28 +224,28 @@
           "blocks": [
             {
               "type": "note",
-              "text": "- ORGANIC CLASS A CANADIAN MAPLE"
+              "text": "- Shilajit resin"
             },
             {
               "type": "note",
-              "text": "- HIMALAYAN SALT"
+              "text": "- Pomegranate resin"
             },
             {
               "type": "spacer"
             },
             {
               "type": "note",
-              "text": "PER SERVING (60G)"
+              "text": "PER SERVING (10G)"
             },
             {
               "type": "row",
               "label": "ENERGY (KJ)",
-              "value": "669"
+              "value": "419"
             },
             {
               "type": "row",
               "label": "ENERGY (KCAL)",
-              "value": "160"
+              "value": "100"
             },
             {
               "type": "row",
@@ -287,12 +260,12 @@
             {
               "type": "row",
               "label": "CARBOHYDRATES (G)",
-              "value": "40"
+              "value": "25"
             },
             {
               "type": "row",
               "label": "OF WHICH SUGARS (G)",
-              "value": "39"
+              "value": "25"
             },
             {
               "type": "row",
@@ -302,12 +275,12 @@
             {
               "type": "row",
               "label": "SALT (G)",
-              "value": "0.5"
+              "value": "0.38"
             },
             {
               "type": "row",
               "label": "SODIUM (MG)",
-              "value": "200"
+              "value": "152"
             },
             {
               "type": "spacer"
@@ -319,32 +292,32 @@
             {
               "type": "row",
               "label": "CALCIUM (MG)",
-              "value": "46.71"
+              "value": "29.21"
             },
             {
               "type": "row",
               "label": "MANGANESE (MG)",
-              "value": "1.22"
+              "value": "0.76"
             },
             {
               "type": "row",
               "label": "MAGNESIUM (MG)",
-              "value": "12"
+              "value": "7.52"
             },
             {
               "type": "row",
               "label": "POTASSIUM (MG)",
-              "value": "143"
+              "value": "89.44"
             },
             {
               "type": "row",
               "label": "COPPER (MG)",
-              "value": "0.112"
+              "value": "0.07"
             },
             {
               "type": "row",
               "label": "ZINC (MG)",
-              "value": "0.256"
+              "value": "0.16"
             }
           ]
         },
@@ -384,7 +357,7 @@
         }
       ],
       "stickyMode": "always",
-      "hasReviewsModal": true
+      "hasReviewsModal": false
     },
     {
       "_template": "image-slider",

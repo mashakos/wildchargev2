@@ -1,14 +1,14 @@
 ---
-title: "SAP40 High Carb Maple Syrup Energy Gel: 40g Dual Carb, 200mg Sodium | Pack of 10 | Gluten Free"
+title: "Fuel+: Ten sticks | Pack of 10 | batch № 0426"
 handle: "sap40-case-of-10"
 status: "active"
 productType: "bundle"
-vendor: "SAPGOODENERGY"
+vendor: "WILDCHARGE"
 collections:
   - "content/collections/fuel.json"
 tags: []
 seo:
-  title: "SAP40 Case of 10 – SAPGOODENERGY"
+  title: "FUEL+ – WILDCHARGE"
   description: "A high carb natural energy gel. 40g of 1:1 dual carbs and 200mg sodium from organic Canadian Grade A maple syrup and Himalayan salt. Vegan and gluten free."
 options: []
 variants:
@@ -18,9 +18,9 @@ variants:
     options:
       - name: "Title"
         value: "Default Title"
-    price: 3500
+    price: 5900
     compareAtPrice: null
-    available: false
+    available: true
     inventoryQuantity: 0
     weightGrams: 850
     image: null

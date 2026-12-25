@@ -84,7 +84,7 @@ export const productSchema = z.object({
   handle: z.string(),
   status: z.enum(['active', 'draft', 'archived']).default('active'),
   productType: z.enum(['fuel', 'bundle', 'merch']),
-  vendor: z.string().default('SAPGOODENERGY'),
+  vendor: z.string().default('WILDCHARGE'),
   collections: z.array(tinaRef('collections')).default([]),
   tags: z.array(z.string()).default([]),
   seo: seoSchema,
@@ -161,7 +161,7 @@ export const bundleSchema = z.object({
   active: z.boolean().default(true),
   source: z.string().default('manual'),
   items: z.array(lineRef).min(2),
-  discount: z.object({ type: z.enum(['percentage', 'fixed']), value: z.number().nonnegative() }),
+  discount: z.object({ type: z.enum(['percentage', 'fixed', 'cheapest-free']), value: z.number().nonnegative() }),
   showOn: z.array(tinaRef('products')).default([]),
 });
 

@@ -10,7 +10,7 @@ const catalog: Catalog = {
   sold: { id: 'sold', productHandle: 'case', productTitle: 'Case', title: '', price: 2700, compareAtPrice: null, available: false, inventoryQuantity: 0, image: null, limit: { min: 1, max: 6, step: 1 }, plans: [] },
 };
 const noRules: CartRules = { bundles: [], promotions: [] };
-const line = (variantId: string, quantity: number, plan: string | null = null) => ({ key: lineKey(variantId, plan), variantId, quantity, sellingPlanId: plan });
+const line = (variantId: string, quantity: number, plan: string | null = null, bundleId?: string) => ({ key: lineKey(variantId, plan, bundleId), variantId, quantity, sellingPlanId: plan, bundleId });
 
 test('clampQuantity snaps to limits and step', () => {
   assert.equal(clampQuantity(0, { min: 1, max: 6, step: 1 }), 1);
@@ -55,4 +55,20 @@ test('warnings for sold-out items, limits and unknown variants', () => {
   const view = computeCart([line('sold', 1), line('gels', 5), line('ghost', 1)], catalog, noRules);
   const kinds = view.warnings.map((w) => w.kind).sort();
   assert.deepEqual(kinds, ['limit', 'unavailable', 'unknown-variant']);
+});
+
+test('cheapest-free: every 4th unit added through the builder is free', () => {
+  const rules: CartRules = {
+    bundles: [{ id: 'b3g1', title: 'B3G1', active: true, items: [{ variantId: 'mix', quantity: 1 }, { variantId: 'gels', quantity: 1 }], discount: { type: 'cheapest-free', value: 4 } }],
+    promotions: [],
+  };
+  const off = (...lines: ReturnType<typeof line>[]) => computeCart(lines, catalog, rules).discountTotal;
+  const built = (id: string, quantity: number, plan: string | null = null) => line(id, quantity, plan, 'b3g1');
+  assert.equal(off(built('mix', 3)), 0);
+  assert.equal(off(built('mix', 3), built('gels', 1)), 2700);
+  assert.equal(off(built('mix', 8)), 7200);
+  assert.equal(off(line('mix', 4)), 0);
+  assert.equal(off(built('mix', 3), line('mix', 1)), 0);
+  assert.equal(off(built('mix', 4, 'p30')), 0);
+  assert.equal(off(built('mix', 3), built('bottle', 1)), 0);
 });

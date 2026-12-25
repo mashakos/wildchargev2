@@ -25,7 +25,7 @@ const textColor = s.textColor === 'white' ? 'text-white' : 'text-[#C0C0C0]';
             </>
           )
           : s.mediaType === 'video'
-          ? <PVideo src={s.videoUrl} poster={s.videoPoster} class="absolute inset-0 w-full h-full object-cover pointer-events-none" preload="auto" />
+          ? <PVideo src={s.videoUrl} poster={s.videoPoster} class="absolute inset-0 w-full h-full object-cover pointer-events-none" />
           : s.imageUrl && <PImg src={s.imageUrl} alt="" class="absolute inset-0 w-full h-full object-cover" />}
         {s.text && (
           <div class="absolute inset-0 flex items-center justify-center px-4">

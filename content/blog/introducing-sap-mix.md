@@ -7,7 +7,7 @@ tagLabel: ""
 date: 2026-09-15
 dateLabel: 15 SEP, 2026
 seo:
-  title: Introducing SAP MIX – SAPGOODENERGY
+  title: Introducing SAP MIX – WILDCHARGE
   description: "Our 3 ingredient high-performance drink mix. A first of its kind
     here in the UK and Europe. We built Wildcharge around a simple idea:
     endurance athletes should have real food fuelling options that don't just

@@ -8,21 +8,22 @@ static-first with **Preact** islands and **nanostores**, deployed to **Cloudflar
 
 ```bash
 npm install
-cp .env .env            # optional; all values are placeholders
+cp .env.example .env            # optional; all values are placeholders
 npm run dev                     # http://localhost:4321 (runs build-data first)
 ```
 
-| Command | What it does |
-|---|---|
-| `npm run extract -- --source <crawl-dir> [--force]` | One-off: crawl → `src/data/extracted/catalog.flat.json`, `content/**`, media manifest, `docs/MEDIA_CONVERSION.md` |
-| `npm run build-data` | content → `pricing.fallback.json` (also runs before dev/build) |
-| `npm run typecheck` | `astro check` (TypeScript + Astro diagnostics) |
-| `npm test` | cart engine, content schemas, template invariants, search-removed guard (`node --test`) |
-| `npm run build` | static pages + Worker (`.cloudflare/output/v1/workers/default`) |
-| `npm run preview` | run the built Worker locally (workerd) |
-| `npm run verify` | proof: planned files exist + requirement → implementation checklist |
-| `npm run media:check -- --list` | which manually-converted media files are still missing |
-| `npm run deploy` | build + `wrangler deploy` |
+| Command                                                           | What it does                                                                                                      |
+|-------------------------------------------------------------------|-------------------------------------------------------------------------------------------------------------------|
+| `npm run extract -- --source <crawl-dir> [--force]`               | One-off: crawl → `src/data/extracted/catalog.flat.json`, `content/**`, media manifest, `docs/MEDIA_CONVERSION.md` |
+| `npm run build-data`                                              | content → `pricing.fallback.json` (also runs before dev/build)                                                    |
+| `npm run typecheck`                                               | `astro check` (TypeScript + Astro diagnostics)                                                                    |
+| `npm test`                                                        | cart engine, content schemas, template invariants, search-removed guard (`node --test`)                           |
+| `npm run build`                                                   | static pages + Worker (`.cloudflare/output/v1/workers/default`)                                                   |
+| `npm run preview`                                                 | run the built Worker locally (workerd)                                                                            |
+| `npx serve .cloudflare/output/v1/workers/default/assets -l 4321 ` | run locally with zipped assets                                                                                    |
+| `npm run verify`                                                  | proof: planned files exist + requirement → implementation checklist                                               |
+| `npm run media:check -- --list`                                   | which manually-converted media files are still missing                                                            |
+| `npm run deploy`                                                  | build + `wrangler deploy`                                                                                         |
 
 Set `SITE_URL` (e.g. `SITE_URL=https://staging.example.com npm run build`) so canonical, Open Graph
 and sitemap URLs are absolute. Nothing hardcodes a domain.

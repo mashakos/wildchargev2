@@ -7,7 +7,7 @@ tagLabel: Fuel guide
 date: 2026-02-05
 dateLabel: 05 FEB, 2026
 seo:
-  title: Weekly Training Fuel Guide – SAPGOODENERGY
+  title: Weekly Training Fuel Guide – WILDCHARGE
   description: So you’ve signed up for a race. Training is going well - but you’ve
     realised you probably need to understand this fuelling thing if you want to
     keep progressing and avoid injury.

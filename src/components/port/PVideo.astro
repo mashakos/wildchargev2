@@ -34,18 +34,35 @@ const {
 const url = videoUrl(src);
 const posterUrl = poster ? await imageUrl(poster, posterWidth) : undefined;
 const mimeType = url?.endsWith('.mp4') ? 'video/mp4' : 'video/webm';
+// native autoplay downloads at once, even off screen or display:none
+const lazy = autoplay && muted && !!url;
 
 ---
 <video
   class={className}
   style={style}
-  poster={posterUrl ?? undefined}
-  autoplay={autoplay && !!url}
+  poster={lazy ? undefined : (posterUrl ?? undefined)}
+  data-poster={lazy ? (posterUrl ?? undefined) : undefined}
+  autoplay={autoplay && !!url && !lazy}
   loop={loop}
   muted={muted}
   playsinline={playsinline}
   controls={controls}
-  preload={preload}
+  preload={lazy ? 'none' : preload}
+  data-lazy-autoplay={lazy ? '' : undefined}
   data-missing-asset={url ? undefined : (src ?? 'none')}
   {...rest}
 >{url && <source src={url} type={mimeType} />}</video>
+
+<script>
+  const io = new IntersectionObserver(
+    (entries) => entries.forEach(({ target, isIntersecting }) => {
+      const v = target as HTMLVideoElement;
+      if (!isIntersecting) return v.pause();
+      if (v.dataset.poster) v.poster = v.dataset.poster;
+      v.play().catch(() => {});
+    }),
+    { rootMargin: '0px' },
+  );
+  document.querySelectorAll('video[data-lazy-autoplay]').forEach((v) => io.observe(v));
+</script>

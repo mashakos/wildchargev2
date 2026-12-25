@@ -3,12 +3,12 @@ title: "B3G1 Bundle"
 handle: "b3g1-bundle"
 status: "active"
 productType: "bundle"
-vendor: "SAPGOODENERGY"
+vendor: "WILDCHARGE"
 collections:
   - "content/collections/fuel.json"
 tags: []
 seo:
-  title: "BUY 3 GET 1 MIX AND MATCH – SAPGOODENERGY"
+  title: "BUY 3 GET 1 MIX AND MATCH – WILDCHARGE"
   description: "Buy 3 get 1 free SAP products."
 options: []
 variants:

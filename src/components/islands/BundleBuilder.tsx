@@ -21,6 +21,7 @@ interface Props {
   pickLabel: string;
   priceLabel: string;
   addText: string;
+  bundleId?: string;
 }
 
 /**
@@ -28,7 +29,7 @@ interface Props {
  * dummy:fastbundle — the offer is modelled client-side only.
  * TODO(fastbundle): the free item is not discounted by the local cart yet (add a bundle rule to content/bundles).
  */
-export default function BundleBuilder({ title, cards, slots, pickLabel, priceLabel, addText }: Props) {
+export default function BundleBuilder({ title, cards, slots, pickLabel, priceLabel, addText, bundleId }: Props) {
   const region = useStore($region);
   const money = (n: number) => formatMoney(n, region);
   const [picked, setPicked] = useState<number[]>([]);
@@ -48,7 +49,7 @@ export default function BundleBuilder({ title, cards, slots, pickLabel, priceLab
       return;
     }
     setError('');
-    await commerce.addLines(items.map((c) => ({ variantId: c.variant.id, quantity: 1 })));
+    await commerce.addLines(items.map((c) => ({ variantId: c.variant.id, quantity: 1, bundleId })));
     setPicked([]);
     openCart();
   };

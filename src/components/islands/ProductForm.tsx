@@ -154,7 +154,7 @@ export default function ProductForm(p: FormProps) {
                 <div class="shop-product__option-header">
                   <div class="shop-product__option-label"><span class="option-text">{p.optionLabels[1] ?? 'SUBSCRIBE'}</span></div>
                   <div class="shop-product__option-price price-display">
-                    <span class="compare-price">{money(compareTotal)}</span>
+                    <span class="compare-price" style={`text-decoration: line-through; color: #9A9A9A; margin-right: 2px;`}>{money(compareTotal)}</span>
                     <span class="current-price">{money(subscribe ? subTotal : Math.round(applyPlanDiscount(oneTimeTotal, plans[0].discountPercent)))}</span>
                   </div>
                 </div>

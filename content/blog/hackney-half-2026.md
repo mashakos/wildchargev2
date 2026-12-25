@@ -7,7 +7,7 @@ tagLabel: Story
 date: 2026-05-29
 dateLabel: 29 MAY, 2026
 seo:
-  title: Hackney Half 2026 – SAPGOODENERGY
+  title: Hackney Half 2026 – WILDCHARGE
   description: Hackney Half is a cultural moment for London running. And this
     year, for the first time, SAP was woven into it - not on the sidelines, but
     right at the heart of it.  We kicked off Saturday supporting community

@@ -31,11 +31,13 @@ export interface CatalogVariant {
 export type Catalog = Record<string, CatalogVariant>;
 
 export interface CartLine {
-  /** variantId + sellingPlanId; identical keys merge. */
+  /** variantId + sellingPlanId (+ bundleId); identical keys merge. */
   key: string;
   variantId: string;
   quantity: number;
   sellingPlanId: string | null;
+  /** set when added through a mix-and-match builder */
+  bundleId?: string;
 }
 
 export interface BundleRule {
@@ -43,7 +45,7 @@ export interface BundleRule {
   title: string;
   active: boolean;
   items: { variantId: string; quantity: number }[];
-  discount: { type: 'percentage' | 'fixed'; value: number };
+  discount: { type: 'percentage' | 'fixed' | 'cheapest-free'; value: number };
 }
 
 export interface GiftRule {

@@ -35,6 +35,10 @@ const [catalog, rules, regions] = await Promise.all([getFullCatalog(), getCartRu
     <meta name="theme-color" content="#ffffff" />
     <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
     <link rel="sitemap" href="/sitemap-index.xml" />
+    <link rel="expect" href="#main-end" blocking="render" />
+    <style is:inline>
+      @view-transition { navigation: auto; }
+    </style>
     <Seo
       title={title}
       description={description}
@@ -66,5 +70,6 @@ const [catalog, rules, regions] = await Promise.all([getFullCatalog(), getCartRu
     <script>
       import '../scripts/price-localizer';
     </script>
+    <div id="main-end"></div>
   </body>
 </html>

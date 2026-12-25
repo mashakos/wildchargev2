@@ -7,7 +7,7 @@ tagLabel: Fuel guide
 date: 2026-11-19
 dateLabel: 19 NOV, 2026
 seo:
-  title: "Maple Syrup vs Energy Gels: What's Actually Different? – SAPGOODENERGY"
+  title: "Maple Syrup vs Energy Gels: What's Actually Different? – WILDCHARGE"
   description: "Maple syrup vs energy gels: ingredients, glucose to fructose
     ratio, what the research says about sucrose, and what your stomach can
     handle."

@@ -3,12 +3,12 @@ title: "BUNDLE: 1x SAP25 + 1x SAP40 + BOTTLE"
 handle: "summer-bundle-sap25-sap40"
 status: "active"
 productType: "bundle"
-vendor: "SAPGOODENERGY"
+vendor: "WILDCHARGE"
 collections:
   - "content/collections/fuel.json"
 tags: []
 seo:
-  title: "BUNDLE: 1x SAP25 + 1x SAP40 + BOTTLE – SAPGOODENERGY"
+  title: "BUNDLE: 1x SAP25 + 1x SAP40 + BOTTLE – WILDCHARGE"
   description: "1 X CASE OF 10 SAP25  1 X CASE OF 10 SAP40  1 SAP Bottle YOU SAVE 10% + GET A FREE BOTTLE"
 options: []
 variants:

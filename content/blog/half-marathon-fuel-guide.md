@@ -7,7 +7,7 @@ tagLabel: Fuel guide
 date: 2026-02-09
 dateLabel: 09 FEB, 2026
 seo:
-  title: Half Marathon Fuel Guide – SAPGOODENERGY
+  title: Half Marathon Fuel Guide – WILDCHARGE
   description: Half Marathon fuel guide for runners. Learn how many gels to take,
     how to carb load, when to fuel, and how to avoid energy crashes and stomach
     issues on race day. Simple fuelling strategies for your best marathon

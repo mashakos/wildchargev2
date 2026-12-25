@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-23T20:38:52.556Z",
+  "generatedAt": "2026-12-25T15:00:38.680Z",
   "currency": "GBP",
   "source": "build-time-fallback",
   "items": {
@@ -10,18 +10,11 @@
       "available": true,
       "inventoryQuantity": 24
     },
-    "62227601555843": {
-      "productHandle": "block-bundle-2x-sap25-bottle",
-      "price": 4500,
-      "compareAtPrice": null,
-      "available": false,
-      "inventoryQuantity": 0
-    },
     "56306842894723": {
       "productHandle": "case-with-10-sap",
-      "price": 2700,
-      "compareAtPrice": 2700,
-      "available": false,
+      "price": 4900,
+      "compareAtPrice": 4900,
+      "available": true,
       "inventoryQuantity": 0
     },
     "62432548979075": {
@@ -208,9 +201,9 @@
     },
     "57482638819715": {
       "productHandle": "sap40-case-of-10",
-      "price": 3500,
+      "price": 5900,
       "compareAtPrice": null,
-      "available": false,
+      "available": true,
       "inventoryQuantity": 0
     },
     "58357472657795": {

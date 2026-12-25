@@ -7,7 +7,7 @@ tagLabel: ""
 date: 2026-04-10
 dateLabel: 10 APR, 2026
 seo:
-  title: Race Season Energy – SAPGOODENERGY
+  title: Race Season Energy – WILDCHARGE
   description: Racing challenges us to face the unknown, and can even take us to
     some dark places… but without the lows there are no breakthroughs, no
     personal bests. In this short clip we talk to Harry Tivnen about the power

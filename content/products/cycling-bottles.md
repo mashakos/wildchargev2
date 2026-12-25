@@ -3,12 +3,12 @@ title: "CYCLING BOTTLES"
 handle: "cycling-bottles"
 status: "active"
 productType: "merch"
-vendor: "SAPGOODENERGY"
+vendor: "WILDCHARGE"
 collections:
   - "content/collections/merch.json"
 tags: []
 seo:
-  title: "CYCLING BOTTLES – SAPGOODENERGY"
+  title: "CYCLING BOTTLES – WILDCHARGE"
   description: "Organic maple + Himalayan salt. Nothing artificial. Fuel every session, not just races. Built by runners who hated gels. SAP is fuel you actually look forward to taking."
 options:
   - name: "Design"

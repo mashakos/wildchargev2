@@ -3,16 +3,14 @@
   "title": "Fuel",
   "description": "Natural maple + Himalayan salt endurance fuel: gels, drink mix and bundles.",
   "seo": {
-    "title": "Fuel | SAPGOODENERGY",
+    "title": "Fuel | WILDCHARGE",
     "description": "Natural maple + Himalayan salt endurance fuel: gels, drink mix and bundles."
   },
   "products": [
     "content/products/b3g1-bundle.md",
-    "content/products/block-bundle-2x-sap25-bottle.md",
     "content/products/case-with-10-sap.md",
     "content/products/sap-drink-mix.md",
     "content/products/sap40-case-of-10.md",
-    "content/products/summer-bundle-2x-sap25-bottle.md",
     "content/products/summer-bundle-40g-x2.md",
     "content/products/summer-bundle-sap25-sap40.md"
   ]

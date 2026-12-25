@@ -26,15 +26,15 @@ export function registerRules(rules: CartRules) {
   if (rules.bundles.length || rules.promotions.length) $cartRules.set(rules);
 }
 
-export function addLine(variantId: string, quantity: number, sellingPlanId: string | null = null) {
+export function addLine(variantId: string, quantity: number, sellingPlanId: string | null = null, bundleId?: string) {
   const variant = $catalog.get()[variantId];
-  const key = lineKey(variantId, sellingPlanId);
+  const key = lineKey(variantId, sellingPlanId, bundleId);
   const lines = [...$cartLines.get()];
   const existing = lines.find((l) => l.key === key);
   const wanted = (existing?.quantity ?? 0) + quantity;
   const qty = variant ? clampQuantity(wanted, variant.limit) : wanted;
   if (existing) existing.quantity = qty;
-  else lines.push({ key, variantId, quantity: qty, sellingPlanId });
+  else lines.push({ key, variantId, quantity: qty, sellingPlanId, bundleId });
   $cartLines.set(lines.map((l) => ({ ...l })));
 }
 

@@ -4,7 +4,7 @@ import type { CartLine } from '../cart/types.ts';
 
 export interface CommerceProvider {
   readonly name: 'local' | 'shopify';
-  addLines(lines: { variantId: string; quantity: number; sellingPlanId?: string | null }[]): Promise<void>;
+  addLines(lines: { variantId: string; quantity: number; sellingPlanId?: string | null; bundleId?: string }[]): Promise<void>;
   updateLine(key: string, quantity: number): Promise<void>;
   removeLine(key: string): Promise<void>;
   getLines(): CartLine[];

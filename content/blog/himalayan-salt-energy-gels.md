@@ -7,7 +7,7 @@ tagLabel: Fuel guide
 date: 2026-11-19
 dateLabel: 19 NOV, 2026
 seo:
-  title: Why There's Himalayan Salt in SAP Energy Gels – SAPGOODENERGY
+  title: Why There's Himalayan Salt in SAP Energy Gels – WILDCHARGE
   description: How much sodium you lose in sweat, how much each SAP gel replaces,
     and why we use unrefined Himalayan rock salt rather than refined salt.
 showHeroTitle: true

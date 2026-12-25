@@ -6,7 +6,7 @@ import { setRegion } from '../../stores/region.ts';
 export const localCommerce: CommerceProvider = {
   name: 'local',
   async addLines(lines) {
-    for (const l of lines) addLine(l.variantId, l.quantity, l.sellingPlanId ?? null);
+    for (const l of lines) addLine(l.variantId, l.quantity, l.sellingPlanId ?? null, l.bundleId);
   },
   async updateLine(key, quantity) {
     setLineQuantity(key, quantity);

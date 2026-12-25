@@ -4,7 +4,8 @@
 // the cart totals come from the Storefront API instead — see src/lib/commerce/shopify.
 import type { Catalog, CartLine, CartRules, CartView, PricedLine, PurchaseLimit, CartWarning } from './types.ts';
 
-export const lineKey = (variantId: string, sellingPlanId: string | null) => `${variantId}::${sellingPlanId ?? 'once'}`;
+export const lineKey = (variantId: string, sellingPlanId: string | null, bundleId?: string) =>
+  `${variantId}::${sellingPlanId ?? 'once'}${bundleId ? `::${bundleId}` : ''}`;
 
 /** Snap a requested quantity into [min, max] on the step grid. */
 export function clampQuantity(quantity: number, limit: PurchaseLimit): number {
@@ -61,6 +62,18 @@ export function computeCart(
   const discounts: CartView['discounts'] = [];
   for (const bundle of rules.bundles) {
     if (!bundle.active || bundle.items.length === 0) continue;
+    if (bundle.discount.type === 'cheapest-free') {
+      // Mix and match: `items` are the eligible variants, `value` the set size. Only one-time lines added by the builder.
+      const ids = new Set(bundle.items.map((i) => i.variantId));
+      const units = priced
+        .filter((l) => l.bundleId === bundle.id && !l.plan && ids.has(l.variantId))
+        .flatMap((l) => Array<number>(l.quantity).fill(l.unitPrice))
+        .sort((a, b) => b - a);
+      const size = bundle.discount.value;
+      const amount = units.filter((_, i) => (i + 1) % size === 0).reduce((sum, p) => sum + p, 0);
+      if (amount > 0) discounts.push({ id: bundle.id, title: bundle.title, amount });
+      continue;
+    }
     const sets = Math.min(...bundle.items.map((i) => Math.floor((qtyByVariant.get(i.variantId) ?? 0) / i.quantity)));
     if (sets < 1) continue;
     const setValue = bundle.items.reduce((sum, i) => sum + (catalog[i.variantId]?.price ?? 0) * i.quantity, 0);

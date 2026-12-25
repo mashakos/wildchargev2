@@ -7,7 +7,7 @@ tagLabel: Fuel guide
 date: 2026-11-19
 dateLabel: 19 NOV, 2026
 seo:
-  title: How Many Carbs Per Hour in a Marathon? | SAP – SAPGOODENERGY
+  title: How Many Carbs Per Hour in a Marathon? | SAP – WILDCHARGE
   description: How many grams of carbs per hour you need in a marathon, how to
     train your gut to take more, and what each target looks like with SAP gels.
 showHeroTitle: true

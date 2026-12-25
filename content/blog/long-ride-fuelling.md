@@ -7,7 +7,7 @@ tagLabel: Fuel guide
 date: 2026-11-19
 dateLabel: 19 NOV, 2026
 seo:
-  title: "How to Fuel a Long Bike Ride: Carbs, Sodium, Drink Mix – SAPGOODENERGY"
+  title: "How to Fuel a Long Bike Ride: Carbs, Sodium, Drink Mix – WILDCHARGE"
   description: How many carbs per hour on a long ride, when to start, gels vs bars
     vs drink mix, and a long-ride fuelling plan built around SAP Mix.
 showHeroTitle: true

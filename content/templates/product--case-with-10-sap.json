@@ -24,14 +24,14 @@
       "sectionClass": "shop-product-fuel",
       "heading": "SAP25 Maple Syrup Energy Gel: 25g Dual Carb, 152mg Sodium | Pack of 10 | Gluten Free",
       "mobileTitle": [
-        "NOT A GEL – IT'S SAP.",
-        "NATURE'S PERFECT",
-        "ENDURANCE FUEL."
+        "The daily stick. ",
+        "Earthy and clean,",
+        "no warming spices."
       ],
       "leftTitle": [
-        "NOT A GEL – IT'S SAP.",
-        "NATURE'S PERFECT",
-        "ENDURANCE FUEL."
+        "The daily stick. ",
+        "Earthy and clean,",
+        "no warming spices."
       ],
       "visual": {
         "kind": "video",
@@ -54,13 +54,13 @@
           "className": "shop-product__title-switcher",
           "pills": [
             {
-              "label": "SAP 25",
+              "label": "FUEL",
               "href": null,
               "current": true,
               "className": "shop-product__title-pill shop-product__title-pill--current"
             },
             {
-              "label": "SAP 40",
+              "label": "FUEL+",
               "href": "/products/sap40-case-of-10",
               "current": false,
               "className": "shop-product__title-pill shop-product__title-pill--alt"
@@ -72,7 +72,7 @@
           "items": [
             {
               "t": "caseCount",
-              "text": "10 SAP / CASE"
+              "text": "10 FUEL / CASE"
             },
             {
               "t": "divider"
@@ -80,10 +80,10 @@
             {
               "t": "description",
               "richtext": true,
-              "text": "SAP is a real food alternative to gels. It's FUEL you'll feel good Taking every session. Enjoy on Easy days and trust on race day.",
+              "text": "One gram of whole resin, sealed in a stick. No jar, no spoon, no guess.",
               "infoRows": [
-                "ORGANIC CLASS A MAPLE + HIMALAYAN SALT",
-                "25 CARBS ( 1 : 1 Carb Ratio )"
+                "Whole resin, no extract",
+                "9g of pomegranate, caffeine free."
               ]
             },
             {
@@ -97,38 +97,12 @@
         {
           "t": "form",
           "mode": "case",
-          "caseButtons": [
-            {
-              "label": "10 SAP",
-              "badge": null,
-              "qty": 1,
-              "servings": 10,
-              "unitLabel": "SAP",
-              "discountPercent": 0
-            },
-            {
-              "label": "20 SAP",
-              "badge": "MOST POPULAR",
-              "qty": 2,
-              "servings": 20,
-              "unitLabel": "SAP",
-              "discountPercent": 0
-            },
-            {
-              "label": "30 SAP",
-              "badge": null,
-              "qty": 3,
-              "servings": 30,
-              "unitLabel": "SAP",
-              "discountPercent": 0
-            }
-          ],
+          "caseButtons": [],
           "optionLabels": [
             "ONE TIME",
             "SUBSCRIBE"
           ],
           "benefits": [
-            "FREE SAP BOTTLE ON 3RD",
             "ADD OR CHANGE PRODUCTS",
             "PAUSE OR CANCEL WHENEVER"
           ],
@@ -156,16 +130,9 @@
             {
               "type": "p",
               "lines": [
-                "SAP25 is a natural energy gel made from just two ingredients: Canadian Grade A maple syrup and Himalayan salt. Each gel gives you 25g of dual-source carbohydrate in a 1:1 glucose to fructose ratio, plus 152mg of sodium. Comes in a pack of 10. Quick facts (per 37.6g gel) 25g carbohydrate (1:1 glucose to fructose) 152mg sodium 100 kcal 0g fat, 0g protein, 0g fibre No caffeine High in manganese: 38% of your daily NRV per gel Gluten free Vegan Ingredients",
-                "Canadian Grade A maple syrup, Himalayan sea salt. No thickeners, preservatives, colours, artificial sweeteners or added water. Why we made SAP25",
-                "We were tired of forcing down gels, especially in daily training. So we made the workhorse fuel you feel good taking every single session and on race day. Clean and high performance. One on an easy 10k, seven on race day. Why maple syrup?",
-                "Maple syrup is almost entirely sucrose. Your gut splits sucrose into glucose and fructose in a 1:1 ratio, so you use both carb absorption routes at once and more energy gets through. Sucrose is burned as fuel faster than glucose alone and performs as well as the glucose and fructose blends in most energy gels. With zero fibre, it’s quick and easy to digest. How to use SAP25",
-                "Take one gel every 20 to 30 minutes during exercise, with a few sips of water. Two to three gels an hour gives you 50 to 75g of carbs. Start in the first 30 minutes, and practise in training before race day. Who is SAP25 for?",
-                "Runners, cyclists and triathletes who want a natural energy gel that’s easy on the stomach, for everyday training and race day. FAQ",
-                "Is SAP25 vegan and gluten free? Yes. It’s just maple syrup and salt.",
-                "What’s the carb ratio in SAP25? 1:1 glucose to fructose, from the natural sucrose in maple.",
-                "How many SAP25 gels do I need for a marathon? Most runners take 2 to 3 per hour, so around 8 to 12 for a 3.5 to 4 hour marathon.",
-                "Does SAP25 contain caffeine? No. For caffeine, try SAP CAF 25."
+                "One gram of whole resin, sealed in a stick. No jar, no spoon, no guess.",
+                "Whole resin, never an extract or a powder, carried in 9 g of pomegranate so it is genuinely",
+                "pleasant to take neat. Naturally caffeine free. Ten sticks, one batch, one certificate."
               ]
             }
           ]
@@ -179,11 +146,9 @@
             {
               "type": "ul",
               "items": [
-                "1:1 carb ratio - allows for optimal uptake",
-                "Actually easy to digest - 2 real food ingredients your gut knows how to use",
-                "Steady energy - maple is lower glycemic than gels and honey, offering quick but steady energy longer",
-                "Natural sodium - Himalayan salt to help with hydration and limit cramps",
-                "Minerals & antioxidants - to help perform and recover"
+                "Harvested by us - We collect from our own seeps at 2,150 m. Nothing is bought from a broker, so every gram has a place and a date attached to it.",
+                "Whole resin - Never an extract, never a powder, never spray-dried onto a carrier. What comes out of the rock is what goes into the stick.",
+                "Tested before filling - Every batch goes to an accredited laboratory, and the certificate is published against its number before the box reaches you."
               ]
             }
           ]
@@ -196,18 +161,18 @@
           "blocks": [
             {
               "type": "note",
-              "text": "- ORGANIC CLASS A CANADIAN MAPLE"
+              "text": "- Shilajit resin"
             },
             {
               "type": "note",
-              "text": "- HIMALAYAN SALT"
+              "text": "- Pomegranate resin"
             },
             {
               "type": "spacer"
             },
             {
               "type": "note",
-              "text": "PER SERVING (37.6G)"
+              "text": "PER SERVING (10G)"
             },
             {
               "type": "row",
@@ -303,7 +268,7 @@
               "type": "p",
               "lines": [
                 "UK",
-                "- FREE SHIPPING ON ORDERS OVER 40.00",
+                "- FREE SHIPPING ON VERY ORDER",
                 "- 48H AND 24H TRACKED",
                 "INTERNATIONAL",
                 "- SHIPPING VARIES BY COUNTRY",
@@ -329,7 +294,7 @@
         }
       ],
       "stickyMode": "always",
-      "hasReviewsModal": true
+      "hasReviewsModal": false
     },
     {
       "_template": "image-slider",
@@ -682,12 +647,12 @@
           "url": "/products/case-with-10-sap"
         },
         {
-          "title": "SAP 40",
+          "title": "FUEL+",
           "image": "/src/assets/images/shared/product-card-sap40.webp",
-          "alt": "SAP 40",
+          "alt": "FUEL+",
           "description": "Same SAP just with more carbs for longer sessions",
           "facts": "40G Carb \n200MG Sodium \n2 Ingredients",
-          "buttonLabel": "SHOP SAP 40",
+          "buttonLabel": "SHOP FUEL+",
           "buttonLabelShort": "Shop",
           "url": "/products/sap40-case-of-10"
         },

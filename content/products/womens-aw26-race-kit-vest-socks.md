@@ -3,12 +3,12 @@ title: "WOMENS AW26 RACE KIT - VEST & SOCKS"
 handle: "womens-aw26-race-kit-vest-socks"
 status: "active"
 productType: "merch"
-vendor: "SAPGOODENERGY"
+vendor: "WILDCHARGE"
 collections:
   - "content/collections/merch.json"
 tags: []
 seo:
-  title: "WOMENS AW26 RACE KIT - VEST & SOCKS – SAPGOODENERGY"
+  title: "WOMENS AW26 RACE KIT - VEST & SOCKS – WILDCHARGE"
   description: "Rep GOOD ENERGY on the streets this AW26 Race season.Vest fits true to size.  Pick your bottle - use the following codes at checkout to add the bottle: - Code BER: Berlin race bottle - Code AMS: Amsterdam race bottle- Code VLC: Valencia race bottle- Code SAPBIDEON: SAP race bottle"
 options:
   - name: "AW26 Race Vests (Color)"

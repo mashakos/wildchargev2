@@ -9,7 +9,7 @@ import BundleBuilder from '../../islands/BundleBuilder';
 import BuyBoxPrice from '../../islands/BuyBoxPrice';
 import StickyAtc from '../../islands/StickyAtc';
 import ReviewsModal from '../../product/ReviewsModal.astro';
-import { toCatalogVariants } from '../../../lib/catalog';
+import { getCartRules, toCatalogVariants } from '../../../lib/catalog';
 import { imageUrl } from '../../../lib/port/assets';
 import type { SectionProps } from '../../../lib/port/types';
 
@@ -67,6 +67,7 @@ const modalId = `reviews-modal-${p.handle}`;
 
 // b3g1 builder cards: resolve each card to its product's first variant + a thumbnail.
 const b3g1 = section.main.find((m) => m.t === 'b3g1') as (MainItem & { cards: { label: string; sublabel: string; image: string | null; productHandle: string }[]; slots: number; pickLabel: string; priceLabel: string; addText: string }) | undefined;
+const bundleId = (await getCartRules()).bundles.find((b) => b.active && b.discount.type === 'cheapest-free')?.id;
 const builderCards: { label: string; sublabel: string; image: string; variant: (typeof variants)[number] }[] = [];
 if (b3g1) {
   const { getActiveProducts } = await import('../../../lib/catalog');
@@ -157,7 +158,7 @@ if (b3g1) {
                         ) : (
                           <div class="shop-product__description">{h.text}</div>
                         );
-                      if (h.t === 'reviews') return <ReviewsModal reviewId={reviewId} modalId={modalId} part="button" />;
+                      // if (h.t === 'reviews') return <ReviewsModal reviewId={reviewId} modalId={modalId} part="button" />;
                       return null;
                     })}
                   </div>
@@ -201,7 +202,7 @@ if (b3g1) {
                         return null;
                       })}
                     </div>
-                    <BundleBuilder client:load title={p.title} cards={builderCards} slots={b3g1.slots} pickLabel={b3g1.pickLabel} priceLabel={b3g1.priceLabel} addText={b3g1.addText} />
+                    <BundleBuilder client:load title={p.title} cards={builderCards} slots={b3g1.slots} pickLabel={b3g1.pickLabel} priceLabel={b3g1.priceLabel} addText={b3g1.addText} bundleId={bundleId} />
                   </div>
                 );
               return null;

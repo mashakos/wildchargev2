@@ -1,14 +1,14 @@
 ---
-title: "SAP25 Maple Syrup Energy Gel: 25g Dual Carb, 152mg Sodium | Pack of 10 | Gluten Free"
+title: "Fuel: Ten sticks | Pack of 10 | batch № 0426"
 handle: "case-with-10-sap"
 status: "active"
 productType: "bundle"
-vendor: "SAPGOODENERGY"
+vendor: "WILDCHARGE"
 collections:
   - "content/collections/fuel.json"
 tags: []
 seo:
-  title: "SAP25 - Natural Energy Gel. Case of 10 – SAPGOODENERGY"
+  title: "SAP25 - Natural Energy Gel. Case of 10 – WILDCHARGE"
   description: "A natural energy gel made from Organic Canadian Grade A maple syrup and Himalayan salt. 25g of 1:1 dual carbs and 152mg sodium per gel. Vegan and gluten free."
 options: []
 variants:
@@ -18,9 +18,9 @@ variants:
     options:
       - name: "Title"
         value: "Default Title"
-    price: 2700
-    compareAtPrice: 2700
-    available: false
+    price: 4900
+    compareAtPrice: 4900
+    available: true
     inventoryQuantity: 0
     weightGrams: 450
     image: null
@@ -32,22 +32,22 @@ subscription:
       name: "15 Days"
       group: "Subscription"
       description: "Free UK shipping every order\nSave 15% every order"
-      discountPercent: 15
+      discountPercent: 20
     - id: "711413858691"
       name: "30 Day"
       group: "Subscription"
       description: "Free UK shipping every order\nSave 15% every order"
-      discountPercent: 15
+      discountPercent: 20
     - id: "711429882243"
       name: "45 Days"
       group: "Subscription"
       description: "Free UK shipping every order\nSave 15% every order"
-      discountPercent: 15
+      discountPercent: 20
     - id: "711429915011"
       name: "60 Days"
       group: "Subscription"
       description: "Free UK shipping every order\nSave 15% every order"
-      discountPercent: 15
+      discountPercent: 20
 purchaseLimit:
   min: 1
   max: 6
@@ -60,7 +60,7 @@ media:
   - _template: "video"
     src: "/src/assets/videos/shared/case-product-video.webm"
     poster: "/src/assets/images/posters/shared/case-product-video.webp"
-    alt: "SAP25 Maple Syrup Energy Gel: 25g Dual Carb, 152mg Sodium | Pack of 10 | Gluten Free"
+    alt: "Fuel: Ten sticks | Pack of 10 | batch № 0426"
     player:
       autoplay: true
       muted: true
@@ -69,37 +69,37 @@ media:
       preload: "metadata"
   - _template: "image"
     src: "/src/assets/images/shared/why-we-built-sap-03.webp"
-    alt: "SAP25 Maple Syrup Energy Gel: 25g Dual Carb, 152mg Sodium | Pack of 10 | Gluten Free"
+    alt: "Fuel: Ten sticks | Pack of 10 | batch № 0426"
   - _template: "image"
     src: "/src/assets/images/shared/sap-summer-bundle-6.webp"
-    alt: "SAP25 Maple Syrup Energy Gel: 25g Dual Carb, 152mg Sodium | Pack of 10 | Gluten Free"
+    alt: "Fuel: Ten sticks | Pack of 10 | batch № 0426"
   - _template: "image"
     src: "/src/assets/images/shared/shop-product-fuel-gallery-01.webp"
-    alt: "SAP25 Maple Syrup Energy Gel: 25g Dual Carb, 152mg Sodium | Pack of 10 | Gluten Free"
+    alt: "Fuel: Ten sticks | Pack of 10 | batch № 0426"
   - _template: "image"
     src: "/src/assets/images/shared/sap-summer-bundle-3.webp"
-    alt: "SAP25 Maple Syrup Energy Gel: 25g Dual Carb, 152mg Sodium | Pack of 10 | Gluten Free"
+    alt: "Fuel: Ten sticks | Pack of 10 | batch № 0426"
   - _template: "image"
     src: "/src/assets/images/products/case-with-10-sap/sap-summer-bundle-2.webp"
-    alt: "SAP25 Maple Syrup Energy Gel: 25g Dual Carb, 152mg Sodium | Pack of 10 | Gluten Free"
+    alt: "Fuel: Ten sticks | Pack of 10 | batch № 0426"
   - _template: "image"
     src: "/src/assets/images/products/case-with-10-sap/shop-product-fuel-gallery-02.webp"
-    alt: "SAP25 Maple Syrup Energy Gel: 25g Dual Carb, 152mg Sodium | Pack of 10 | Gluten Free"
+    alt: "Fuel: Ten sticks | Pack of 10 | batch № 0426"
   - _template: "image"
     src: "/src/assets/images/products/case-with-10-sap/r0006002-1.webp"
-    alt: "SAP25 Maple Syrup Energy Gel: 25g Dual Carb, 152mg Sodium | Pack of 10 | Gluten Free"
+    alt: "Fuel: Ten sticks | Pack of 10 | batch № 0426"
   - _template: "image"
     src: "/src/assets/images/products/case-with-10-sap/2608.webp"
-    alt: "SAP25 Maple Syrup Energy Gel: 25g Dual Carb, 152mg Sodium | Pack of 10 | Gluten Free"
+    alt: "Fuel: Ten sticks | Pack of 10 | batch № 0426"
   - _template: "image"
     src: "/src/assets/images/shared/why-we-built-sap-02.webp"
-    alt: "SAP25 Maple Syrup Energy Gel: 25g Dual Carb, 152mg Sodium | Pack of 10 | Gluten Free"
+    alt: "Fuel: Ten sticks | Pack of 10 | batch № 0426"
   - _template: "image"
     src: "/src/assets/images/products/case-with-10-sap/5-c5cce3fb-3bdb-4844-99a6-3e4b2e4359b8.webp"
-    alt: "SAP25 Maple Syrup Energy Gel: 25g Dual Carb, 152mg Sodium | Pack of 10 | Gluten Free"
+    alt: "Fuel: Ten sticks | Pack of 10 | batch № 0426"
   - _template: "image"
     src: "/src/assets/images/products/_shared/1.webp"
-    alt: "SAP25 Maple Syrup Energy Gel: 25g Dual Carb, 152mg Sodium | Pack of 10 | Gluten Free"
+    alt: "Fuel: Ten sticks | Pack of 10 | batch № 0426"
 review: "content/reviews/case-with-10-sap.json"
 shopify:
   productId: "15349050868099"

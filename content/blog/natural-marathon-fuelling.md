@@ -7,7 +7,7 @@ tagLabel: Fuel guide
 date: 2026-11-19
 dateLabel: 19 NOV, 2026
 seo:
-  title: How to Fuel a Marathon Naturally (No Processed Gels) – SAPGOODENERGY
+  title: How to Fuel a Marathon Naturally (No Processed Gels) – WILDCHARGE
   description: "A natural marathon fuelling plan: which whole-food carbs work, why
     fibre and sugar ratio matter, carbs per hour and a race-day plan with SAP."
 showHeroTitle: true

@@ -7,7 +7,7 @@ tagLabel: Story
 date: 2026-03-19
 dateLabel: 19 MAR, 2026
 seo:
-  title: GOOD ENERGY FOR HOKA HACKNEY HALF – SAPGOODENERGY
+  title: GOOD ENERGY FOR HOKA HACKNEY HALF – WILDCHARGE
   description: There are races and then there are moments. The HOKA Hackney Half
     is one of those moments. Wildcharge is proud to be the official fuel
     partner for the HOKA Hackney Half 2026.

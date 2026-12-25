@@ -15,6 +15,10 @@ export default defineConfig({
   // Static-first: every page is prerendered. Only /api/pricing opts into on-demand rendering.
   output: 'static',
   trailingSlash: 'never',
+  prefetch: {
+    prefetchAll: true,
+    defaultStrategy: 'hover',
+  },
   build: { format: 'directory' },
 
   // Target: Cloudflare Workers (static assets + one Worker route). Config lives in cloudflare.config.ts.
@@ -36,5 +40,6 @@ export default defineConfig({
 
   vite: {
     plugins: [tailwindcss()],
+    ssr: { optimizeDeps: { include: ['preact/devtools'] } },
   },
 });

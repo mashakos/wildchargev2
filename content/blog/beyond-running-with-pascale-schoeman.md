@@ -7,7 +7,7 @@ tagLabel: Interview
 date: 2026-03-31
 dateLabel: 31 MAR, 2026
 seo:
-  title: Beyond Running with Pascale Schoeman – SAPGOODENERGY
+  title: Beyond Running with Pascale Schoeman – WILDCHARGE
   description: "In our first Beyond Running interview, we had the chance to ask
     Pascale, a Cape Town based runner and climber, about her experiences. One
     line that particularly stood out is how she finds ‘Climbing to be more of a

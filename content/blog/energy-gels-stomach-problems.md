@@ -7,7 +7,7 @@ tagLabel: Fuel guide
 date: 2026-11-19
 dateLabel: 19 NOV, 2026
 seo:
-  title: Why Do Energy Gels Upset Your Stomach? | SAP – SAPGOODENERGY
+  title: Why Do Energy Gels Upset Your Stomach? | SAP – WILDCHARGE
   description: Why energy gels cause stomach issues for runners, what to look for
     if you have a sensitive gut, and how to train your stomach for race day.
 showHeroTitle: true
