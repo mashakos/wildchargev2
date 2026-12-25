@@ -1,6 +1,6 @@
 # wildchargev2: Wildcharge storefront prototype
 
-Offline **Astro 7** prototype of the sapgoodenergy.com storefront: **product browsing + cart**,
+Offline **Astro 7** prototype: **product browsing + cart**,
 static-first with **Preact** islands and **nanostores**, deployed to **Cloudflare Workers**.
 `TODO(...)` markers, with dummy placeholders in `.env.example`.
 
