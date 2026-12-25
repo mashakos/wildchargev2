@@ -28,6 +28,12 @@ npm run dev                     # http://localhost:4321 (runs build-data first)
 Set `SITE_URL` (e.g. `SITE_URL=https://staging.example.com npm run build`) so canonical, Open Graph
 and sitemap URLs are absolute. Nothing hardcodes a domain.
 
+## Password protection
+
+The whole site asks for a login (HTTP Basic auth, `src/worker.ts`). Locally, set `BASIC_AUTH_USER` and
+`BASIC_AUTH_PASS` in `.env`. In Cloudflare, add the same two names to the Worker as **secrets**
+(Workers & Pages → wildchargev2 → Settings → Variables and Secrets). Without them every request returns 500.
+
 ## Layout
 
 ```
