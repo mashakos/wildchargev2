@@ -95,11 +95,9 @@
             {
               "type": "ul",
               "items": [
-                "1:1 carb ratio - allows for optimal uptake",
-                "Actually easy to digest - 2 real food ingredients your gut knows how to use",
-                "Steady energy - maple is lower glycemic than gels and honey, offering quick but steady energy longer",
-                "Natural sodium - Himalayan salt to help with hydration and limit cramps",
-                "Minerals & antioxidants - to help perform and recover"
+                "Harvested by us - We collect from our own seeps at 2,150 m. Nothing is bought from a broker, so every gram has a place and a date attached to it.",
+                "Whole resin - Never an extract, never a powder, never spray-dried onto a carrier. What comes out of the rock is what goes into the stick.",
+                "Tested before filling - Every batch goes to an accredited laboratory, and the certificate is published against its number before the box reaches you."
               ]
             }
           ]
@@ -112,26 +110,18 @@
           "blocks": [
             {
               "type": "note",
-              "text": "2 INGREDIENTS"
+              "text": "- Shilajit resin"
             },
             {
               "type": "note",
-              "text": "- ORGANIC CLASS A CANADIAN MAPLE"
-            },
-            {
-              "type": "note",
-              "text": "- HIMALAYAN SALT"
+              "text": "- Pomegranate resin"
             },
             {
               "type": "spacer"
             },
             {
               "type": "note",
-              "text": "**SAP25 Nutrition**"
-            },
-            {
-              "type": "note",
-              "text": "PER SERVING (37.6G)"
+              "text": "PER SERVING (10G)"
             },
             {
               "type": "row",
@@ -214,99 +204,6 @@
               "type": "row",
               "label": "ZINC (MG)",
               "value": "0.16"
-            },
-            {
-              "type": "spacer"
-            },
-            {
-              "type": "note",
-              "text": "**SAP40 Nutrition**"
-            },
-            {
-              "type": "note",
-              "text": "PER SERVING (60G)"
-            },
-            {
-              "type": "row",
-              "label": "ENERGY (KJ)",
-              "value": "669"
-            },
-            {
-              "type": "row",
-              "label": "ENERGY (KCAL)",
-              "value": "160"
-            },
-            {
-              "type": "row",
-              "label": "FAT (G)",
-              "value": "0"
-            },
-            {
-              "type": "row",
-              "label": "OF WHICH SATURATES (G)",
-              "value": "0"
-            },
-            {
-              "type": "row",
-              "label": "CARBOHYDRATES (G)",
-              "value": "40"
-            },
-            {
-              "type": "row",
-              "label": "OF WHICH SUGARS (G)",
-              "value": "39"
-            },
-            {
-              "type": "row",
-              "label": "PROTEIN (G)",
-              "value": "0"
-            },
-            {
-              "type": "row",
-              "label": "SALT (G)",
-              "value": "0.5"
-            },
-            {
-              "type": "row",
-              "label": "SODIUM (MG)",
-              "value": "200"
-            },
-            {
-              "type": "spacer"
-            },
-            {
-              "type": "note",
-              "text": "AVERAGE MINERALS PER SACHET"
-            },
-            {
-              "type": "row",
-              "label": "CALCIUM (MG)",
-              "value": "46.71"
-            },
-            {
-              "type": "row",
-              "label": "MANGANESE (MG)",
-              "value": "1.22"
-            },
-            {
-              "type": "row",
-              "label": "MAGNESIUM (MG)",
-              "value": "12"
-            },
-            {
-              "type": "row",
-              "label": "POTASSIUM (MG)",
-              "value": "143"
-            },
-            {
-              "type": "row",
-              "label": "COPPER (MG)",
-              "value": "0.112"
-            },
-            {
-              "type": "row",
-              "label": "ZINC (MG)",
-              "value": "0.256"
             }
           ]
         },
