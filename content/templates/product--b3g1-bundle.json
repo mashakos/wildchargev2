@@ -390,16 +390,16 @@
     },
     {
       "_template": "compare-simple",
-      "id": "compare_simple_b3g1",
+      "id": "compare_simple",
       "_wrapper": {
         "tag": "section",
-        "id": "shopify-section-template--30072291099011__compare_simple_b3g1",
+        "id": "shopify-section-template--28990288822659__compare_simple",
         "class": "shopify-section"
       },
-      "heading": "Most\ngels have 6–15\ningredients.",
+      "heading": "Most\ngels have 6-15\ningredients.",
       "headingAccent": "We have 2.",
       "body": "Most energy gels rely on processed ingredients, gelling agents, preservatives. They're hard to digest and cause spikes and crashes. We stripped it back to what works: Organic Maple Syrup and Himalayan salt. That's it.",
-      "sapTitle": "SAP",
+      "sapTitle": "FUEL+",
       "sapImage": "/src/assets/images/shared/table-2-sap.webp",
       "gelTitle": "GELS",
       "gelImage": "/src/assets/images/shared/table-3-gel.webp",
@@ -411,18 +411,13 @@
         },
         {
           "label": "INGREDIENTS",
-          "sapValue": "ORGANIC MAPLE +\nHIMALAYAN SALT",
+          "sapValue": "SHILASJIT +\npomegranate",
           "gelValue": "HIGHLY PROCESSED\nGELLING AGENTS, PRESERVATIVES, FLAVOURS & COLOURS"
         },
         {
           "label": "DIGESTIBILITY",
           "sapValue": "EASY TO DIGEST",
           "gelValue": "DEPENDS ON TOLERANCE\nTO INGREDIENTS"
-        },
-        {
-          "label": "CARB RATIO",
-          "sapValue": "1:1",
-          "gelValue": "CAN BE 0.8:1 TO 2:1"
         },
         {
           "label": "ENERGY DELIVERY",
