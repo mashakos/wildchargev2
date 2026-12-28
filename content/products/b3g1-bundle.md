@@ -1,5 +1,5 @@
 ---
-title: "B3G1 Bundle"
+title: "B2G1 Bundle"
 handle: "b3g1-bundle"
 status: "active"
 productType: "bundle"
@@ -30,7 +30,7 @@ subscription:
   plans: []
 purchaseLimit:
   min: 1
-  max: 3
+  max: 2
   step: 1
   source: "dummy:magecomp"
 media:

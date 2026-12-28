@@ -47,19 +47,19 @@ const fmt = (p: number) => formatMoney(p, DEFAULT_REGION);
   <h1 class="visually-hidden">{section.heading}</h1>
   <div class="collection-page__content">
     <nav class="collection-page__menu" aria-label={section.menuLabel}>
-      <ul class="collection-page__menu-list">
-        {
-          section.menu.map((m) => (
-            <li class="collection-page__menu-item">
-              {m.active ? (
-                <span class="collection-page__menu-label collection-page__menu-label--active" aria-current="page">{m.label}</span>
-              ) : (
-                <a class="collection-page__menu-link" href={m.href}>{m.label}</a>
-              )}
-            </li>
-          ))
-        }
-      </ul>
+      <!--<ul class="collection-page__menu-list">-->
+      <!--  {-->
+      <!--    section.menu.map((m) => (-->
+      <!--      <li class="collection-page__menu-item">-->
+      <!--        {m.active ? (-->
+      <!--          <span class="collection-page__menu-label collection-page__menu-label&#45;&#45;active" aria-current="page">{m.label}</span>-->
+      <!--        ) : (-->
+      <!--          <a class="collection-page__menu-link" href={m.href}>{m.label}</a>-->
+      <!--        )}-->
+      <!--      </li>-->
+      <!--    ))-->
+      <!--  }-->
+      <!--</ul>-->
     </nav>
     <div class="collection-page__products">
       <div class="collection-page__products-grid">

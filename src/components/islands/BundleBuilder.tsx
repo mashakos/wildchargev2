@@ -59,6 +59,8 @@ export default function BundleBuilder({ title, cards, slots, pickLabel, priceLab
     buyboxActions.add = add;
   });
 
+  console.log(cards);
+
   return (
     <div class="shop-b3g1__builder">
       <div class="shop-b3g1__slots" aria-label="Bundle slots">

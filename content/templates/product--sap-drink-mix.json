@@ -467,38 +467,38 @@
       "displayHeading": "WHY WILDCHARGE",
       "items": [
         {
-          "heading": "Easy to digest",
-          "body": "SAP is fuel your body actually recognizes. 2 ingredients vs. the 6-15+ in gels. No maltodextrin, fructose powder, or gelling agents. SAP is real food with a natural sugar profile your gut knows how to handle, even when everything else is working hard.",
+          "heading": "Energy that builds",
+          "body": "Naturally caffeine free and entirely plant and mineral, so nothing is borrowed and nothing is owed back.",
           "image": "/src/assets/images/shared/why-sap-image.webp",
           "alt": ""
         },
         {
-          "heading": "1:1 carb ratio",
-          "body": "SAP is naturally a near 1:1 glucose to fructose ratio. This matters because your body has two separate carb absorption pathways, one for each. A 1:1 ratio means both pathways run at capacity, you're not overloading the fructose side, and you avoid the GI distress that comes with too much free fructose.",
+          "heading": "Electrolytes for long days",
+          "body": "Potassium, magnesium, calcium and sodium, in the amounts the seam produced them. Published per batch on the certificate.",
           "image": "/src/assets/images/shared/review-slide-3.webp",
           "alt": ""
         },
         {
-          "heading": "100% natural",
-          "body": "SAP is real food. No additives, preservatives, thickeners, artificial sweeteners or colours that can individually irritate the gut or leave you feeling gross.",
+          "heading": "Clear-headed focus",
+          "body": "Steady fuel instead of a stimulant hit means no jitter, no tunnel vision and no 3pm fog.",
           "image": "/src/assets/images/shared/why-we-built-sap-03.webp",
           "alt": ""
         },
         {
-          "heading": "Low glycemic",
-          "body": "SAP has a glycemic index of ~54. That's well below gels (90-100) and lower than honey (around 61). A lower GI means a more controlled glucose release, less of a blood sugar spike, and less crash. It also means SAP empties from the stomach efficiently without the GI distress that comes with high-sugar, high-GI fuel.",
+          "heading": "Recovery between efforts",
+          "body": "Pomegranate carries the antioxidant load that hard training and long weeks draw down.",
           "image": "/src/assets/images/shared/r0006076.webp",
           "alt": ""
         },
         {
-          "heading": "Sodium",
-          "body": "Natural sodium from Himalayan salt. Sodium is essential for fluid retention, maintaining electrolyte balance, and supporting performance across long efforts. It keeps your cells hydrated and helps you hold onto the water you're drinking.",
+          "heading": "One stick, ten seconds",
+          "body": "Pre-dosed and pocket-sized. No jar, no spoon, no shaker, no measuring, so it actually gets taken every day.",
           "image": "/src/assets/images/shared/himalayan.webp",
           "alt": ""
         },
         {
-          "heading": "Minerals & antioxidants",
-          "body": "You might not have guessed it, but SAP naturally contains magnesium, potassium, calcium, and dozens of other minerals and antioxidants. In fact, SAP offers more minerals than some branded 'electrolyte' gels. One SAP25 alone provides 40% of your daily manganese, a mineral your body needs to convert carbohydrates into usable energy at the cellular level.",
+          "heading": "Minerals in their native form",
+          "body": "Potassium, magnesium and calcium formed inside the rock alongside the acids that carry them. Not pressed into a tablet as manufactured salts.",
           "image": "/src/assets/images/shared/sap-summer-bundle-6.webp",
           "alt": ""
         }

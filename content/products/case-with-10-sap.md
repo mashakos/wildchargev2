@@ -32,22 +32,22 @@ subscription:
       name: "15 Days"
       group: "Subscription"
       description: "Free UK shipping every order\nSave 15% every order"
-      discountPercent: 20
+      discountPercent: 16.94915254237288
     - id: "711413858691"
       name: "30 Day"
       group: "Subscription"
       description: "Free UK shipping every order\nSave 15% every order"
-      discountPercent: 20
+      discountPercent: 16.94915254237288
     - id: "711429882243"
       name: "45 Days"
       group: "Subscription"
       description: "Free UK shipping every order\nSave 15% every order"
-      discountPercent: 20
+      discountPercent: 16.94915254237288
     - id: "711429915011"
       name: "60 Days"
       group: "Subscription"
       description: "Free UK shipping every order\nSave 15% every order"
-      discountPercent: 20
+      discountPercent: 16.94915254237288
 purchaseLimit:
   min: 1
   max: 6
