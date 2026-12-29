@@ -23,7 +23,7 @@
           "mobileMediaUrl": "/src/assets/images/home/wide-one.webp",
           "mobilePoster": "/src/assets/images/home/wide-one.webp",
           "buttonText": "SHOP THE STACK",
-          "buttonLink": "/products/sap-drink-mix",
+          "buttonLink": "/products/b3g1-bundle",
           "sideText": "",
           "largeText": "",
           "advanceOnVideoEnd": false
@@ -36,10 +36,10 @@
           "mobileMediaType": "video",
           "mobileMediaUrl": "/src/assets/videos/shared/hero-loop.webm",
           "mobilePoster": "/src/assets/images/posters/shared/hero-loop.webp",
-          "buttonText": "JOIN THE RESTOCK LIST",
-          "buttonLink": "/pages/restock",
+          "buttonText": "SHOP FUEL+",
+          "buttonLink": "/products/sap40-case-of-10",
           "sideText": "",
-          "largeText": "SAP: \nFOR EVERY SESSION.",
+          "largeText": "SHILAJIT: \nFOR EVERY SESSION.",
           "advanceOnVideoEnd": false
         },
         {
@@ -50,8 +50,8 @@
           "mobileMediaType": "video",
           "mobileMediaUrl": "/src/assets/videos/home/hero.webm",
           "mobilePoster": "/src/assets/images/posters/home/hero.webp",
-          "buttonText": "JOIN THE RESTOCK LIST",
-          "buttonLink": "/pages/restock",
+          "buttonText": "SHOP FUEL+",
+          "buttonLink": "/products/sap40-case-of-10",
           "sideText": "",
           "largeText": "",
           "advanceOnVideoEnd": true
@@ -353,38 +353,6 @@
         "STACK"
       ],
       "buttonText": "SHOP STACK"
-    },
-    {
-      "_template": "fuel-guides",
-      "id": "fuel_guides",
-      "_wrapper": {
-        "tag": "section",
-        "id": "shopify-section-template--26995643679107__fuel_guides",
-        "class": "shopify-section"
-      },
-      "eyebrow": "FUEL GUIDES",
-      "eyebrowHidden": "true",
-      "heading": "GUIDES TO GOOD\nFUELLING AND\nBLOG POSTS",
-      "cards": [
-        {
-          "image": "/src/assets/images/shared/sap-summer-bundle-7.webp",
-          "buttonText": "MOST RECENT BLOG POST",
-          "buttonLink": "/blogs/blog/long-ride-fuelling",
-          "alt": "How do you fuel a long bike ride or race?"
-        },
-        {
-          "image": "/src/assets/images/home/fuel-guides-half-marathon.webp",
-          "buttonText": "HALF MARATHON FUEL GUIDE →",
-          "buttonLink": "/blogs/blog/half-marathon-fuel-guide",
-          "alt": ""
-        },
-        {
-          "image": "/src/assets/images/home/fuel-guides-marathon.webp",
-          "buttonText": "MARATHON FUEL GUIDE →",
-          "buttonLink": "/blogs/blog/marathon-fuel-guide",
-          "alt": ""
-        }
-      ]
     },
     {
       "_template": "run-with-sap",
